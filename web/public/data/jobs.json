@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T15:28:06Z",
+  "generated_at": "2026-11-30T19:01:06Z",
   "search_agent": {
     "queries": [
       "AI Engineer",
@@ -14,7 +14,7 @@
     ],
     "source_counts": {
       "Remotive": 3,
-      "Jobicy": 6
+      "Jobicy": 5
     },
     "fallback_used": false,
     "enabled_sources": [
@@ -74,38 +74,39 @@
   },
   "jobs": [
     {
-      "id": "jobicy-164887",
-      "title": "Manual QA Engineer (Game Client)",
-      "company": "Playson",
-      "location": "Europe",
+      "id": "jobicy-165015",
+      "title": "Principal Applied AI Engineer / Forward-Deployed Engineer",
+      "company": "Qualified Digital",
+      "location": "USA",
       "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/164887-manual-qa-engineer-game-client-3",
-      "published_at": "2026-11-29",
-      "match_score": 55,
-      "priority": "medium",
-      "raw_description": "Playson is a leading online gaming supplier, founded in 2012, which has developed worldwide recognition in the industry. We offer complete gaming solutions based on the latest technologies and detailed market analysis for the leading iGaming operators. We are seeking a highly skilled Manual QA Engineer to join our Game Client squad with a robust understanding of QA theory and agile methodologies. The ideal candidate will have a background in iGaming or general game development, and will be responsible for ensuring the highest quality of our products. What will you be doing?: Develop and execute comprehensive test plans, test cases, and test scripts; Perform manual, functional, regression, mobile, and cross-browser testing to ensure a seamless user experience; Document and track software defects, collaborating closely with developers to resolve issues; Execute testing in a client/server architecture environment; Maintain and improve established workflows and procedures within agile teams; Integrate and utilize continuous integration (CI) tools such as Jenkins and GitHub Actions to streamline the testing process; Collaborate closely with cross-functional team members (including mathematicians, sound producers, artists, designers, and animators) to identify, troubleshoot, and resolve issues. Required Skills and Experience: Upper-Intermediate (B2) English or above 4+ years of experience in manual testing; Strong knowledge of QA theory and agile methodologies; Experience in iGaming development or game development in general; Proficient in manual, functional, and regression testing methodologies; Proven experience with mobile and cross-browser testing; Excellent analytical skills with attention to detail and a strong overall vision; Practical experience in writing detailed test documentation; Familiarity with testing client/server architectures; Experience working with tools like BrowserStack or similar services; Hands-on experience with automation testing frameworks (e.g., Selenium, Playwright, Jest, Pytest); Basic proficiency in Python and/or JavaScript; Experience testing APIs using tools such as Postman or similar; Experience with Zephyr and/or TestRail. Would be beneficial to know: Familiarity with observability systems like DataDog and Grafana; Experience working with Databases, including SQL, NoSQL, and analytical databases. What you get in return: Competitive Salary: We offer a competitive salary in EUR, subject to annual performance reviews; Quarterl...",
+      "url": "https://jobicy.com/jobs/165015-principal-applied-ai-engineer-forward-deployed-engineer",
+      "published_at": "2026-11-30",
+      "match_score": 82,
+      "priority": "high",
+      "raw_description": "Principal Applied AI Engineer / Forward-Deployed Engineer About the Role We’re seeking a Principal Applied AI Engineer / Forward-Deployed Engineer to join our growing team. This is a full-time, remote position reporting to the EVP, Applied AI. This role is ideal for a senior engineer who enjoys working directly with business teams and clients to understand challenges, identify opportunities, and build practical AI-powered solutions. You’ll work across the full development lifecycle, taking ideas from initial discovery and experimentation through development, deployment, and ongoing improvement. The Principal Applied AI Engineer will build AI-assisted workflows, agents, and applications that solve real business problems. The ideal candidate combines strong software engineering fundamentals with hands-on experience developing and deploying LLM-powered applications. They should be comfortable working independently, navigating ambiguity, and delivering production-ready solutions without relying on a large engineering team. Responsibilities Work directly with QD teams and clients to understand business needs, identify opportunities, and translate requirements into practical AI-powered solutions Design, build, and deploy AI-assisted workflows, agents, and applications that address specific business challenges Take solutions from initial concept and prototyping through development, testing, production release, and ongoing support Integrate AI models and services with Google Workspace, Gemini Enterprise, internal company systems, APIs, and client-approved data sources Develop and implement retrieval-augmented generation (RAG) systems and other approaches that enable applications to access and use relevant business information Design and implement secure data access, permissions, tool use, and integrations to ensure applications operate within approved access controls Build reliable application architectures with appropriate testing, monitoring, error handling, and performance considerations Evaluate AI models, tools, and services to determine the best approach for each use case, balancing functionality, reliability, privacy, and operating costs Collaborate with business stakeholders, project leads, developers, and clients to test solutions, gather feedback, identify issues, and continuously improve applications Troubleshoot and resolve issues that arise during development and after production launch Establish repeatable development patterns, document technical...",
       "required_skills": [
+        "Gemini",
         "GitHub Actions",
+        "LLM",
         "Python",
-        "SQL",
-        "pytest"
+        "RAG"
       ],
       "matched_skills": [
+        "Gemini",
         "GitHub Actions",
+        "LLM",
         "Python",
-        "pytest"
+        "RAG"
       ],
-      "missing_skills": [
-        "SQL"
-      ],
-      "rule_based_summary": "Manual QA Engineer (Game Client) at Playson, focused on GitHub Actions, Python, SQL, pytest. Location: Europe.",
-      "rule_based_application_sentence": "Your Manual QA Engineer (Game Client) role interests me because it connects directly with my work around GitHub Actions, Python, pytest, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen SQL.",
+      "missing_skills": [],
+      "rule_based_summary": "Principal Applied AI Engineer / Forward-Deployed Engineer at Qualified Digital, focused on Gemini, GitHub Actions, LLM, Python. Location: USA.",
+      "rule_based_application_sentence": "Your Principal Applied AI Engineer / Forward-Deployed Engineer role interests me because it connects directly with my work around Gemini, GitHub Actions, LLM, Python, especially applied AI systems that move from prototype to usable product.",
       "score_explanation": [
-        "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "3 of 4 extracted skills match the profile.",
-        "The location matches Bordeaux/Paris/France/Europe/remote preferences.",
+        "The role title or description is directly aligned with AI/LLM/Data target roles.",
+        "5 of 5 extracted skills match the profile.",
+        "The location is less aligned with the preferred search area.",
         "The offer looks more senior than the target profile.",
-        "Main missing or weaker skills: SQL."
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
       ]
     },
     {
@@ -212,6 +213,37 @@
       ]
     },
     {
+      "id": "jobicy-164995",
+      "title": "Credit Analyst",
+      "company": "Monzo",
+      "location": "UK",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/164995-credit-analyst",
+      "published_at": "2026-11-30",
+      "match_score": 42,
+      "priority": "low",
+      "raw_description": "🚀 We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as personal and business bank accounts, we offer joint accounts , accounts for 16-17 year olds , a free kids account and credit cards in the UK, with more exciting things to come beyond. Our UK customers can also save , invest and combine their pensions with us. With our hot coral cards and get-paid-early feature, combined with financial education on social media and our award winning customer service, we have a long history of creating magical moments for our customers! We’re not only about selling products - we want to solve problems and change lives through Monzo . 📍London or Remote (UK) | 💰 £59,100 to £79,900 + Incentive Awards tied to your performance + Benefits | Data Team, Borrowing Our team ⭐ Our Borrowing business is growing rapidly across both existing products and a range of new initiatives. From credit cards and loans to emerging lending products, we’re building solutions that give customers greater control, transparency, and flexibility in how they manage their finances. If you’re interested in using data to understand lending performance, improve decision-making, and support the development of credit strategies, this role offers the opportunity to work on meaningful problems with clear business impact. This is a high-impact, cross-functional environment where you’ll work closely with Product, Engineering, Data Science, Finance, and Risk & Control to drive sustainable, profitable, and responsible growth across our lending portfolio. You’ll operate at the intersection of credit risk, commercial performance, and customer experience, helping ensure Monzo’s borrowing products remain competitive, scalable, and aligned with strong customer outcomes. 🔑 You’ll play a key role by... Working on initiatives to improve our credit underwriting, boost growth and/or manage portfolio risk Supporting the design and roll-out of new lending strategies by finding patterns in the data and translating these into insights Monitoring the performance of our existing strategies, and iterating to improve them Working alongside people from engineering, marketing, product, risk and control to design and deliver product changes Developing, maintaining and monitoring our credit models to assess net present value of new lending...",
+      "required_skills": [
+        "Python",
+        "SQL"
+      ],
+      "matched_skills": [
+        "Python"
+      ],
+      "missing_skills": [
+        "SQL"
+      ],
+      "rule_based_summary": "Credit Analyst at Monzo, focused on Python, SQL. Location: UK.",
+      "rule_based_application_sentence": "Your Credit Analyst role interests me because it connects directly with my work around Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen SQL.",
+      "score_explanation": [
+        "The role is adjacent to the target profile but not a direct AI Engineer match.",
+        "1 of 2 extracted skills match the profile.",
+        "The location is less aligned with the preferred search area.",
+        "The seniority is not explicit, so the project treats it as moderately compatible.",
+        "Main missing or weaker skills: SQL."
+      ]
+    },
+    {
       "id": "remotive-2091179",
       "title": "WordPress Theme & Plugin Developer",
       "company": "Steward Web Development",
@@ -235,74 +267,37 @@
       ]
     },
     {
-      "id": "jobicy-164880",
-      "title": "Manager, CCR Analytics",
-      "company": "Tala",
-      "location": "Philippines",
+      "id": "jobicy-164996",
+      "title": "TechOps Platform Specialist",
+      "company": "Monzo",
+      "location": "UK",
       "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/164880-manager-ccr-analytics",
-      "published_at": "2026-11-29",
+      "url": "https://jobicy.com/jobs/164996-techops-platform-specialist",
+      "published_at": "2026-11-30",
       "match_score": 38,
       "priority": "low",
-      "raw_description": "About Tala Tala is the AI-native credit infrastructure that connects global capital to the global majority. We combine proprietary risk intelligence with an expanding network of capital and distribution partners to power credit access at scale. To date, Tala has distributed more than $9 billion in capital to more than 14 million customers across Africa, Latin America, and Asia, building the definitive contextual dataset on thin-file borrowers in emerging markets. Tala is now converting that foundation into shared infrastructure that partners, capital providers, and ecosystems can build on. The company has been named to the Fortune Impact 20 list, CNBC’s World’s Top Fintech Companies twice, CNBC Disruptor 50 for five years, and Forbes’ Fintech 50 list for ten years running. Given the global nature of our team, we operate on a remote-first approach with office hubs in Santa Monica, CA (HQ); Nairobi, Kenya; Mexico City, Mexico; Manila, the Philippines; and Bangalore, India. Most Talazens join us because they connect with our mission. If you are energized by the impact you can make at Tala, we’d love to hear from you! The Role Tala is looking for a Manager, CCR Analytics to lead our analytics team supporting Customer Care and Recoveries (CCR) operations across our Asia-Pacific markets. In this role, you will lead a team of analysts responsible for turning data into meaningful insights that help our operations teams make better business decisions. You will oversee reporting, identify trends and performance opportunities, and ensure our data is accurate, reliable, and consistent across markets. This is a hands-on leadership role where you will combine people management, technical expertise, and strong business partnership. You will develop your team, improve how we use data, and build scalable analytics solutions that help Tala operate more efficiently as we grow. What You'll Do Lead and Develop the Analytics Team Manage, mentor, and develop a team of analysts across multiple markets and time zones. Set clear expectations and ensure the team delivers accurate, high-quality analysis. Help analysts grow into independent owners of their respective business areas. Build a collaborative team culture focused on accountability, learning, and continuous improvement. Drive Analytics and Business Insights Partner with Customer Care and Recoveries leaders to understand business challenges and identify opportunities for improvement. Analyze operational performance, ident...",
+      "raw_description": "🚀 We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as personal and business bank accounts, we offer joint accounts , accounts for 16-17 year olds , a free kids account and credit cards in the UK, with more exciting things to come beyond. Our UK customers can also save , invest and combine their pensions with us. With our hot coral cards and get-paid-early feature, combined with financial education on social media and our award winning customer service, we have a long history of creating magical moments for our customers! We’re not only about selling products - we want to solve problems and change lives through Monzo . 📍 London, Cardiff or UK remote | 💰 £54,700 - £70,000 + Incentive Awards tied to your performance + Benefits ✨ Please note: we’re advertising this role now, but due to our interview pause, interviews will begin in the new year. Our TechOps Platform team ⭐ Our TechOps Platform team looks after the technology and infrastructure Monzo’s people rely on every day. From cloud-based software to office networks, we help keep those systems secure, reliable and ready to support the business as it grows. We’re looking for a TechOps Platform Specialist who enjoys understanding how systems work, spotting opportunities to improve them and building solutions that make them easier to manage. 🔑 You’ll play a key role by… Improving monitoring and alerts across our software-as-a-service (SaaS) platforms and office IT infrastructure, helping us spot issues before they affect our colleagues. Setting standards and guardrails for how our platforms are configured and managed, including patching and security practices. Creating automation and frameworks that help teams make changes safely and consistently. Improving the reliability of our enterprise platforms, including defining and testing disaster recovery and fallback plans. Scaling platform standards and capabilities across regions and time zones as Monzo grows. Owning the technical implementation, operation and documentation of our Meraki office networks. Improving automation and monitoring for our IT asset systems, so we have an accurate view of hardware and software across the business. Working with our Legal team on the technical processes and controls needed for data retention, litigation and investigations. 🤩 We...",
       "required_skills": [
+        "AWS",
         "Python",
-        "SQL"
+        "Terraform"
       ],
       "matched_skills": [
         "Python"
       ],
       "missing_skills": [
-        "SQL"
+        "AWS",
+        "Terraform"
       ],
-      "rule_based_summary": "Manager, CCR Analytics at Tala, focused on Python, SQL. Location: Philippines.",
-      "rule_based_application_sentence": "Your Manager, CCR Analytics role interests me because it connects directly with my work around Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen SQL.",
+      "rule_based_summary": "TechOps Platform Specialist at Monzo, focused on AWS, Python, Terraform. Location: UK.",
+      "rule_based_application_sentence": "Your TechOps Platform Specialist role interests me because it connects directly with my work around Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
       "score_explanation": [
         "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "1 of 2 extracted skills match the profile.",
-        "The location is less aligned with the preferred search area.",
-        "The offer looks more senior than the target profile.",
-        "Main missing or weaker skills: SQL."
-      ]
-    },
-    {
-      "id": "jobicy-163981",
-      "title": "Senior Data Platform Engineer - Weights & Biases",
-      "company": "CoreWeave",
-      "location": "USA",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/163981-senior-data-platform-engineer-weights-biases",
-      "published_at": "2026-11-23",
-      "match_score": 38,
-      "priority": "low",
-      "raw_description": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence. Trusted by leading AI labs, startups, and global enterprises, CoreWeave combines superior infrastructure performance with deep technical expertise to accelerate breakthroughs and turn compute into capability. Founded in 2017, CoreWeave became a publicly traded company (Nasdaq: CRWV) in March 2025. Learn more at www.coreweave.com . Weights & Biases at CoreWeave CoreWeave acquired Weights & Biases to create the most powerful end-to-end platform to develop, deploy, and iterate AI faster. CoreWeave operates a growing footprint of data centers covering every region of the US and across Europe, and was ranked as one of the TIME100 most influential companies of 2024. By bringing together CoreWeave’s industry-leading cloud infrastructure with the best-in-class tools AI practitioners know and love from Weights & Biases, we’re setting a new standard for how AI is built, trained, and scaled. The integration of our teams and technologies is accelerating our shared mission: to empower developers with the tools and infrastructure they need to push the boundaries of what AI can do. From experiment tracking and model optimization to high-performance training clusters, agent building, and inference at scale, we’re combining forces to serve the full AI lifecycle — all in one seamless platform. Weights & Biases has long been trusted by over 1,500 organizations — including AstraZeneca, Canva, Cohere, OpenAI, Meta, Snowflake, Square, Toyota, and Wayve — to build better models, AI agents and applications. Now, as part of CoreWeave, that impact is amplified across a broader ecosystem of AI innovators, researchers, and enterprises. As we unite under one vision, we’re looking for bold thinkers and agile builders who are excited to shape the future of AI alongside us. If you’re passionate about solving complex problems at the intersection of software, hardware, and AI, there’s never been a more exciting time to join our team. What You’ll Do As a Senior Data Platform Engineer, you will apply advanced knowledge of software engineering, data architecture, distributed systems, and database technologies to design and operate our enterprise data platform. Your responsibilities will include: Design and implement scalable data systems and pipelines — 30%: Architect, develop, test, and mainta...",
-      "required_skills": [
-        "AWS",
-        "Airflow",
-        "Azure",
-        "OpenAI",
-        "Python",
-        "SQL"
-      ],
-      "matched_skills": [
-        "OpenAI",
-        "Python"
-      ],
-      "missing_skills": [
-        "AWS",
-        "Airflow",
-        "Azure",
-        "SQL"
-      ],
-      "rule_based_summary": "Senior Data Platform Engineer - Weights & Biases at CoreWeave, focused on AWS, Airflow, Azure, OpenAI. Location: USA.",
-      "rule_based_application_sentence": "Your Senior Data Platform Engineer - Weights & Biases role interests me because it connects directly with my work around OpenAI, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
-      "score_explanation": [
-        "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "2 of 6 extracted skills match the profile.",
+        "1 of 3 extracted skills match the profile.",
         "The location is less aligned with the preferred search area.",
         "The offer looks more senior than the target profile.",
         "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
-        "Main missing or weaker skills: AWS, Airflow, Azure, SQL."
+        "Main missing or weaker skills: AWS, Terraform."
       ]
     },
     {
@@ -326,39 +321,6 @@
         "0 of 0 extracted skills match the profile.",
         "The location is less aligned with the preferred search area.",
         "The offer looks more senior than the target profile."
-      ]
-    },
-    {
-      "id": "jobicy-164878",
-      "title": "Credit Model Validation Manager",
-      "company": "Monzo",
-      "location": "UK",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/164878-credit-model-validation-manager-2",
-      "published_at": "2026-11-29",
-      "match_score": 33,
-      "priority": "low",
-      "raw_description": "🚀 We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as personal and business bank accounts, we offer joint accounts , accounts for 16-17 year olds , a free kids account and credit cards in the UK, with more exciting things to come beyond. Our UK customers can also save , invest and combine their pensions with us. With our hot coral cards and get-paid-early feature, combined with financial education on social media and our award winning customer service, we have a long history of creating magical moments for our customers! We’re not only about selling products - we want to solve problems and change lives through Monzo . 📍London or Remote (UK) | 💰£79,000 - £93,000 + Incentive Awards tied to your performance + Benefits About the team: Our Borrowing (lending) business is growing rapidly across both existing products and with the planned launch of new initiatives. As our lending portfolio grows, our second line of defence Credit Model Validation team is growing with it - and we’re looking for a Credit Model Validation Manager to join us! Our Credit Model Validation team provides independent oversight and challenge to our model development teams in the first line of defence. We help Monzo grow safely and make sure the models we use are fit for purpose, appropriately governed and deliver good outcomes for our customers. You’ll join our validation squad and provide expert independent validation and oversight across a broad suite of credit models. This is a generalist role rather than one focused on a particular model type. You’ll work across models used for impairment, capital, stress testing, forecasting and credit decisioning, including IFRS 9 PD, LGD, EAD and economic response models; decision science scorecards and origination PD models; and Net Present Value (NPV) / unit economics models. Strong data and analytical skills are a must, as is broad expertise in credit risk modelling and model risk management. You’ll have hands-on experience in model validation and/or development within financial services, and be comfortable getting into the data and code to form an independent view across different model types. Your day-to-day Leading hands-on independent validation across Monzo’s credit model portfolio - covering models used for IFRS 9 impairment, capital and stress...",
-      "required_skills": [
-        "AWS",
-        "Python",
-        "SQL"
-      ],
-      "matched_skills": [
-        "Python"
-      ],
-      "missing_skills": [
-        "AWS",
-        "SQL"
-      ],
-      "rule_based_summary": "Credit Model Validation Manager at Monzo, focused on AWS, Python, SQL. Location: UK.",
-      "rule_based_application_sentence": "Your Credit Model Validation Manager role interests me because it connects directly with my work around Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
-      "score_explanation": [
-        "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "1 of 3 extracted skills match the profile.",
-        "The location is less aligned with the preferred search area.",
-        "The offer looks more senior than the target profile.",
-        "Main missing or weaker skills: AWS, SQL."
       ]
     }
   ]
