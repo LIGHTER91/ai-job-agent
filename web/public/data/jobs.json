@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:03:11Z",
+  "generated_at": "2026-12-04T14:43:01Z",
   "search_agent": {
     "queries": [
       "AI Engineer",
@@ -74,65 +74,103 @@
   },
   "jobs": [
     {
-      "id": "jobicy-158508",
-      "title": "Manager of Bioinformatics (Oncology Product Development)",
-      "company": "Natera",
-      "location": "USA",
+      "id": "jobicy-167194",
+      "title": "Senior MLOps Engineer - Edge",
+      "company": "Hudl",
+      "location": "Spain,  UK",
       "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/158508-manager-of-bioinformatics-oncology-product-development",
-      "published_at": "2026-12-03",
-      "match_score": 90,
-      "priority": "high",
-      "raw_description": "Natera is currently seeking a Bioinformatics Manager to join the Bioinformatics team focused on Oncology Product Development. In this role, the individual will manage a team of Bioinformaticians and Data Scientists and provide technical leadership in the design, development and validation of ctDNA-based diagnostic tests. This position requires extensive cross-functional collaboration with biostatistics, molecular biology, software engineering and commercial departments. The ideal candidate will have a strong background in bioinformatics and data science, optimally with experience in the LDT assay development space, and an established record of project and technical leadership. PRIMARY RESPONSIBILITIES: Provide technical leadership for product development projects by representing the bioinformatics team in cross-functional interactions and moving products through the full development process through validation and commercial launch. Lead the effort to optimize workflows, improve tools and pressure test analysis pipelines for diagnostic tests, including the detection of cancer-associated variants and the implementation of evidence-based quality control thresholds. Supervise bioinformatics scientists and data scientists, managing their technical contributions, prioritizing resources, and taking responsibility for their technical and professional development. Provide input on experiment design, analysis and interpretation based on expert understanding of Natera’s technology and relevant mathematical principles. Work at a high level of independence and responsibilities in carrying out assignments. Contribute to our intellectual property portfolio. Set standards for rigorous data analysis and lead the production of high-quality documentation. QUALIFICATIONS: Requirements: Master’s degree or Ph.D. in a quantitative discipline (bioinformatics, engineering, applied mathematics, statistics, or similar). Minimum of 4-8 years of post-graduate experience in a data science and/or bioinformatics role and 1-3 years of experience as technical lead in diagnostics or a related field Experience moving algorithm-based products through commercialization and launch in a medical or biological application such as diagnostic testing, medical imaging, or biotechnology 1-2 years of management experience leading a technical team with demonstrable evidence of leadership and team management skills. Desirable, but not required: Prior experience analyzing cancer-associated variant dete...",
-      "required_skills": [
-        "Python"
-      ],
-      "matched_skills": [
-        "Python"
-      ],
-      "missing_skills": [],
-      "rule_based_summary": "Manager of Bioinformatics (Oncology Product Development) at Natera, focused on Python. Location: USA.",
-      "rule_based_application_sentence": "Your Manager of Bioinformatics (Oncology Product Development) role interests me because it connects directly with my work around Python, especially applied AI systems that move from prototype to usable product.",
-      "score_explanation": [
-        "The role title or description is directly aligned with AI/LLM/Data target roles.",
-        "1 of 1 extracted skills match the profile.",
-        "The location is less aligned with the preferred search area.",
-        "The offer explicitly appears junior or early-career compatible.",
-        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
-      ]
-    },
-    {
-      "id": "jobicy-158494",
-      "title": "Containerization & Virtualisation Engineer",
-      "company": "Canonical",
-      "location": "EMEA,  LATAM,  Canada,  USA",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/158494-containerization-virtualisation-engineer-2",
-      "published_at": "2026-12-03",
-      "match_score": 56,
+      "url": "https://jobicy.com/jobs/167194-senior-mlops-engineer-edge",
+      "published_at": "2026-12-04",
+      "match_score": 70,
       "priority": "medium",
-      "raw_description": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1000+ colleagues in 70+ countries and very few office based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution. The company is founder led, profitable and growing. This is a general selection process for software engineers focused on virtualisation and container technology - from the kernel through userspace. Apply here if you are an exceptional Go, Rust, or C/C++ software engineer and want to work on next-generation open source VMM or container technology, or related open source networking and storage. Container, virtualisation and cloud infrastructure have become essentials of modern software deployments. We invest in open source related to application isolation, workload orchestration, system or OCI containers, micro service architecture or cloud infrastructure. Here are some examples of projects under way at Canonical. RustVMM has great potential as a new hypervisor for Linux. We are building a team to work on this, with an emphasis on performance, security and operability. Work in Rust and bring your expert knowledge of VMM and related kernel networking and storage capabilities. Docker images are easy to make and publish on Docker Hub and other registries, but the quality, consistency and security maintenance of those images is broadly very poor. Canonical is in a good position to publish a portfolio of outstanding Docker images. Our Rockcraft team is designing and implementing an elevated Docker image experience for the open source community. LXD is a modern system container and virtual machine manager that is widely used on Ubuntu, ChromeOS and other Linux platforms. LXD engineering spans the entire software stack from low-level kernel work on namespaces, confinement, security, filesystems, VMMs and networking, to the high level management REST API and CLI. Members of the Kubernetes product team build MicroK8s for on-rails K8s, and Charmed Kubernetes for more sophisticated integration. We work on K8s itself and o...",
+      "raw_description": "At Hudl , we build great teams. We hire the best of the best to ensure you’re working with people you can constantly learn from. You’re trusted to get your work done your way while testing the limits of what’s possible and what’s next. We work hard to provide a culture where everyone feels supported, and our employees feel it—their votes helped us become one of the Top 100 Inspiring Workplaces . We think of ourselves as the team behind the team, supporting the lifelong impact sports can have: the lessons in teamwork and dedication; the influence of inspiring coaches; and the opportunities to reach new heights. That’s why we help teams from all over the world see their game differently. Our products make it easier for coaches and athletes at any level to capture video, analyze data, share highlights and more. Ready to join us? Your Role We're hiring a Senior MLOps Engineer for our Hardware Group to build and scale the machine learning infrastructure that powers Focus, our line of smart cameras. You'll own the edge deployment pipelines that transport neural networks from training clusters to tens of thousands of devices globally, and contribute to the platform that compiles trained models into optimised inference engines for devices like the Jetson Orin, building the \"nervous system\" for the next generation of automated sports capture. As a Senior MLOps Engineer, you'll: Build scalable Edge infrastructure. You'll design, develop, and maintain the delivery systems that enable us to deploy models to fleets of devices. Own the model compilation platform. You'll build and maintain the pipeline that takes trained models and produces optimised, hardware-specific inference engines — managing TensorRT compilation, precision trade-offs (FP16/INT8), calibration, and engine validation to ensure models run reliably and efficiently on target devices. Work with cross-functional teams. You'll collaborate with Data Scientists, Embedded Engineers, and Product Managers to ensure smooth integration of complex features and capabilities Drive automation and reliability. You'll implement infrastructure to silently test candidate models on production devices and build telemetry pipelines to monitor drift, thermal impact, and inference latency in the wild. Solve complex physical challenges. You'll tackle the unique constraints of the edge - building resilient update mechanisms for low-bandwidth environments, optimising for limited storage, and ensuring devices recover gracefully...",
       "required_skills": [
+        "AWS",
         "Docker",
-        "Kubernetes",
+        "GitHub Actions",
+        "MLOps",
         "Python"
       ],
       "matched_skills": [
         "Docker",
+        "GitHub Actions",
         "Python"
       ],
       "missing_skills": [
-        "Kubernetes"
+        "AWS",
+        "MLOps"
       ],
-      "rule_based_summary": "Containerization & Virtualisation Engineer at Canonical, focused on Docker, Kubernetes, Python. Location: EMEA,  LATAM,  Canada,  USA.",
-      "rule_based_application_sentence": "Your Containerization & Virtualisation Engineer role interests me because it connects directly with my work around Docker, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen Kubernetes.",
+      "rule_based_summary": "Senior MLOps Engineer - Edge at Hudl, focused on AWS, Docker, GitHub Actions, MLOps. Location: Spain,  UK.",
+      "rule_based_application_sentence": "Your Senior MLOps Engineer - Edge role interests me because it connects directly with my work around Docker, GitHub Actions, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
+      "score_explanation": [
+        "The role title or description is directly aligned with AI/LLM/Data target roles.",
+        "3 of 5 extracted skills match the profile.",
+        "The location is less aligned with the preferred search area.",
+        "The offer looks more senior than the target profile.",
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
+        "Main missing or weaker skills: AWS, MLOps."
+      ]
+    },
+    {
+      "id": "jobicy-167427",
+      "title": "Senior Risk Analyst",
+      "company": "Paddle",
+      "location": "UK",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/167427-senior-risk-analyst",
+      "published_at": "2026-12-04",
+      "match_score": 67,
+      "priority": "medium",
+      "raw_description": "What do we do? Paddle offers digital product companies a completely different approach to their payment infrastructure. Instead of assembling and maintaining a complex stack of payments-related apps and services, we’re a Merchant of Record for our customers. That means we take away 100% of the pain of payment fragmentation. It’s faster, safer, cheaper, and, above all, way better. We’re backed by investors including KKR, FTV Capital, Kindred, Notion, and 83North and serve over 10,000 software sellers in 245 territories globally. The role: Own the delivery and optimisation of agreed seller-risk controls and workflows, improving fraud loss, customer friction and operational efficiency within defined risk journeys. Paddle’s Merchant of Record model makes risk a critical part of the product and its economics. This role will work with relevant partners to understand assigned seller-risk journeys, identify measurable improvements, turn agreed priorities into controls and workflows, prove their effect in production, and hand over stable capabilities to their long-term owners. This is not a strategy-only role and it is not ownership of a large operational team. It is a hands-on delivery role at the intersection of risk, data, product, engineering and operations. What you'll do: Explore data, test hypotheses, and prototype controls using SQL, Python, statistics, and AI tools. Document data, decisions, controls, owners, and failure points for the assigned seller-risk journey. Establish baselines (fraud losses, alert yield, detection time, analyst effort) reconciled with Finance before building. Maintain a labelled fraud case library and contribute to shared fraud typologies for rules, workflows, and ML models. Prioritise improvements and translate risk problems into clear technical requirements based on loss reduction, customer impact, and operational effort. Partner with Risk, Finance, and Product on seller risk tiers, payout timing, reserves, and limits. Backtest rules and risk scores, running shadow tests and phased roll-outs to measure loss reduction and customer impact. Provide analysis and recommendations to guide decisions on controls, UX, and operational efficiency. Drive controls and workflows from discovery to production rollout and long-term owner handover. Collaborate cross-functionally with Product, Engineering, Operations, Compliance, and Legal teams to align on seller-risk controls and strategy. We'd love to hear from you if you: Experience building...",
+      "required_skills": [
+        "Python",
+        "SQL"
+      ],
+      "matched_skills": [
+        "Python"
+      ],
+      "missing_skills": [
+        "SQL"
+      ],
+      "rule_based_summary": "Senior Risk Analyst at Paddle, focused on Python, SQL. Location: UK.",
+      "rule_based_application_sentence": "Your Senior Risk Analyst role interests me because it connects directly with my work around Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen SQL.",
+      "score_explanation": [
+        "The role title or description is directly aligned with AI/LLM/Data target roles.",
+        "1 of 2 extracted skills match the profile.",
+        "The location is less aligned with the preferred search area.",
+        "The offer looks more senior than the target profile.",
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
+        "Main missing or weaker skills: SQL."
+      ]
+    },
+    {
+      "id": "jobicy-167396",
+      "title": "Sr. Systems Engineer, AV & Enterprise, MEA",
+      "company": "NETGEAR",
+      "location": "UAE",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/167396-sr-systems-engineer-av-enterprise-mea",
+      "published_at": "2026-12-04",
+      "match_score": 58,
+      "priority": "medium",
+      "raw_description": "Role Overview NETGEAR is seeking a technically strong and customer-focused Senior Systems Engineer to support our Professional AV (Pro AV), Enterprise, and IT customers across the Middle East and Africa (MEA). This role combines deep expertise in AV-over-IP and enterprise networking with technical leadership throughout the sales cycle. Based in Dubai, you will act as a trusted advisor to system integrators, consultants, enterprise customers, and channel partners - influencing solution design, supporting high-profile projects, and positioning NETGEAR as the leading networking provider for modern AV and enterprise environments. Key Responsibilities • Partner with Sales, consultants, and channel partners to deliver pre-sales technical consultation, solution design, product demonstrations, and proof-of-concepts. • Design and architect converged AV/IT network solutions for enterprise, hospitality, government, education, and large venue environments. • Provide technical leadership across Ethernet switching, Wi-Fi, multicast networking, and AV-over-IP deployments. • Work closely with system integrators and consultants to ensure interoperability across AV ecosystems (encoders/decoders, DSPs, control systems, video platforms). • Serve as the technical bridge between customers, partners, and NETGEAR Support, ensuring smooth project delivery and post-sales transition. • Design secure and scalable networks using segmentation, Zero Trust principles, and role-based access for mixed AV/IT environments. • Promote and support cloud-managed networking solutions, including remote monitoring, zero-touch provisioning, and lifecycle management. • Support large-scale and high-profile deployments including smart buildings, hospitality venues, campuses, and live event environments. • Enable the regional partner ecosystem (AV integrators, consultants, distributors, MSPs) through technical training, best practices, and joint engagements. • Represent NETGEAR at regional industry events, trade shows, and partner engagements. • Serve as the voice of the customer, providing feedback to Product Management to influence product development and roadmap priorities. Required Qualifications • 8+ years of experience in Systems Engineering, Network Engineering, Pro AV Engineering, or a similar customer-facing technical role. • Proven experience working with system integrators, consultants, and enterprise customers in the MEA region. • Strong troubleshooting skills across wired, wireless, and...",
+      "required_skills": [
+        "Computer vision",
+        "Python"
+      ],
+      "matched_skills": [
+        "Computer vision",
+        "Python"
+      ],
+      "missing_skills": [],
+      "rule_based_summary": "Sr. Systems Engineer, AV & Enterprise, MEA at NETGEAR, focused on Computer vision, Python. Location: UAE.",
+      "rule_based_application_sentence": "Your Sr. Systems Engineer, AV & Enterprise, MEA role interests me because it connects directly with my work around Computer vision, Python, especially applied AI systems that move from prototype to usable product.",
       "score_explanation": [
         "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "2 of 3 extracted skills match the profile.",
+        "2 of 2 extracted skills match the profile.",
         "The location is less aligned with the preferred search area.",
-        "The offer explicitly appears junior or early-career compatible.",
-        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
-        "Main missing or weaker skills: Kubernetes."
+        "The offer looks more senior than the target profile.",
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
       ]
     },
     {
@@ -214,86 +252,6 @@
       ]
     },
     {
-      "id": "jobicy-158483",
-      "title": "Staff/Senior Software Engineer - Cloud Platform Engineering",
-      "company": "Harness",
-      "location": "USA",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/158483-staff-senior-software-engineer-cloud-platform-engineering",
-      "published_at": "2026-12-03",
-      "match_score": 49,
-      "priority": "low",
-      "raw_description": "Harness is the AI Software Delivery Platform company, led by technologist and entrepreneur Jyoti Bansal (founder of AppDynamics, acquired by Cisco for $3.7B). Harness has raised approximately $570M in funding and is valued at $5.5B, backed by leading investors including Goldman Sachs, Menlo Ventures, IVP, Unusual Ventures, Citi Ventures, and more. As AI accelerates code creation, the real bottleneck has shifted to everything after the code – testing, deployments, application security, reliability, compliance, and cost optimization. Harness brings AI and automation to this “outer loop,” helping teams ship software faster while maintaining security and governance throughout the entire software delivery lifecycle. Powered by Harness AI and the Software Delivery Knowledge Graph, the Harness Platform applies deep context and intelligent automation across the software delivery lifecycle with governance and policy-driven controls embedded throughout the platform. Over the past year, Harness powered over 185M deployments, 82M builds, 18T flag evaluations, 8M security scans, 9.1B optimized tests, 3T protected API calls, and helped manage $2.8B in cloud spend — enabling customers like United Airlines, Morningstar, and Choice Hotels to accelerate releases by up to 75%, reduce cloud costs by up to 60%, and achieve 10x DevOps efficiency. With a global team across 26 offices and 27 countries, Harness is shaping the future of AI software delivery — and we’re looking for exceptional talent to help us move even faster. Harness is the AI Software Delivery Platform company, led by technologist and entrepreneur Jyoti Bansal (founder of AppDynamics, acquired by Cisco for $3.7B). Harness has raised approximately $570M in funding and is valued at $5.5B, backed by leading investors including Goldman Sachs, Menlo Ventures, IVP, Unusual Ventures, Citi Ventures, and more. As AI accelerates code creation, the real bottleneck has shifted to everything after the code – testing, deployments, application security, reliability, compliance, and cost optimization. Harness brings AI and automation to this “outer loop,” helping teams ship software faster while maintaining security and governance throughout the entire software delivery lifecycle. Powered by Harness AI and the Software Delivery Knowledge Graph, the Harness Platform applies deep context and intelligent automation across the software delivery lifecycle with governance and policy-driven controls embedded throughout the platform...",
-      "required_skills": [
-        "AWS",
-        "Azure",
-        "GitHub Actions",
-        "Knowledge graphs",
-        "Kubernetes",
-        "Python",
-        "Terraform"
-      ],
-      "matched_skills": [
-        "GitHub Actions",
-        "Knowledge graphs",
-        "Python"
-      ],
-      "missing_skills": [
-        "AWS",
-        "Azure",
-        "Kubernetes",
-        "Terraform"
-      ],
-      "rule_based_summary": "Staff/Senior Software Engineer - Cloud Platform Engineering at Harness, focused on AWS, Azure, GitHub Actions, Knowledge graphs. Location: USA.",
-      "rule_based_application_sentence": "Your Staff/Senior Software Engineer - Cloud Platform Engineering role interests me because it connects directly with my work around GitHub Actions, Knowledge graphs, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
-      "score_explanation": [
-        "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "3 of 7 extracted skills match the profile.",
-        "The location is less aligned with the preferred search area.",
-        "The offer explicitly appears junior or early-career compatible.",
-        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
-        "Main missing or weaker skills: AWS, Azure, Kubernetes, Terraform."
-      ]
-    },
-    {
-      "id": "jobicy-157489",
-      "title": "Senior Backend Software Engineer",
-      "company": "Headway.co",
-      "location": "USA",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/157489-senior-backend-software-engineer",
-      "published_at": "2026-11-28",
-      "match_score": 46,
-      "priority": "low",
-      "raw_description": "1 in 4 people in the US have a treatable mental health condition, but most providers don't accept insurance, making therapy too expensive for most people. Headway’s mission is to fix this by building a new mental healthcare system everyone can access. We started by solving the biggest barrier to care: insurance. The admin work - credentialing, claims, payment reconciliation - is a nightmare. We've automated that. But we're going further. Over 90,000 providers across all 50 states run their practice on our software, serving over 2.6 million patients. We are building the best tools for therapists to run their entire practice, reimagining the experience of finding a therapist, and investing in the platform foundations to enable this at scale, and building much of it with AI. We aren't just a billing layer; we are becoming the platform where care actually happens. We're a Series D company with $325M+ in funding (a16z, Accel, Spark Capital, etc.), looking for exceptional people to help us achieve this mission. We want your time here to be the most meaningful experience of your career. Join us, and help change mental healthcare for the better. The Work Backend at Headway involves high-stakes logic. You’re building a reliable abstraction layer over a fragmented healthcare system. What you could work on: The Modern AI-enabled Clinical System: Help design and build the systems that store and manage clinical data. This isn't just a database; it's a high-integrity system for treatment plans, progress notes, patient history, and AI-powered clinical intelligence - from session transcript-to-note generation to automated summaries that give providers their time back. The Insurance Billing Engine: We apply AI pragmatically ( blog ) to reduce administrative burdens for providers and handle the burden of traditional billing workflows. You’ll scale the systems that handle the unique, often nonsensical rules of every major insurance payer to accurately estimate and file claims hundreds of thousands of times per month. Patient-First Infrastructure: We’re moving toward a patient-centric model. Build the backend services that power personalized care recommendations, health tracking, and longitudinal data views as well as innovative user experiences to help patients find a therapist that meets their needs Financial Integrity: Work on the ledger systems that ensure 70,000+ providers get paid accurately. This requires building for idempotency and strict consistency in a multi-pa...",
-      "required_skills": [
-        "AWS",
-        "Gemini",
-        "PostgreSQL",
-        "Python",
-        "Spark"
-      ],
-      "matched_skills": [
-        "Gemini",
-        "PostgreSQL",
-        "Python"
-      ],
-      "missing_skills": [
-        "AWS",
-        "Spark"
-      ],
-      "rule_based_summary": "Senior Backend Software Engineer at Headway.co, focused on AWS, Gemini, PostgreSQL, Python. Location: USA.",
-      "rule_based_application_sentence": "Your Senior Backend Software Engineer role interests me because it connects directly with my work around Gemini, PostgreSQL, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
-      "score_explanation": [
-        "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "3 of 5 extracted skills match the profile.",
-        "The location is less aligned with the preferred search area.",
-        "The offer looks more senior than the target profile.",
-        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
-        "Main missing or weaker skills: AWS, Spark."
-      ]
-    },
-    {
       "id": "remotive-2091212",
       "title": "Produktspezialist:in (German-speaking)",
       "company": "Creative Force ",
@@ -317,26 +275,51 @@
       ]
     },
     {
-      "id": "remotive-2091179",
-      "title": "WordPress Theme & Plugin Developer",
-      "company": "Steward Web Development",
-      "location": "Americas, LATAM, Canada, USA timezones",
+      "id": "remotive-1749306",
+      "title": "Freelance Copywriter",
+      "company": "Coalition Technologies ",
+      "location": "Worldwide",
       "source": "Remotive",
-      "url": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179",
-      "published_at": "2026-11-24",
-      "match_score": 39,
+      "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
+      "published_at": "2026-12-02",
+      "match_score": 40,
       "priority": "low",
-      "raw_description": "About the Role We're seeking a talented Fullstack WordPress Developer with strong expertise in custom theme and plugin development. You'll work on WordPress projects, including theme and plugin development, and potentially some Joomla projects (with appropriate support, depending on your familiarity). This is a contract role for full-time work over a 5 month contract. However, you'll work as if you were a full-time employee, participating in team meetings, communicating via Slack, and coordinating with other people on our team. Key Responsibilities Build custom WordPress themes that closely match designs with meticulous attention to detail Develop custom WordPress plugins with clean, well-structured code Take ownership of WordPress projects from concept to completion Refactor and update existing themes and templates Address other occasional full-stack developer tasks as needed for non-WordPress systems and situations (e.g. newsletter development) Provide limited support for clients who have issues or problems (secondary responsibility) Work Hours & Meetings You must be available to participate in meetings between 8:00 AM – 12:00 PM Los Angeles time (UTC-8) Your work hours will be negotiable. However, this is a full-time position, and the condition of this contract work is that you only work on our projects and on a full-time basis. Preference will be given to candidates that can closely align with our US timezone schedule. You have: At least 4 years of experience building custom WordPress themes and plugins Strong front-end development skills with an eye for detail Deep understanding of code organization, patterns, and OOP Strong English communication skills (written and verbal) The ability to work independently and complete objectives without explicit direction The ability to deliver polished work, self-review, and catch bugs before others do. This means that for any front-end development you do, it should be near pixel-perfect in alignment with the design you're working from.",
+      "raw_description": "CT Marketing Agency is seeking skilled Freelance Copywriters to write high-quality, SEO-driven content for eCommerce and lead generation websites. This is a freelance, project-based writing role. The ideal candidate has excellent English writing skills, strong research ability, and experience writing content that follows detailed, client-specific guidelines. Projects commonly include category pages, product descriptions, blog posts, SEO landing pages, and website copy. About the Role Our client base is constantly evolving, and writers may create content across a wide range of industries, including: Fashion, including mass-market and luxury brands Skincare and beauty Tech and software Finance and investing Law, including family law, divorce, and product liability Education Home improvement Automobiles and motorcycles Health and wellness Medical and clinical fields Digital marketing SEO, PR, advertising, and marketing Writers with experience in highly specialized industries such as tech, finance, law, health, medical, SEO, PR, advertising, or marketing are strongly encouraged to apply. Responsibilities Write clear, engaging, SEO-friendly content for eCommerce and lead generation websites Create category pages, product descriptions, blog posts, landing pages, and website copy Research client industries, products, services, audiences, and competitors Follow detailed client guidelines and adapt to different brand voices Blend SEO best practices with brand priorities and conversion-focused writing Complete assignments by deadline and communicate professionally with the team Qualifications Excellent English writing, grammar, editing, and proofreading skills 2 to 4 years of professional, non-academic writing experience preferred Strong understanding of SEO writing best practices Ability to research unfamiliar industries and technical topics Ability to write creative, engaging, accurate, and ROI-focused content Portfolio featuring published work preferred Experience in specialized industries strongly preferred Compensation Writers are paid on a per-word basis. Rates are assessed according to our KPI rubric. Initial compensation is up to $0.06 per word, with $0.034 per word being the most typical rate This equals approximately $30 or $17 per 500-word page After 400 live pages, the top rate increases to $0.064 per word, with $0.038 per word being the most typical rate After 800 live pages, the top rate increases to $0.07 per word, with $0.044 per word being the mo...",
       "required_skills": [],
       "matched_skills": [],
       "missing_skills": [],
-      "rule_based_summary": "WordPress Theme & Plugin Developer at Steward Web Development, focused on AI/data skills. Location: Americas, LATAM, Canada, USA timezones.",
-      "rule_based_application_sentence": "Your WordPress Theme & Plugin Developer role interests me because it connects directly with my work around AI engineering, especially applied AI systems that move from prototype to usable product.",
+      "rule_based_summary": "Freelance Copywriter at Coalition Technologies , focused on AI/data skills. Location: Worldwide.",
+      "rule_based_application_sentence": "Your Freelance Copywriter role interests me because it connects directly with my work around AI engineering, especially applied AI systems that move from prototype to usable product.",
       "score_explanation": [
         "The role is adjacent to the target profile but not a direct AI Engineer match.",
         "0 of 0 extracted skills match the profile.",
         "The location is less aligned with the preferred search area.",
-        "The seniority is not explicit, so the project treats it as moderately compatible."
+        "The offer looks more senior than the target profile.",
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
+      ]
+    },
+    {
+      "id": "jobicy-166955",
+      "title": "Lead Program Manager, AI & Work Transformation",
+      "company": "Socure",
+      "location": "USA",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/166955-lead-program-manager-ai-work-transformation",
+      "published_at": "2026-12-04",
+      "match_score": 40,
+      "priority": "low",
+      "raw_description": "Why Socure ? Socure is building the identity trust infrastructure for the digital economy — verifying 100% of good identities in real time and stopping fraud before it starts. The mission is big, the problems are complex, and the impact is felt by businesses, governments, and millions of people every day. We hire people who want that level of responsibility. People who move fast, think critically, act like owners, and care deeply about solving customer problems with precision. If you want predictability or narrow scope, this won’t be your place. If you want to help build the future of identity with a team that holds a high bar for itself — keep reading. About Socure Socure is the leading platform for digital identity verification, fraud prevention, and compliance. We help the largest enterprises make accurate identity and risk decisions with the speed, precision, and trust required in a digital-first world. Job Overview As the Lead Program Manager, AI and Work Transformation at Socure, you will bring program management and strategic structure to our enterprise AI efforts across Internal Transformation, AIDLC, and the Agentic Flywheel initiatives. You will partner with business and technical leaders to translate priorities into clear plans, coordinate cross-functional execution, manage dependencies, and make progress and decisions visible. You will also shape how we approach enablement, change management, and adoption across these efforts, including facilitating AI governance forums and delivering practical programming that helps teams apply AI to their work. This role is ideal for someone who can navigate complex initiatives with senior technical stakeholders while understanding the people, processes, and behaviors needed to make change stick. You will combine disciplined project management with strategic thinking, helping teams align on ownership, work through ambiguity, and turn AI priorities into measurable improvements in how Socure operates, builds, and delivers value. Job Responsibilities AI Operations & Enablement • Lead program planning and coordination across Internal Transformation, AI-DLC, the Agentic Flywheel and customer-facing AI initiatives. Align stakeholders and track milestones, owners, dependencies and risks, with enablement and change management built into each pillar's plan. • Run portfolio intake and prioritization with executive sponsors and pillar leaders. Bring together business value, team capacity, dependencies and readiness i...",
+      "required_skills": [],
+      "matched_skills": [],
+      "missing_skills": [],
+      "rule_based_summary": "Lead Program Manager, AI & Work Transformation at Socure, focused on AI/data skills. Location: USA.",
+      "rule_based_application_sentence": "Your Lead Program Manager, AI & Work Transformation role interests me because it connects directly with my work around AI engineering, especially applied AI systems that move from prototype to usable product.",
+      "score_explanation": [
+        "The role is adjacent to the target profile but not a direct AI Engineer match.",
+        "0 of 0 extracted skills match the profile.",
+        "The location is less aligned with the preferred search area.",
+        "The offer looks more senior than the target profile.",
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
       ]
     },
     {
