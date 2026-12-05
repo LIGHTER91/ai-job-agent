@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:43:01Z",
+  "generated_at": "2026-12-05T15:30:49Z",
   "search_agent": {
     "queries": [
       "AI Engineer",
@@ -74,103 +74,123 @@
   },
   "jobs": [
     {
-      "id": "jobicy-167194",
-      "title": "Senior MLOps Engineer - Edge",
-      "company": "Hudl",
-      "location": "Spain,  UK",
+      "id": "jobicy-167554",
+      "title": "AI/ML Engineer - freelancer",
+      "company": "Lingaro",
+      "location": "Poland",
       "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/167194-senior-mlops-engineer-edge",
-      "published_at": "2026-12-04",
+      "url": "https://jobicy.com/jobs/167554-ai-ml-engineer-freelancer",
+      "published_at": "2026-12-05",
       "match_score": 70,
       "priority": "medium",
-      "raw_description": "At Hudl , we build great teams. We hire the best of the best to ensure you’re working with people you can constantly learn from. You’re trusted to get your work done your way while testing the limits of what’s possible and what’s next. We work hard to provide a culture where everyone feels supported, and our employees feel it—their votes helped us become one of the Top 100 Inspiring Workplaces . We think of ourselves as the team behind the team, supporting the lifelong impact sports can have: the lessons in teamwork and dedication; the influence of inspiring coaches; and the opportunities to reach new heights. That’s why we help teams from all over the world see their game differently. Our products make it easier for coaches and athletes at any level to capture video, analyze data, share highlights and more. Ready to join us? Your Role We're hiring a Senior MLOps Engineer for our Hardware Group to build and scale the machine learning infrastructure that powers Focus, our line of smart cameras. You'll own the edge deployment pipelines that transport neural networks from training clusters to tens of thousands of devices globally, and contribute to the platform that compiles trained models into optimised inference engines for devices like the Jetson Orin, building the \"nervous system\" for the next generation of automated sports capture. As a Senior MLOps Engineer, you'll: Build scalable Edge infrastructure. You'll design, develop, and maintain the delivery systems that enable us to deploy models to fleets of devices. Own the model compilation platform. You'll build and maintain the pipeline that takes trained models and produces optimised, hardware-specific inference engines — managing TensorRT compilation, precision trade-offs (FP16/INT8), calibration, and engine validation to ensure models run reliably and efficiently on target devices. Work with cross-functional teams. You'll collaborate with Data Scientists, Embedded Engineers, and Product Managers to ensure smooth integration of complex features and capabilities Drive automation and reliability. You'll implement infrastructure to silently test candidate models on production devices and build telemetry pipelines to monitor drift, thermal impact, and inference latency in the wild. Solve complex physical challenges. You'll tackle the unique constraints of the edge - building resilient update mechanisms for low-bandwidth environments, optimising for limited storage, and ensuring devices recover gracefully...",
+      "raw_description": "Tasks: Build and continuously evolve shared AI capabilities, reusable services, and engineering accelerators that can be adopted across multiple construction software products. Design and implement production-grade AI systems including LLM-based experiences, retrieval pipelines, tool use, orchestration layers, and agentic workflows. Create human- and machine-executable technical artifacts such as specs, evals, interface definitions, and workflow contracts that improve clarity, speed, and quality of delivery. Define and apply evaluation-driven development loops for AI systems, covering quality, reliability, latency, cost, grounding, and other relevant performance dimensions. Partner with product teams to identify high-value cross-product opportunities, support integration of shared capabilities, and recommend patterns without owning product-specific architecture decisions. Contribute to AI-native engineering practices inside the team through Spec-Driven Development, AI-assisted development workflows, automated testing, and intelligent engineering agents. Apply practical standards and guardrails for AI reliability, observability, governance, security, and responsible production use of AI solutions delivered by the central team. Prototype and validate new technical approaches quickly, turning emerging AI capabilities into scalable building blocks with clear business relevance. Support and guide other engineers through technical collaboration, peer review, and knowledge sharing in modern AI engineering and experimentation. Work closely with AI PM / PO, engineering, and business stakeholders to align implementation choices with customer value, delivery feasibility, and measurable outcomes. What We're Looking For: At least 5+ years of hands-on software engineering experience, including significant work on production-grade AI or data-intensive systems in complex delivery environments. Excellent Python programming skills. Proficiency in Azure / AWS cloud platforms. Hands-on experience with Generative AI technologies and applications. Strong practical understanding of LLMs, retrieval-augmented generation, tool use, agents, and their real-world trade-offs, limitations, and failure modes. Experience designing and operating end-to-end AI systems across APIs, application services, data pipelines, retrieval layers, evaluation workflows, and cloud infrastructure. Ability to define measurable quality criteria and evaluation approaches for AI systems, balancing customer...",
       "required_skills": [
         "AWS",
-        "Docker",
-        "GitHub Actions",
-        "MLOps",
-        "Python"
+        "Azure",
+        "LLM",
+        "Python",
+        "RAG"
       ],
       "matched_skills": [
-        "Docker",
-        "GitHub Actions",
-        "Python"
+        "LLM",
+        "Python",
+        "RAG"
       ],
       "missing_skills": [
         "AWS",
-        "MLOps"
+        "Azure"
       ],
-      "rule_based_summary": "Senior MLOps Engineer - Edge at Hudl, focused on AWS, Docker, GitHub Actions, MLOps. Location: Spain,  UK.",
-      "rule_based_application_sentence": "Your Senior MLOps Engineer - Edge role interests me because it connects directly with my work around Docker, GitHub Actions, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
+      "rule_based_summary": "AI/ML Engineer - freelancer at Lingaro, focused on AWS, Azure, LLM, Python. Location: Poland.",
+      "rule_based_application_sentence": "Your AI/ML Engineer - freelancer role interests me because it connects directly with my work around LLM, Python, RAG, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
       "score_explanation": [
         "The role title or description is directly aligned with AI/LLM/Data target roles.",
         "3 of 5 extracted skills match the profile.",
         "The location is less aligned with the preferred search area.",
         "The offer looks more senior than the target profile.",
         "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
-        "Main missing or weaker skills: AWS, MLOps."
+        "Main missing or weaker skills: AWS, Azure."
       ]
     },
     {
-      "id": "jobicy-167427",
-      "title": "Senior Risk Analyst",
-      "company": "Paddle",
-      "location": "UK",
+      "id": "jobicy-167553",
+      "title": "AI DevOps Engineer",
+      "company": "Lingaro",
+      "location": "Poland",
       "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/167427-senior-risk-analyst",
-      "published_at": "2026-12-04",
-      "match_score": 67,
+      "url": "https://jobicy.com/jobs/167553-ai-devops-engineer",
+      "published_at": "2026-12-05",
+      "match_score": 69,
       "priority": "medium",
-      "raw_description": "What do we do? Paddle offers digital product companies a completely different approach to their payment infrastructure. Instead of assembling and maintaining a complex stack of payments-related apps and services, we’re a Merchant of Record for our customers. That means we take away 100% of the pain of payment fragmentation. It’s faster, safer, cheaper, and, above all, way better. We’re backed by investors including KKR, FTV Capital, Kindred, Notion, and 83North and serve over 10,000 software sellers in 245 territories globally. The role: Own the delivery and optimisation of agreed seller-risk controls and workflows, improving fraud loss, customer friction and operational efficiency within defined risk journeys. Paddle’s Merchant of Record model makes risk a critical part of the product and its economics. This role will work with relevant partners to understand assigned seller-risk journeys, identify measurable improvements, turn agreed priorities into controls and workflows, prove their effect in production, and hand over stable capabilities to their long-term owners. This is not a strategy-only role and it is not ownership of a large operational team. It is a hands-on delivery role at the intersection of risk, data, product, engineering and operations. What you'll do: Explore data, test hypotheses, and prototype controls using SQL, Python, statistics, and AI tools. Document data, decisions, controls, owners, and failure points for the assigned seller-risk journey. Establish baselines (fraud losses, alert yield, detection time, analyst effort) reconciled with Finance before building. Maintain a labelled fraud case library and contribute to shared fraud typologies for rules, workflows, and ML models. Prioritise improvements and translate risk problems into clear technical requirements based on loss reduction, customer impact, and operational effort. Partner with Risk, Finance, and Product on seller risk tiers, payout timing, reserves, and limits. Backtest rules and risk scores, running shadow tests and phased roll-outs to measure loss reduction and customer impact. Provide analysis and recommendations to guide decisions on controls, UX, and operational efficiency. Drive controls and workflows from discovery to production rollout and long-term owner handover. Collaborate cross-functionally with Product, Engineering, Operations, Compliance, and Legal teams to align on seller-risk controls and strategy. We'd love to hear from you if you: Experience building...",
+      "raw_description": "Seeking a Lead AI DevOps Engineer to oversee design and delivery of advanced AI/ML/GenAI solutions. The role combines cloud engineering and automation with hands-on leadership in deploying and integrating LLM/SLM models into enterprise applications, ensuring security, scalability, and operational excellence. Tasks: The person will act as a senior member of the Data Science & AI Competency Center, AI Engineering team, guiding delivery and coordinating workstreams. Leading architecture and deployment of AI/ML/GenAI solutions (LLM/SLM at scale). Driving automation of infrastructure, model lifecycle and inference pipelines. Overseeing CI/CD processes for AI/ML/GenAI workloads. Designing secure, scalable cloud infrastructures (Azure-focused). Acting as technical advisor for stakeholders and client-facing solution design. Mentoring engineers, promoting best practices, and fostering innovation in GenAI adoption. Coordinating cross-functional teams to align AI engineering with business outcomes. Ensuring cost optimization, monitoring and compliance across environments. What We're Looking For: 5+ years in DevOps/Cloud Engineering with AI/ML/GenAI project experience. Proven experience deploying LLMs/SLMs (model serving, inference optimization, RAG, GenAI apps). Expert proficiency in Linux and macOS administration; Windows a plus. Advanced Python and scripting (Bash/PowerShell) for automation and integration. Deep knowledge of IaC (Terraform, Ansible) and CI/CD (Azure DevOps, GitHub Actions, Jenkins). Strong expertise in Azure cloud, Kubernetes, and enterprise AI/ML platforms. Track record in delivering secure, production-ready solutions for AI/ML/GenAI. Familiarity with monitoring, observability and FinOps practices. Excellent leadership, communication and mentoring skills. Fluency in written and spoken English. Compensation Additional Information",
       "required_skills": [
+        "Azure",
+        "GitHub Actions",
+        "Kubernetes",
+        "LLM",
         "Python",
-        "SQL"
+        "RAG",
+        "Terraform"
       ],
       "matched_skills": [
-        "Python"
+        "GitHub Actions",
+        "LLM",
+        "Python",
+        "RAG"
       ],
       "missing_skills": [
-        "SQL"
+        "Azure",
+        "Kubernetes",
+        "Terraform"
       ],
-      "rule_based_summary": "Senior Risk Analyst at Paddle, focused on Python, SQL. Location: UK.",
-      "rule_based_application_sentence": "Your Senior Risk Analyst role interests me because it connects directly with my work around Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen SQL.",
+      "rule_based_summary": "AI DevOps Engineer at Lingaro, focused on Azure, GitHub Actions, Kubernetes, LLM. Location: Poland.",
+      "rule_based_application_sentence": "Your AI DevOps Engineer role interests me because it connects directly with my work around GitHub Actions, LLM, Python, RAG, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen Azure.",
       "score_explanation": [
         "The role title or description is directly aligned with AI/LLM/Data target roles.",
-        "1 of 2 extracted skills match the profile.",
+        "4 of 7 extracted skills match the profile.",
         "The location is less aligned with the preferred search area.",
         "The offer looks more senior than the target profile.",
         "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
-        "Main missing or weaker skills: SQL."
+        "Main missing or weaker skills: Azure, Kubernetes, Terraform."
       ]
     },
     {
-      "id": "jobicy-167396",
-      "title": "Sr. Systems Engineer, AV & Enterprise, MEA",
-      "company": "NETGEAR",
-      "location": "UAE",
+      "id": "jobicy-167555",
+      "title": "Azure Data Architect",
+      "company": "Lingaro",
+      "location": "Poland",
       "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/167396-sr-systems-engineer-av-enterprise-mea",
-      "published_at": "2026-12-04",
-      "match_score": 58,
+      "url": "https://jobicy.com/jobs/167555-azure-data-architect",
+      "published_at": "2026-12-05",
+      "match_score": 67,
       "priority": "medium",
-      "raw_description": "Role Overview NETGEAR is seeking a technically strong and customer-focused Senior Systems Engineer to support our Professional AV (Pro AV), Enterprise, and IT customers across the Middle East and Africa (MEA). This role combines deep expertise in AV-over-IP and enterprise networking with technical leadership throughout the sales cycle. Based in Dubai, you will act as a trusted advisor to system integrators, consultants, enterprise customers, and channel partners - influencing solution design, supporting high-profile projects, and positioning NETGEAR as the leading networking provider for modern AV and enterprise environments. Key Responsibilities • Partner with Sales, consultants, and channel partners to deliver pre-sales technical consultation, solution design, product demonstrations, and proof-of-concepts. • Design and architect converged AV/IT network solutions for enterprise, hospitality, government, education, and large venue environments. • Provide technical leadership across Ethernet switching, Wi-Fi, multicast networking, and AV-over-IP deployments. • Work closely with system integrators and consultants to ensure interoperability across AV ecosystems (encoders/decoders, DSPs, control systems, video platforms). • Serve as the technical bridge between customers, partners, and NETGEAR Support, ensuring smooth project delivery and post-sales transition. • Design secure and scalable networks using segmentation, Zero Trust principles, and role-based access for mixed AV/IT environments. • Promote and support cloud-managed networking solutions, including remote monitoring, zero-touch provisioning, and lifecycle management. • Support large-scale and high-profile deployments including smart buildings, hospitality venues, campuses, and live event environments. • Enable the regional partner ecosystem (AV integrators, consultants, distributors, MSPs) through technical training, best practices, and joint engagements. • Represent NETGEAR at regional industry events, trade shows, and partner engagements. • Serve as the voice of the customer, providing feedback to Product Management to influence product development and roadmap priorities. Required Qualifications • 8+ years of experience in Systems Engineering, Network Engineering, Pro AV Engineering, or a similar customer-facing technical role. • Proven experience working with system integrators, consultants, and enterprise customers in the MEA region. • Strong troubleshooting skills across wired, wireless, and...",
+      "raw_description": "Growth through diversity, equity, and inclusion. As an ethical business, we do what is right — including ensuring equal opportunities and fostering a safe, respectful workplace for each of us. We believe diversity fuels both personal and business growth. We're committed to building an inclusive community where all our people thrive regardless of their backgrounds, identities, or other personal characteristics. What you'll be doing: Provides a standard common business vocabulary, expresses strategic data requirements, outlines high level integrated designs to meet these requirements. Define and implement data governance policies, procedures, and frameworks to ensure data integrity and compliance. Collaborate with stakeholders to align data strategy with business goals and objectives, document current and target state in the form of business process and data journey diagrams. Design and develop conceptual, logical, and physical data models that meet business requirements and align with the overall data strategy. Define data standards, naming conventions, and data classification guidelines. Ensure data models are scalable, efficient, and optimized for performance. Evaluate and select appropriate database technologies and solutions based on organizational needs and requirements. Design and oversee the implementation of data platforms, including relational databases, NoSQL databases, data warehousing, and Big Data solutions. Optimize database performance, ensure data security, and implement backup and recovery strategies. Design data integration solutions, including Extract, Transform, Load (ETL) processes and data pipelines, document source to target mappings. Collaborate with IT team and data experts to identify opportunities for data acquisition. Understand and follow data architecture patterns for various types of data systems, e.g. data lake platforms, master data management systems, ML enriched data flows. Implement data profiling and data cleansing processes to identify and resolve data quality issues. Establish data quality standards and implement processes to measure, monitor, and improve data quality. Facilitate discussions and workshops to gather requirements and align data initiatives with business goals, prepare data inventory documentation. Communicate complex technical concepts effectively to both technical and non-technical stakeholders. Stay abreast of industry trends and emerging technologies in data management, analytics, and security. Eva...",
       "required_skills": [
-        "Computer vision",
-        "Python"
+        "Azure",
+        "GitHub Actions",
+        "LLM",
+        "Python",
+        "SQL",
+        "Spark"
       ],
       "matched_skills": [
-        "Computer vision",
+        "GitHub Actions",
+        "LLM",
         "Python"
       ],
-      "missing_skills": [],
-      "rule_based_summary": "Sr. Systems Engineer, AV & Enterprise, MEA at NETGEAR, focused on Computer vision, Python. Location: UAE.",
-      "rule_based_application_sentence": "Your Sr. Systems Engineer, AV & Enterprise, MEA role interests me because it connects directly with my work around Computer vision, Python, especially applied AI systems that move from prototype to usable product.",
+      "missing_skills": [
+        "Azure",
+        "SQL",
+        "Spark"
+      ],
+      "rule_based_summary": "Azure Data Architect at Lingaro, focused on Azure, GitHub Actions, LLM, Python. Location: Poland.",
+      "rule_based_application_sentence": "Your Azure Data Architect role interests me because it connects directly with my work around GitHub Actions, LLM, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen Azure.",
       "score_explanation": [
-        "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "2 of 2 extracted skills match the profile.",
+        "The role title or description is directly aligned with AI/LLM/Data target roles.",
+        "3 of 6 extracted skills match the profile.",
         "The location is less aligned with the preferred search area.",
         "The offer looks more senior than the target profile.",
-        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
+        "Main missing or weaker skills: Azure, SQL, Spark."
       ]
     },
     {
