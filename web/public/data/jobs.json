@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T19:06:17Z",
+  "generated_at": "2026-12-08T18:11:25Z",
   "search_agent": {
     "queries": [
       "AI Engineer",
@@ -114,79 +114,109 @@
       ]
     },
     {
-      "id": "jobicy-167956",
-      "title": "Revenue Operations Manager",
-      "company": "Influ2",
-      "location": "USA",
+      "id": "jobicy-168056",
+      "title": "Data Analyst",
+      "company": "Everway",
+      "location": "UK",
       "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/167956-revenue-operations-manager-3",
-      "published_at": "2026-12-07",
-      "match_score": 48,
+      "url": "https://jobicy.com/jobs/168056-data-analyst-5",
+      "published_at": "2026-12-08",
+      "match_score": 47,
       "priority": "low",
-      "raw_description": "Influ2 brings ABM to the contact level. With Influ2, you can act on contact-level intent, reach specific buyers with ads, orchestrate journeys across channels, and make the revenue impact clear. 200+ enterprises and mid-market companies worldwide, including industry leaders such as Snowflake, AppsFlyer, and Capgemini, love our technology. We hope you will love it too. Who we are looking for: You'll own the Salesforce data, reporting, and analytics that Sales, Customer Success, and Finance run on, plus the automations and AI tools that keep them accurate. This is a hands-on role reporting to the Director of Revenue Operations. It's a generalist role on a small team: supporting Sales, Customer Success, and Finance is your main focus, and you'll pick up whatever else the revenue team needs. Our business runs on subscription revenue, so accurate deal data matters. You'll help define the metrics everyone uses, so every report and every AI tool gives the same answer. What you’ll do: Sales: Build pipeline and forecast reporting against revenue targets, and support territory planning, account prioritization, and segmentation with data. Customer Success: Report on retention, expansion, and churn drivers. Help define and automate customer health and adoption metrics. Finance: Own the accuracy of Salesforce revenue reporting, including renewals and recurring revenue. Support compensation and other finance processes, and lead the move from spreadsheets into systems of record. Deal desk and data quality: Review deals and make sure they're recorded correctly in Salesforce. Keep renewals and expansions accurate as contracts change, and maintain clean, consistent CRM data across connected systems. Systems and automation: Own Salesforce administration and build automations such as Flows and approval processes. Partner with Product and Product Marketing to set up products and pricing. Maintain and improve integrations, and ensure systems and reporting are ready for product launches. AI and documentation: Build and maintain the Claude skills and dashboards the revenue team uses every day. Own the documentation and shared metric definitions that both people and AI tools rely on. Your experience: 4+ years in RevOps, SalesOps, Business Systems, or revenue analytics at a B2B SaaS company. Strong Salesforce reporting and admin skills (Flows, approvals). Salesforce Admin Certification is a plus. Proficiency in SQL, n8n, and experience working with a data warehouse like BigQuery...",
+      "raw_description": "Every mind is unique. Yet much of the world is still built for what’s considered \"normal,\" leaving too many people behind. At Everway , we change that by creating technology that helps everyone understand and be understood. By understanding and addressing the unique needs of each individual, we're creating a world where differences are recognized and valued. Our careers fit real life. When you join us, you’re not just taking a job. You’re joining a movement to build a more neuroinclusive world. We’re a global community of over 800 employees spanning North America, UK, Europe, Australia, and New Zealand. A career here is purposeful and fast-moving, with clear expectations, modern tools, and the clarity to focus on what matters most. Our people are supported and encouraged to show up as they are, with different ways of thinking welcomed and valued. We pride ourselves on our core values that are embedded within our culture. These are to be curious, have courage, and commit fully . Join us at Everway - together, we can unlock the full potential of every mind. About the role Everway is building a modern data capability to help teams make better decisions across the business. As a Data Analyst, you'll work with colleagues across Information Systems and other functions to transform data into meaningful insight that supports operational, commercial and product decisions. You'll be part of our Data Team, helping maintain high-quality data, developing reporting, and identifying trends that enable the business to act with confidence. Main Responsibilities In this role, you will: Collect, clean and analyse data from a variety of sources. Help maintain data quality, accuracy and consistency. Develop and maintain data models, dashboards and reports. Work with stakeholders to understand data requirements and business questions. Analyse trends and patterns to generate actionable insights. Present findings clearly to both technical and non-technical audiences. Support data-driven initiatives across the business. Contribute to the design and implementation of data-driven solutions. Keep up to date with developments in data analysis tools and best practice. Essential Criteria Degree or equivalent practical experience in a quantitative discipline such as mathematics, statistics, computer science or software engineering. 2+ years' experience in a Data Analyst or similar role. Proficiency with SQL, Excel and at least one analytical programming language such as Python or R. U...",
       "required_skills": [
-        "Computer vision",
         "Python",
         "SQL"
       ],
       "matched_skills": [
-        "Computer vision",
         "Python"
       ],
       "missing_skills": [
         "SQL"
       ],
-      "rule_based_summary": "Revenue Operations Manager at Influ2, focused on Computer vision, Python, SQL. Location: USA.",
-      "rule_based_application_sentence": "Your Revenue Operations Manager role interests me because it connects directly with my work around Computer vision, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen SQL.",
+      "rule_based_summary": "Data Analyst at Everway, focused on Python, SQL. Location: UK.",
+      "rule_based_application_sentence": "Your Data Analyst role interests me because it connects directly with my work around Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen SQL.",
       "score_explanation": [
         "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "2 of 3 extracted skills match the profile.",
+        "1 of 2 extracted skills match the profile.",
         "The location is less aligned with the preferred search area.",
-        "The offer looks more senior than the target profile.",
+        "The seniority is not explicit, so the project treats it as moderately compatible.",
         "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
         "Main missing or weaker skills: SQL."
       ]
     },
     {
-      "id": "jobicy-167960",
-      "title": "Cloud Database Administrator",
-      "company": "Quest Analytics",
-      "location": "USA",
+      "id": "jobicy-168064",
+      "title": "Senior Data Analyst",
+      "company": "Everway",
+      "location": "UK",
       "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/167960-cloud-database-administrator",
-      "published_at": "2026-12-07",
-      "match_score": 41,
+      "url": "https://jobicy.com/jobs/168064-senior-data-analyst-7",
+      "published_at": "2026-12-08",
+      "match_score": 45,
       "priority": "low",
-      "raw_description": "For more than 20 years, Quest Analytics has been healthcare’s trusted enterprise-level provider network management solution, helping payers, regulators, and health systems create compliant and compelling provider networks that improve access to quality healthcare for more than 300 million Americans. As a Cloud Database Administrator on our DevOps team, you will own the performance, security, and reliability of the cloud data platforms behind our analytics and business-critical applications, with a primary focus on Databricks, Snowflake, and SQL Server. You will partner with Data Engineering, DevOps, and Software Engineering to keep those platforms fast, secure, and cost-effective as Quest Analytics grows. We want a hands-on owner who studies workload trends, spots performance and cost problems early, and brings recommendations to Engineering proactively. What You'll Do Administer Databricks workspaces, compute resources, SQL warehouses, and access controls for performance, security, and reliability. Manage Snowflake virtual warehouses, resource monitors, role-based access, performance tuning, and cost. Administer SQL Server instances, including patching and upgrades, Always On availability groups, index and statistics maintenance, execution plan tuning, security, and capacity planning. Review query performance, storage, compute usage, and cost trends on a regular basis, then bring prioritized recommendations to Engineering and DevOps before issues reach users. Troubleshoot production incidents, lead root cause analysis, and put preventive measures in place. Partner with Data Engineering and development teams to optimize SQL queries, data pipelines, and workloads. Lead cloud data architecture work, including platform integrations, data migrations, and infrastructure improvements. Build monitoring, alerting, and automation that raise availability and reduce manual administration. Set and maintain security standards, access controls, and governance practices across our cloud data platforms. Support backup, recovery, disaster recovery, and business continuity strategies for each platform. Document operational procedures and platform administration standards. Use AI-powered tools to improve database administration, monitoring, troubleshooting, and automation. Share technical guidance and mentor teammates. What You'll Need Bachelor’s degree in Computer Science, Information Systems, Engineering, or a related field, or equivalent work experience. 7+ years of da...",
+      "raw_description": "Every mind is unique. Yet much of the world is still built for what’s considered \"normal,\" leaving too many people behind. At Everway , we change that by creating technology that helps everyone understand and be understood. By understanding and addressing the unique needs of each individual, we're creating a world where differences are recognized and valued. Our careers fit real life. When you join us, you’re not just taking a job. You’re joining a movement to build a more neuroinclusive world. We’re a global community of over 800 employees spanning North America, UK, Europe, Australia, and New Zealand. A career here is purposeful and fast-moving, with clear expectations, modern tools, and the clarity to focus on what matters most. Our people are supported and encouraged to show up as they are, with different ways of thinking welcomed and valued. We pride ourselves on our core values that are embedded within our culture. These are to be curious, have courage, and commit fully . Join us at Everway - together, we can unlock the full potential of every mind. About the role Everway's products support learners with diverse needs across a broad portfolio, from assistive technology and accessibility tools to specialised learning platforms. Understanding how our products are used, the impact they have and how we can improve them is central to making better product and business decisions. We're looking for a Senior Data Analyst to join our new Analytics & Decision Intelligence team. You'll work closely with product teams to understand adoption, engagement, retention and impact, while contributing to wider analytical opportunities across Everway. You’ll be curious, keen to explore and quick to learn new technologies. We believe the decision, not the model or the dashboard, is the product, and we measure success by whether our solutions are used and improve decision-making. We’re a hands-on team: we build as well as analyse, and we proactively look for problems worth solving. Our work ranges from analysis and dashboards to analytical applications that combine statistics, machine learning, AI and software engineering. Over time, we’ll help colleagues build their own solutions safely, within guardrails we set. This role offers an opportunity to build on your analytical experience and develop your capabilities across the full lifecycle of data products, including software engineering, deployment, MLOps, infrastructure as code, solution architecture, machine learning...",
       "required_skills": [
-        "Azure",
-        "Docker",
         "GitHub Actions",
-        "Kubernetes",
+        "LLM",
+        "MLOps",
+        "NLP",
         "Python",
         "SQL",
         "Terraform"
       ],
       "matched_skills": [
-        "Docker",
         "GitHub Actions",
+        "LLM",
+        "NLP",
         "Python"
       ],
       "missing_skills": [
-        "Azure",
-        "Kubernetes",
+        "MLOps",
         "SQL",
         "Terraform"
       ],
-      "rule_based_summary": "Cloud Database Administrator at Quest Analytics, focused on Azure, Docker, GitHub Actions, Kubernetes. Location: USA.",
-      "rule_based_application_sentence": "Your Cloud Database Administrator role interests me because it connects directly with my work around Docker, GitHub Actions, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen Azure.",
+      "rule_based_summary": "Senior Data Analyst at Everway, focused on GitHub Actions, LLM, MLOps, NLP. Location: UK.",
+      "rule_based_application_sentence": "Your Senior Data Analyst role interests me because it connects directly with my work around GitHub Actions, LLM, NLP, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen MLOps.",
       "score_explanation": [
         "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "3 of 7 extracted skills match the profile.",
+        "4 of 7 extracted skills match the profile.",
         "The location is less aligned with the preferred search area.",
         "The offer looks more senior than the target profile.",
         "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
-        "Main missing or weaker skills: Azure, Kubernetes, SQL, Terraform."
+        "Main missing or weaker skills: MLOps, SQL, Terraform."
+      ]
+    },
+    {
+      "id": "jobicy-168080",
+      "title": "Business Manager, Valuations and Forecasting",
+      "company": "Mission Lane",
+      "location": "USA",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/168080-business-manager-valuations-and-forecasting",
+      "published_at": "2026-12-08",
+      "match_score": 43,
+      "priority": "low",
+      "raw_description": "Mission Lane is combining the power of data, technology, and exceptional service to pave a clear way forward for millions of people on the path to financial success. By attracting top talent and leveraging cutting-edge technology, we’re enabling people to unlock real financial progress. Sound like a mission you can get behind? We’re looking for a Business Manager to own strategic analysis for our Forecasting and Valuations function, reporting to the Director of Analytics, Forecasting and Valuations. The Forecasting and Valuations team sits at the intersection of data analytics, business strategy, and corporate finance. It builds the cash flow models, credit loss forecasts, and credit risk analyses that shape credit policy and underwriting for our Acquisitions and Portfolio Management teams. The impact you’ll make: A new customer applies for her first Mission Lane card. She doesn’t have much credit history yet, but she has goals she’s working toward and a record of effort that a single score can’t capture. Our forecasts of how accounts like hers perform over time give our underwriting a fuller picture than one number can. She gets the yes she’s hoping for. With each on-time payment, she builds a credit history that can open doors. As Business Manager, you’ll use your analytical skills and business acumen to build those forecasts, so people are seen for their full story, every day. Acquisitions and Portfolio Management both rely on these cash flow forecasts for their underwriting and strategy decisions. You’ll keep the assumptions underneath them consistent, so both teams work from the same picture. As Mission Lane keeps growing, you’ll set your own roadmap with Credit leadership and present your work to our C-suite. The analyses you choose to pursue will help shape where the company invests next. What you’ll own: Cash flow models, credit loss forecasts, and credit risk analyses that support underwriting and portfolio strategy Executive presentations: analyses turned into clear recommendations for senior leaders, with regular conversations with our C-suite Modeling automation: data workflows, automated modeling pipelines, and internal analytical applications and dashboards built in SQL and Python Guidance on how forecasts reach internal stakeholders, partnering with engineering and data infrastructure teams on internal APIs, database schemas, and software tools A project roadmap you build with Credit leadership and partner teams, based on the analytical g...",
+      "required_skills": [
+        "Python",
+        "SQL"
+      ],
+      "matched_skills": [
+        "Python"
+      ],
+      "missing_skills": [
+        "SQL"
+      ],
+      "rule_based_summary": "Business Manager, Valuations and Forecasting at Mission Lane, focused on Python, SQL. Location: USA.",
+      "rule_based_application_sentence": "Your Business Manager, Valuations and Forecasting role interests me because it connects directly with my work around Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen SQL.",
+      "score_explanation": [
+        "The role is adjacent to the target profile but not a direct AI Engineer match.",
+        "1 of 2 extracted skills match the profile.",
+        "The location is less aligned with the preferred search area.",
+        "The offer looks more senior than the target profile.",
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
+        "Main missing or weaker skills: SQL."
       ]
     },
     {
@@ -205,30 +235,6 @@
       "missing_skills": [],
       "rule_based_summary": "US Remote Patient Care Advocate (Customer Service) at VXI Global Solutions, focused on AI/data skills. Location: USA.",
       "rule_based_application_sentence": "Your US Remote Patient Care Advocate (Customer Service) role interests me because it connects directly with my work around AI engineering, especially applied AI systems that move from prototype to usable product.",
-      "score_explanation": [
-        "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "0 of 0 extracted skills match the profile.",
-        "The location is less aligned with the preferred search area.",
-        "The offer looks more senior than the target profile.",
-        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
-      ]
-    },
-    {
-      "id": "remotive-1749306",
-      "title": "Freelance Copywriter",
-      "company": "Coalition Technologies ",
-      "location": "Worldwide",
-      "source": "Remotive",
-      "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
-      "published_at": "2026-12-02",
-      "match_score": 40,
-      "priority": "low",
-      "raw_description": "CT Marketing Agency is seeking skilled Freelance Copywriters to write high-quality, SEO-driven content for eCommerce and lead generation websites. This is a freelance, project-based writing role. The ideal candidate has excellent English writing skills, strong research ability, and experience writing content that follows detailed, client-specific guidelines. Projects commonly include category pages, product descriptions, blog posts, SEO landing pages, and website copy. About the Role Our client base is constantly evolving, and writers may create content across a wide range of industries, including: Fashion, including mass-market and luxury brands Skincare and beauty Tech and software Finance and investing Law, including family law, divorce, and product liability Education Home improvement Automobiles and motorcycles Health and wellness Medical and clinical fields Digital marketing SEO, PR, advertising, and marketing Writers with experience in highly specialized industries such as tech, finance, law, health, medical, SEO, PR, advertising, or marketing are strongly encouraged to apply. Responsibilities Write clear, engaging, SEO-friendly content for eCommerce and lead generation websites Create category pages, product descriptions, blog posts, landing pages, and website copy Research client industries, products, services, audiences, and competitors Follow detailed client guidelines and adapt to different brand voices Blend SEO best practices with brand priorities and conversion-focused writing Complete assignments by deadline and communicate professionally with the team Qualifications Excellent English writing, grammar, editing, and proofreading skills 2 to 4 years of professional, non-academic writing experience preferred Strong understanding of SEO writing best practices Ability to research unfamiliar industries and technical topics Ability to write creative, engaging, accurate, and ROI-focused content Portfolio featuring published work preferred Experience in specialized industries strongly preferred Compensation Writers are paid on a per-word basis. Rates are assessed according to our KPI rubric. Initial compensation is up to $0.06 per word, with $0.034 per word being the most typical rate This equals approximately $30 or $17 per 500-word page After 400 live pages, the top rate increases to $0.064 per word, with $0.038 per word being the most typical rate After 800 live pages, the top rate increases to $0.07 per word, with $0.044 per word being the mo...",
-      "required_skills": [],
-      "matched_skills": [],
-      "missing_skills": [],
-      "rule_based_summary": "Freelance Copywriter at Coalition Technologies , focused on AI/data skills. Location: Worldwide.",
-      "rule_based_application_sentence": "Your Freelance Copywriter role interests me because it connects directly with my work around AI engineering, especially applied AI systems that move from prototype to usable product.",
       "score_explanation": [
         "The role is adjacent to the target profile but not a direct AI Engineer match.",
         "0 of 0 extracted skills match the profile.",
@@ -262,45 +268,6 @@
       ]
     },
     {
-      "id": "jobicy-167938",
-      "title": "Senior AI/ML Engineer",
-      "company": "Orion Innovation",
-      "location": "Serbia",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/167938-senior-ai-ml-engineer-2",
-      "published_at": "2026-12-07",
-      "match_score": 38,
-      "priority": "low",
-      "raw_description": "Orion Innovation is a premier, award-winning, global business and technology services firm. Orion delivers game-changing business transformation and product development rooted in digital strategy, experience design, and engineering, with a unique combination of agility, scale, and maturity. We work with a wide range of clients across many industries including financial services, professional services, telecommunications and media, consumer products, automotive, industrial automation, professional sports and entertainment, life sciences, ecommerce, and education. Join our 11-Delivery department to contribute to cutting-edge AI and Machine Learning solutions. This role is an exciting opportunity to engage with innovative projects, driving advancements in artificial intelligence and machine learning technologies. Work remotely with a global team to deliver impactful solutions for real-world applications. Requirements: 4+ years of professional experience building and deploying ML systems in production Strong Python and software engineering fundamentals Hands-on experience with PyTorch, TensorFlow or scikit-learn, computer vision with YOLO (training, fine-tuning, real-time inference) Solid grounding in statistics, ML theory and experiment design, including model evaluation and error analysis Experience deploying models on AWS using containers (Docker, Kubernetes) and MLOps tooling such as MLflow, Kubeflow or SageMaker Experience monitoring models in production: drift, data quality, latency and cost Usage of AI tools across model training, integration and monitoring What we offer: • Regular assessments and performance reviews. • You will have the opportunity for promotion, bonuses, and a raise in accordance with the pace at which you develop and your performance. • Remote, hybrid, or office work. • 20-25 vacation days per year. • Equipment for work, laptop and all necessary additions. • Access to trainings and courses. • Private health insurance. • FIT Pass card for many sports’ facilities. Orion is an equal opportunity employer, and all qualified applicants will receive consideration for employment without regard to race, color, creed, religion, sex, sexual orientation, gender identity or expression, pregnancy, age, national origin, citizenship status, disability status, genetic information, protected veteran status, or any other characteristic protected by law. Candidate Privacy Policy Orion Systems Integrators, LLC and its subsidiaries and its affiliates (...",
-      "required_skills": [
-        "AWS",
-        "Computer vision",
-        "Docker",
-        "Kubernetes",
-        "MLOps",
-        "Python"
-      ],
-      "matched_skills": [
-        "Computer vision",
-        "Docker",
-        "Python"
-      ],
-      "missing_skills": [
-        "AWS",
-        "Kubernetes",
-        "MLOps"
-      ],
-      "rule_based_summary": "Senior AI/ML Engineer at Orion Innovation, focused on AWS, Computer vision, Docker, Kubernetes. Location: Serbia.",
-      "rule_based_application_sentence": "Your Senior AI/ML Engineer role interests me because it connects directly with my work around Computer vision, Docker, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
-      "score_explanation": [
-        "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "3 of 6 extracted skills match the profile.",
-        "The location is less aligned with the preferred search area.",
-        "The offer looks more senior than the target profile.",
-        "Main missing or weaker skills: AWS, Kubernetes, MLOps."
-      ]
-    },
-    {
       "id": "remotive-1185979",
       "title": "Freelance Writer",
       "company": "IAPWE",
@@ -321,6 +288,35 @@
         "0 of 0 extracted skills match the profile.",
         "The location is less aligned with the preferred search area.",
         "The offer looks more senior than the target profile."
+      ]
+    },
+    {
+      "id": "remotive-2091045",
+      "title": "Tier III Service Desk Engineer",
+      "company": "Unio Digital",
+      "location": "Worldwide",
+      "source": "Remotive",
+      "url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045",
+      "published_at": "2026-12-07",
+      "match_score": 28,
+      "priority": "low",
+      "raw_description": "Unió Digital is an Arizona-based managed service provider (MSP) delivering Managed IT Services, Low Voltage Cabling, Access Control, Video Surveillance, and Intrusion Services. We believe technology should be intuitive, not intimidating. We are looking for an experienced Tier 3 Service Desk Technician with exceptional problem-solving skills. You will serve as the escalation point within the team, resolving complex technical issues while also leading client onboarding and project initiatives. You are expected to be involved in direct end-user support when required. If you have a passion for ensuring top-quality user support and thrive in a collaborative environment, this role is for you. Duties · Lead and support our helpdesk environment for managed service clients · Coordinate and manage client projects, acting as a bridge between the technical team and the client to ensure project success · Provide above and beyond support to our clients and respond to queries for technical assistance in person, via phone, or electronically as required · Provide training and support to clients during the onboarding process to ensure they understand how to effectively use their new IT systems and services. · Develop project plans for client onboarding and standardization projects, outlining tasks, resources required, and estimated timelines · Install, configure, diagnose, test and resolve technical hardware and software issues · Maintain and update written client and process documentation to ensure effective knowledge management · Provide mentorship and guidance to Tier I and Tier II service desk technicians, fostering a collaborative and knowledgeable team environment · Contribute to the development and improvement of IT service management processes and practices · Evaluate and anticipate IT trends and recommend strategies and implement improvement initiatives Our Technology Stack · Helpdesk / Ticketing – HaloPSA · Documentation – Hudu · RMM – Intune / Immybot · Networking – Meraki · Email/Calendar/Voice/AD – Microsoft 365 · Security Cameras – Rhombus / Avigilon · Door Access – Avigilon Qualification · 6+ years of experience providing IT services and end-user support · Prior experience at a managed service provider is critical to understand the fast-paced nature of the industry · Client-oriented approach with a passion for delivering high-quality customer service · Proven experience leading IT projects · A self-starter who is eager to expand their qualifications · Back...",
+      "required_skills": [
+        "Azure"
+      ],
+      "matched_skills": [],
+      "missing_skills": [
+        "Azure"
+      ],
+      "rule_based_summary": "Tier III Service Desk Engineer at Unio Digital, focused on Azure. Location: Worldwide.",
+      "rule_based_application_sentence": "Your Tier III Service Desk Engineer role interests me because it connects directly with my work around AI engineering, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen Azure.",
+      "score_explanation": [
+        "The role is adjacent to the target profile but not a direct AI Engineer match.",
+        "0 of 1 extracted skills match the profile.",
+        "The location is less aligned with the preferred search area.",
+        "The offer looks more senior than the target profile.",
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
+        "Main missing or weaker skills: Azure."
       ]
     }
   ]
