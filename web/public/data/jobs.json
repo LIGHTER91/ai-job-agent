@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:11:25Z",
+  "generated_at": "2026-12-09T20:45:03Z",
   "search_agent": {
     "queries": [
       "AI Engineer",
@@ -14,7 +14,7 @@
     ],
     "source_counts": {
       "Remotive": 3,
-      "Jobicy": 5
+      "Jobicy": 6
     },
     "fallback_used": false,
     "enabled_sources": [
@@ -74,130 +74,102 @@
   },
   "jobs": [
     {
-      "id": "jobicy-154244",
-      "title": "Software Engineer New Grad, Machine Learning Platform - Quora",
-      "company": "Quora",
-      "location": "Canada,  UK,  USA",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/154244-software-engineer-new-grad-machine-learning-platform-quora",
-      "published_at": "2026-12-02",
-      "match_score": 56,
-      "priority": "medium",
-      "raw_description": "[ Quora is a privately held, \"remote-first\" company . This position can be performed remotely from anywhere in Canada or the United States. Please visit careers.quora.com/eligible-countries for details regarding employment eligibility by country.] About Quora: Quora’s mission is to grow the world's collective intelligence. To do so, we have two platforms: Quora : a global knowledge sharing platform with millions of monthly unique visitors, bringing people together to share insights on various topics and providing a unique platform to learn and connect with others. Poe : a cloud workspace where millions of users run multiple AI agents on shared context and tools. One subscription, every frontier model, and the collaboration layer that makes them work together. Behind these products are passionate, collaborative, and high-performing global teams. We have a culture rooted in transparency, idea-sharing, and experimentation that allows us to celebrate success and grow together through meaningful work. Join us on this journey to create a positive impact and make a significant change in the world. This role will be working on our Quora product. About the Team and Role: Machine Learning is central to Quora's mission of growing the world's collective intelligence. We have 100+ Machine Learning models in production powering various product features. We use a variety of algorithms — everything from linear models to decision trees and deep neural networks. Our production models operate at a huge scale, serving hundreds of millions of people using Quora every month. Our team owns Quora's ML platform and ranking infrastructure across four areas: serving reliability, ML engineer enablement and developer velocity, business impact, and cost efficiency . We want to empower all ML engineers at Quora to be as impactful as they can be in solving different ML problems at scale. As a Software Engineer (New Grad) on this team, you'll work at the intersection of machine learning, distributed systems, and GPU serving performance — and your work will have an enormous impact on Quora's long-term success. No previous ML infrastructure experience is required for this role. You'll be joining a team of senior and staff engineers, learning this stack from the people who built it, with a dedicated mentor and strong technical guidance — and you'll be shipping to production in your first few weeks. Stack: Python, Go, C++, PyTorch, Kubernetes/EKS, NVIDIA Triton, Ray, AWS 🚀 Excited to see o...",
-      "required_skills": [
-        "AWS",
-        "Docker",
-        "Kubernetes",
-        "LLM",
-        "Python",
-        "Vector search"
-      ],
-      "matched_skills": [
-        "Docker",
-        "LLM",
-        "Python",
-        "Vector search"
-      ],
-      "missing_skills": [
-        "AWS",
-        "Kubernetes"
-      ],
-      "rule_based_summary": "Software Engineer New Grad, Machine Learning Platform - Quora at Quora, focused on AWS, Docker, Kubernetes, LLM. Location: Canada,  UK,  USA.",
-      "rule_based_application_sentence": "Your Software Engineer New Grad, Machine Learning Platform - Quora role interests me because it connects directly with my work around Docker, LLM, Python, Vector search, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
-      "score_explanation": [
-        "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "4 of 6 extracted skills match the profile.",
-        "The location is less aligned with the preferred search area.",
-        "The offer explicitly appears junior or early-career compatible.",
-        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
-        "Main missing or weaker skills: AWS, Kubernetes."
-      ]
-    },
-    {
-      "id": "jobicy-168056",
-      "title": "Data Analyst",
-      "company": "Everway",
-      "location": "UK",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/168056-data-analyst-5",
-      "published_at": "2026-12-08",
-      "match_score": 47,
-      "priority": "low",
-      "raw_description": "Every mind is unique. Yet much of the world is still built for what’s considered \"normal,\" leaving too many people behind. At Everway , we change that by creating technology that helps everyone understand and be understood. By understanding and addressing the unique needs of each individual, we're creating a world where differences are recognized and valued. Our careers fit real life. When you join us, you’re not just taking a job. You’re joining a movement to build a more neuroinclusive world. We’re a global community of over 800 employees spanning North America, UK, Europe, Australia, and New Zealand. A career here is purposeful and fast-moving, with clear expectations, modern tools, and the clarity to focus on what matters most. Our people are supported and encouraged to show up as they are, with different ways of thinking welcomed and valued. We pride ourselves on our core values that are embedded within our culture. These are to be curious, have courage, and commit fully . Join us at Everway - together, we can unlock the full potential of every mind. About the role Everway is building a modern data capability to help teams make better decisions across the business. As a Data Analyst, you'll work with colleagues across Information Systems and other functions to transform data into meaningful insight that supports operational, commercial and product decisions. You'll be part of our Data Team, helping maintain high-quality data, developing reporting, and identifying trends that enable the business to act with confidence. Main Responsibilities In this role, you will: Collect, clean and analyse data from a variety of sources. Help maintain data quality, accuracy and consistency. Develop and maintain data models, dashboards and reports. Work with stakeholders to understand data requirements and business questions. Analyse trends and patterns to generate actionable insights. Present findings clearly to both technical and non-technical audiences. Support data-driven initiatives across the business. Contribute to the design and implementation of data-driven solutions. Keep up to date with developments in data analysis tools and best practice. Essential Criteria Degree or equivalent practical experience in a quantitative discipline such as mathematics, statistics, computer science or software engineering. 2+ years' experience in a Data Analyst or similar role. Proficiency with SQL, Excel and at least one analytical programming language such as Python or R. U...",
-      "required_skills": [
-        "Python",
-        "SQL"
-      ],
-      "matched_skills": [
-        "Python"
-      ],
-      "missing_skills": [
-        "SQL"
-      ],
-      "rule_based_summary": "Data Analyst at Everway, focused on Python, SQL. Location: UK.",
-      "rule_based_application_sentence": "Your Data Analyst role interests me because it connects directly with my work around Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen SQL.",
-      "score_explanation": [
-        "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "1 of 2 extracted skills match the profile.",
-        "The location is less aligned with the preferred search area.",
-        "The seniority is not explicit, so the project treats it as moderately compatible.",
-        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
-        "Main missing or weaker skills: SQL."
-      ]
-    },
-    {
-      "id": "jobicy-168064",
-      "title": "Senior Data Analyst",
-      "company": "Everway",
-      "location": "UK",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/168064-senior-data-analyst-7",
-      "published_at": "2026-12-08",
-      "match_score": 45,
-      "priority": "low",
-      "raw_description": "Every mind is unique. Yet much of the world is still built for what’s considered \"normal,\" leaving too many people behind. At Everway , we change that by creating technology that helps everyone understand and be understood. By understanding and addressing the unique needs of each individual, we're creating a world where differences are recognized and valued. Our careers fit real life. When you join us, you’re not just taking a job. You’re joining a movement to build a more neuroinclusive world. We’re a global community of over 800 employees spanning North America, UK, Europe, Australia, and New Zealand. A career here is purposeful and fast-moving, with clear expectations, modern tools, and the clarity to focus on what matters most. Our people are supported and encouraged to show up as they are, with different ways of thinking welcomed and valued. We pride ourselves on our core values that are embedded within our culture. These are to be curious, have courage, and commit fully . Join us at Everway - together, we can unlock the full potential of every mind. About the role Everway's products support learners with diverse needs across a broad portfolio, from assistive technology and accessibility tools to specialised learning platforms. Understanding how our products are used, the impact they have and how we can improve them is central to making better product and business decisions. We're looking for a Senior Data Analyst to join our new Analytics & Decision Intelligence team. You'll work closely with product teams to understand adoption, engagement, retention and impact, while contributing to wider analytical opportunities across Everway. You’ll be curious, keen to explore and quick to learn new technologies. We believe the decision, not the model or the dashboard, is the product, and we measure success by whether our solutions are used and improve decision-making. We’re a hands-on team: we build as well as analyse, and we proactively look for problems worth solving. Our work ranges from analysis and dashboards to analytical applications that combine statistics, machine learning, AI and software engineering. Over time, we’ll help colleagues build their own solutions safely, within guardrails we set. This role offers an opportunity to build on your analytical experience and develop your capabilities across the full lifecycle of data products, including software engineering, deployment, MLOps, infrastructure as code, solution architecture, machine learning...",
-      "required_skills": [
-        "GitHub Actions",
-        "LLM",
-        "MLOps",
-        "NLP",
-        "Python",
-        "SQL",
-        "Terraform"
-      ],
-      "matched_skills": [
-        "GitHub Actions",
-        "LLM",
-        "NLP",
-        "Python"
-      ],
-      "missing_skills": [
-        "MLOps",
-        "SQL",
-        "Terraform"
-      ],
-      "rule_based_summary": "Senior Data Analyst at Everway, focused on GitHub Actions, LLM, MLOps, NLP. Location: UK.",
-      "rule_based_application_sentence": "Your Senior Data Analyst role interests me because it connects directly with my work around GitHub Actions, LLM, NLP, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen MLOps.",
-      "score_explanation": [
-        "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "4 of 7 extracted skills match the profile.",
-        "The location is less aligned with the preferred search area.",
-        "The offer looks more senior than the target profile.",
-        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
-        "Main missing or weaker skills: MLOps, SQL, Terraform."
-      ]
-    },
-    {
-      "id": "jobicy-168080",
-      "title": "Business Manager, Valuations and Forecasting",
-      "company": "Mission Lane",
+      "id": "jobicy-159801",
+      "title": "Principal Data Scientist, User Ecosystem",
+      "company": "Reddit",
       "location": "USA",
       "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/168080-business-manager-valuations-and-forecasting",
-      "published_at": "2026-12-08",
+      "url": "https://jobicy.com/jobs/159801-principal-data-scientist-user-ecosystem",
+      "published_at": "2026-12-09",
+      "match_score": 82,
+      "priority": "high",
+      "raw_description": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com . Reddit is a complex consumer ecosystem where users, content, communities, and conversations interact over time. We are looking for a very senior data science thought leader to shape how Reddit understands and improves that ecosystem for the user / consumer flywheel. This role will define the measurement, modeling, and experimentation strategy for major Consumer questions: how users discover value, form habits, and deepen engagement; how we understand and serve user intent; how content and communities evolve; and how our systems create durable value for users, contributors, communities, and Reddit. The ideal candidate will bring deep expertise in one or more areas of consumer science, such as: Recommender systems and information retrieval User modeling, personalization, lifecycle, LTV, or optimization Content, community, or ecosystem modeling Knowledge graphs and representations of users, content, and communities Causal inference, experimentation, and long-term consumer measurement You will partner with leaders across Product, Engineering, Research, and Community to turn ambiguous consumer problems into clear scientific questions, durable analytical systems, and decisions that improve Reddit at scale. What you’ll do Set the scientific direction for high-impact Consumer problems spanning discovery, relevance, personalization, user growth, retention, content, and communities. Build a durable understanding of users, their intent, their needs, and the behaviors that lead to lasting value Develop models and frameworks that represent users, content, communities, and their relationships over time for use in systems that operate at scale Determine how to measure consumer and ecosystem health when objectives compete and short-term engagement may differ from long-term value. Set learning agendas and steer experimentation strategy to distinguish durable improvement from temporary metric movement. Build state-of-the-art measurement systems to evaluate heterogeneous effects across user personas, acquisition cohorts, plat...",
+      "required_skills": [
+        "Knowledge graphs"
+      ],
+      "matched_skills": [
+        "Knowledge graphs"
+      ],
+      "missing_skills": [],
+      "rule_based_summary": "Principal Data Scientist, User Ecosystem at Reddit, focused on Knowledge graphs. Location: USA.",
+      "rule_based_application_sentence": "Your Principal Data Scientist, User Ecosystem role interests me because it connects directly with my work around Knowledge graphs, especially applied AI systems that move from prototype to usable product.",
+      "score_explanation": [
+        "The role title or description is directly aligned with AI/LLM/Data target roles.",
+        "1 of 1 extracted skills match the profile.",
+        "The location is less aligned with the preferred search area.",
+        "The offer looks more senior than the target profile.",
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
+      ]
+    },
+    {
+      "id": "jobicy-168212",
+      "title": "Applied AI Architect, Public Sector (State & Local Government)",
+      "company": "Anthropic",
+      "location": "USA",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/168212-applied-ai-architect-public-sector-state-local-government",
+      "published_at": "2026-12-09",
+      "match_score": 58,
+      "priority": "medium",
+      "raw_description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role: As an Applied AI team member at Anthropic, you will be a Pre-Sales architect focused on becoming a trusted technical advisor helping state and local government agencies understand the value of Claude and paint the vision on how they can successfully integrate and deploy Claude into their technology stack. You'll combine your deep technical expertise with customer-facing skills to architect innovative LLM solutions that address complex mission challenges while maintaining our high standards for safety and reliability. Working closely with our Sales, Product, and Engineering teams, you'll guide customers from initial technical discovery through successful deployment. You'll leverage your expertise to help customers understand Claude's capabilities, develop evals, and design scalable architectures that maximize the value of our AI systems. Responsibilities: Partner with account executives to deeply understand customer requirements and translate them into technical solutions, ensuring alignment between business objectives and technical implementation Serve as the primary technical advisor to enterprise customers throughout their Claude adoption journey, from discovery to initial evaluation through deployment. You will need to coordinate internally across multiple teams & stakeholders to drive customer success Support customers building with Claude Code, the Claude API, and Claude for Enterprise Create and deliver compelling technical content tailored to different audiences. You will need to be able to spread the gamut from technical deep dives for engineering & development teams up to business value focused conversations with executives Guide technical architecture decisions and help customers integrate Claude effectively into their existing technology stack Help customers develop evaluation frameworks to measure Claude's performance for their specific use cases Identify common integration patterns and contribute insights back to our Product and Engineering teams Travel frequently to customer sites for workshops, technical deep dives, and relationship building Maintain strong knowledge of the latest developmen...",
+      "required_skills": [
+        "LLM",
+        "Python"
+      ],
+      "matched_skills": [
+        "LLM",
+        "Python"
+      ],
+      "missing_skills": [],
+      "rule_based_summary": "Applied AI Architect, Public Sector (State & Local Government) at Anthropic, focused on LLM, Python. Location: USA.",
+      "rule_based_application_sentence": "Your Applied AI Architect, Public Sector (State & Local Government) role interests me because it connects directly with my work around LLM, Python, especially applied AI systems that move from prototype to usable product.",
+      "score_explanation": [
+        "The role is adjacent to the target profile but not a direct AI Engineer match.",
+        "2 of 2 extracted skills match the profile.",
+        "The location is less aligned with the preferred search area.",
+        "The offer looks more senior than the target profile.",
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
+      ]
+    },
+    {
+      "id": "jobicy-159756",
+      "title": "Senior Staff Product Manager, Device Security",
+      "company": "1Password",
+      "location": "Canada,  USA",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/159756-senior-staff-product-manager-device-security",
+      "published_at": "2026-12-09",
+      "match_score": 58,
+      "priority": "medium",
+      "raw_description": "1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing. About 1Password At 1Password, we’re building the foundation for a safe, productive digital future. Our mission is to unleash employee productivity without compromising security by ensuring every identity is authentic, every application sign-in is secure, and every device is trusted. We innovated the market-leading enterprise password manager and pioneered Unified Access Management, a new cybersecurity category built for the way people and AI agents work today. As one of the most loved brands in cybersecurity, we take a human-centric approach in everything from product strategy to user experience. Over 180,000 businesses, from Fortune 100 leaders to the world’s most innovative AI companies, trust 1Password to help their teams securely adopt the SaaS and AI tools they need to do their best work. If you're excited about the opportunity to contribute to the digital safety of millions, to work alongside a team of curious, driven individuals, and to solve hard problems in a fast-paced, dynamic environment, then we want to hear from you. Come join us and help shape a safer, simpler digital future. As Senior Staff Product Manager, Device Security, you’ll define the strategy and roadmap for the device security capabilities that help organizations understand, control, and govern access across their environments. You’ll work at the intersection of device health, identity, access management, and Artificial Intelligence (AI), helping customers reduce security risk while building a more unified experience across people, machines, and AI agents. You’ll partner with Engineering, Design, and Go To Market (GTM) teams to turn complex security challenges into products that are clear, useful, and measurable. Reporting to the Director, Product Management – Device Security, this is a remote role open to candidates in the United States or Canada. How we’re using AI today Our Engineering, Product, and Design teams are thoughtfully integrating AI across the full software and product development lifecycle to move faster without sacrificing quality or security. In practice, that looks like engineers using AI-assisted coding tools to accelerate reviews and catch bugs earlier, product managers synthesizing user research at scale, and designers rapidly prototyping and iter...",
+      "required_skills": [
+        "NLP"
+      ],
+      "matched_skills": [
+        "NLP"
+      ],
+      "missing_skills": [],
+      "rule_based_summary": "Senior Staff Product Manager, Device Security at 1Password, focused on NLP. Location: Canada,  USA.",
+      "rule_based_application_sentence": "Your Senior Staff Product Manager, Device Security role interests me because it connects directly with my work around NLP, especially applied AI systems that move from prototype to usable product.",
+      "score_explanation": [
+        "The role is adjacent to the target profile but not a direct AI Engineer match.",
+        "1 of 1 extracted skills match the profile.",
+        "The location is less aligned with the preferred search area.",
+        "The offer looks more senior than the target profile.",
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
+      ]
+    },
+    {
+      "id": "jobicy-168218",
+      "title": "Risk Analyst",
+      "company": "Fin",
+      "location": "USA",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/168218-risk-analyst-2",
+      "published_at": "2026-12-09",
       "match_score": 43,
       "priority": "low",
-      "raw_description": "Mission Lane is combining the power of data, technology, and exceptional service to pave a clear way forward for millions of people on the path to financial success. By attracting top talent and leveraging cutting-edge technology, we’re enabling people to unlock real financial progress. Sound like a mission you can get behind? We’re looking for a Business Manager to own strategic analysis for our Forecasting and Valuations function, reporting to the Director of Analytics, Forecasting and Valuations. The Forecasting and Valuations team sits at the intersection of data analytics, business strategy, and corporate finance. It builds the cash flow models, credit loss forecasts, and credit risk analyses that shape credit policy and underwriting for our Acquisitions and Portfolio Management teams. The impact you’ll make: A new customer applies for her first Mission Lane card. She doesn’t have much credit history yet, but she has goals she’s working toward and a record of effort that a single score can’t capture. Our forecasts of how accounts like hers perform over time give our underwriting a fuller picture than one number can. She gets the yes she’s hoping for. With each on-time payment, she builds a credit history that can open doors. As Business Manager, you’ll use your analytical skills and business acumen to build those forecasts, so people are seen for their full story, every day. Acquisitions and Portfolio Management both rely on these cash flow forecasts for their underwriting and strategy decisions. You’ll keep the assumptions underneath them consistent, so both teams work from the same picture. As Mission Lane keeps growing, you’ll set your own roadmap with Credit leadership and present your work to our C-suite. The analyses you choose to pursue will help shape where the company invests next. What you’ll own: Cash flow models, credit loss forecasts, and credit risk analyses that support underwriting and portfolio strategy Executive presentations: analyses turned into clear recommendations for senior leaders, with regular conversations with our C-suite Modeling automation: data workflows, automated modeling pipelines, and internal analytical applications and dashboards built in SQL and Python Guidance on how forecasts reach internal stakeholders, partnering with engineering and data infrastructure teams on internal APIs, database schemas, and software tools A project roadmap you build with Credit leadership and partner teams, based on the analytical g...",
+      "raw_description": "About Fin Fin is a next-generation payments platform built for high-value, global, and instant transactions. We are a Series A-stage company backed by Sequoia, Circle, and other notable investors. Powered by stablecoins, Fin enables users and businesses to move millions of dollars in seconds - whether to other Fin users, directly into bank accounts, or across crypto rails. By combining the speed of crypto with the reliability and trust of traditional finance, Fin reimagines how money moves worldwide. If banks and payment products were reinvented today, they would look like Fin. Role Overview We are hiring our first Fraud/Risk Analyst to join our Risk & Compliance team . This role will focus on identifying, analyzing, and mitigating risks associated with digital asset transactions – including ACH fraud and compliance with applicable regulations like the Patriot Act and Bank Secrecy Act. This is a critical position, reporting directly to the CEO, and will require a combination of technical, analytical, and regulatory expertise to build a robust fraud detection and risk assessment framework from the ground up. Key Responsibilities Develop and implement a comprehensive risk management strategy tailored to the evolving digital asset landscape. Take action to resolve automatically flagged transactions and individuals File suspicious activity reports as required Monitor and analyze transaction data to detect potential fraud, suspicious activities, and emerging risk trends. Utilize advanced data analysis techniques and fraud detection tools to identify anomalies and potential security threats. Create and maintain risk assessment models to evaluate the financial and reputational impact of potential fraud incidents. Partner with the engineering team to design and implement fraud detection systems, leveraging machine learning and predictive analytics. Ensure alignment with regulatory requirements, including AML, KYC, and digital asset regulations. Draft detailed reports and dashboards on risk findings, fraud incidents, and risk mitigation strategies for senior leadership and stakeholders. Lead cross-functional risk assessments for new product launches, ensuring security and fraud prevention measures are integrated into product design. Stay abreast of emerging risks in the digital asset space, including regulatory changes and new fraud tactics. Develop incident response plans for fraud detection and participate in incident response drills to assess and enhance our...",
       "required_skills": [
         "Python",
         "SQL"
@@ -208,8 +180,8 @@
       "missing_skills": [
         "SQL"
       ],
-      "rule_based_summary": "Business Manager, Valuations and Forecasting at Mission Lane, focused on Python, SQL. Location: USA.",
-      "rule_based_application_sentence": "Your Business Manager, Valuations and Forecasting role interests me because it connects directly with my work around Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen SQL.",
+      "rule_based_summary": "Risk Analyst at Fin, focused on Python, SQL. Location: USA.",
+      "rule_based_application_sentence": "Your Risk Analyst role interests me because it connects directly with my work around Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen SQL.",
       "score_explanation": [
         "The role is adjacent to the target profile but not a direct AI Engineer match.",
         "1 of 2 extracted skills match the profile.",
@@ -265,6 +237,42 @@
         "The location is less aligned with the preferred search area.",
         "The offer looks more senior than the target profile.",
         "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
+      ]
+    },
+    {
+      "id": "jobicy-168217",
+      "title": "Senior Staff Security Engineer",
+      "company": "FanDuel",
+      "location": "USA",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/168217-senior-staff-security-engineer",
+      "published_at": "2026-12-09",
+      "match_score": 36,
+      "priority": "low",
+      "raw_description": "THE POSITION Our roster has an opening with your name on it FanDuel is expanding its Cyber Fusion Center designed to bring together detection, response, threat intelligence, vulnerability validation and offensive security into a tightly integrated security capability. We are looking for an exceptional Lead, Offensive Assurance (OA) to build and lead the offensive security capability within the Cyber Fusion Center. FanDuel Offensive Security Mindset: Real-world Continuous Adversarial Testing You will establish a highly technical team capable of conducting sophisticated and covert adversary operations across FanDuel's environment. The team will run multiple sustained campaigns throughout the year, emulating realistic threat actors and testing our ability to prevent, detect, investigate and respond to compromises. The remit also extends to the rapidly evolving AI attack surface. OA will use AI to enhance offensive operations while developing the capability to adversarially test AI systems, agents and the infrastructure and controls surrounding them. Alongside dedicated red team operations, OA will work closely with Detection & Response, Threat Intelligence, Vulnerability Validation, Security Engineering, AI and technology teams to conduct purple team exercises, adversary emulation and continuous control validation. OA will also collaborate and coordinate all offensive operations with our legal and GRC partner teams. This is an opportunity to build the capability from the ground up: its operating model, tooling, infrastructure, tradecraft, campaign methodology, AI capabilities, metrics and culture. Role Mission and Context THE GAME PLAN Everyone on our team has a part to play Offensive Assurance & Continuous Adversary Emulation Lead and mature FanDuel’s offensive assurance capability from first principles, moving the organization from periodic testing toward continuous, intelligence-driven validation. Program & Team Leadership: Define the operating model, rules of engagement, technical infrastructure, and multi-year maturity roadmap; mentor and lead a high-caliber offensive security team. Collaborate with relevant functions to develop the existing deconfliction process and the White Cell. Continuous Covert OffSec Operations: Design and execute discreet, multi-vector adversary campaigns across cloud, identity, endpoint, application, API, and third-party attack surfaces. Build campaign objectives around intelligence, realistic adversary behavior and FanDuel's...",
+      "required_skills": [
+        "AWS",
+        "Azure",
+        "Kubernetes",
+        "Python"
+      ],
+      "matched_skills": [
+        "Python"
+      ],
+      "missing_skills": [
+        "AWS",
+        "Azure",
+        "Kubernetes"
+      ],
+      "rule_based_summary": "Senior Staff Security Engineer at FanDuel, focused on AWS, Azure, Kubernetes, Python. Location: USA.",
+      "rule_based_application_sentence": "Your Senior Staff Security Engineer role interests me because it connects directly with my work around Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
+      "score_explanation": [
+        "The role is adjacent to the target profile but not a direct AI Engineer match.",
+        "1 of 4 extracted skills match the profile.",
+        "The location is less aligned with the preferred search area.",
+        "The offer looks more senior than the target profile.",
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
+        "Main missing or weaker skills: AWS, Azure, Kubernetes."
       ]
     },
     {
