@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:45:03Z",
+  "generated_at": "2026-12-10T22:29:42Z",
   "search_agent": {
     "queries": [
       "AI Engineer",
@@ -102,55 +102,25 @@
       ]
     },
     {
-      "id": "jobicy-168212",
-      "title": "Applied AI Architect, Public Sector (State & Local Government)",
-      "company": "Anthropic",
-      "location": "USA",
+      "id": "jobicy-168370",
+      "title": "Niva - Head of Engineering",
+      "company": "Silver.dev",
+      "location": "Argentina,  Brazil",
       "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/168212-applied-ai-architect-public-sector-state-local-government",
-      "published_at": "2026-12-09",
+      "url": "https://jobicy.com/jobs/168370-niva-head-of-engineering",
+      "published_at": "2026-12-10",
       "match_score": 58,
       "priority": "medium",
-      "raw_description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role: As an Applied AI team member at Anthropic, you will be a Pre-Sales architect focused on becoming a trusted technical advisor helping state and local government agencies understand the value of Claude and paint the vision on how they can successfully integrate and deploy Claude into their technology stack. You'll combine your deep technical expertise with customer-facing skills to architect innovative LLM solutions that address complex mission challenges while maintaining our high standards for safety and reliability. Working closely with our Sales, Product, and Engineering teams, you'll guide customers from initial technical discovery through successful deployment. You'll leverage your expertise to help customers understand Claude's capabilities, develop evals, and design scalable architectures that maximize the value of our AI systems. Responsibilities: Partner with account executives to deeply understand customer requirements and translate them into technical solutions, ensuring alignment between business objectives and technical implementation Serve as the primary technical advisor to enterprise customers throughout their Claude adoption journey, from discovery to initial evaluation through deployment. You will need to coordinate internally across multiple teams & stakeholders to drive customer success Support customers building with Claude Code, the Claude API, and Claude for Enterprise Create and deliver compelling technical content tailored to different audiences. You will need to be able to spread the gamut from technical deep dives for engineering & development teams up to business value focused conversations with executives Guide technical architecture decisions and help customers integrate Claude effectively into their existing technology stack Help customers develop evaluation frameworks to measure Claude's performance for their specific use cases Identify common integration patterns and contribute insights back to our Product and Engineering teams Travel frequently to customer sites for workshops, technical deep dives, and relationship building Maintain strong knowledge of the latest developmen...",
+      "raw_description": "We are looking for a Head of Engineering to join our team. This is a key leadership position that is deeply hands-on. We're a small team, so this is a builder's job as much as a leader's and you'll be in the code shipping alongside the engineers you lead, while owning the technology behind Niva, building and scaling the engineering organization, and turning our roadmap into product that leading banks and fintechs depend on every day. You'll work closely with our CEO and the leadership team to determine where the company is going and how engineering gets us there. ABOUT NIVA At Niva, we're developing a universal identity layer that enables trust between businesses all around the world. By using advanced AI, we are able to provide quick, reliable, and borderless business verification. Many leading fintechs, banks, and public companies already use Niva to verify businesses, prevent fraud, and meet Know Your Business (KYB) requirements in minutes. Business verification today is a manual process. It is slow and varies from one country to another. Analysts have to go through complex legal documents and do a thorough investigation of each business, which can take hours or even days. We now replace all of that with AI. One customer, Aplazo, cut merchant review time by 98% with Niva, and other industry leaders such as Mercado Libre, Uber, Klar, Jeeves and others use us to streamline their onboarding while also reducing their compliance and fraud risk. We're expanding fast across Latin America and beyond, backed by Kaszek, Gradient (Google's AI fund), Picus Capital, Canary, and numerous angel investors. We're afast moving team with the aim of making it easy to trust businesses based anywhere in the world, and we're looking for a leader to help us build the engine that gets us there. WHAT YOU'LL BE DOING Write production code and stay deep in the codebase every day. On a team our size, the person leading engineering is also one of our strongest builders Own the technical vision, architecture, and direction of our platform as we scale it across new countries, data sources, and customers Build and scale the engineering organization. Set the hiring bar, recruit exceptional engineers, and grow both the team and its future leaders Turn strategy into shipped, reliable software, and set the pace, quality bar, and engineering culture. You'll define not just what we build, but how we build Design and build our multi-agent AI systems that autonomously extract, validate, and...",
       "required_skills": [
-        "LLM",
         "Python"
       ],
       "matched_skills": [
-        "LLM",
         "Python"
       ],
       "missing_skills": [],
-      "rule_based_summary": "Applied AI Architect, Public Sector (State & Local Government) at Anthropic, focused on LLM, Python. Location: USA.",
-      "rule_based_application_sentence": "Your Applied AI Architect, Public Sector (State & Local Government) role interests me because it connects directly with my work around LLM, Python, especially applied AI systems that move from prototype to usable product.",
-      "score_explanation": [
-        "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "2 of 2 extracted skills match the profile.",
-        "The location is less aligned with the preferred search area.",
-        "The offer looks more senior than the target profile.",
-        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
-      ]
-    },
-    {
-      "id": "jobicy-159756",
-      "title": "Senior Staff Product Manager, Device Security",
-      "company": "1Password",
-      "location": "Canada,  USA",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/159756-senior-staff-product-manager-device-security",
-      "published_at": "2026-12-09",
-      "match_score": 58,
-      "priority": "medium",
-      "raw_description": "1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing. About 1Password At 1Password, we’re building the foundation for a safe, productive digital future. Our mission is to unleash employee productivity without compromising security by ensuring every identity is authentic, every application sign-in is secure, and every device is trusted. We innovated the market-leading enterprise password manager and pioneered Unified Access Management, a new cybersecurity category built for the way people and AI agents work today. As one of the most loved brands in cybersecurity, we take a human-centric approach in everything from product strategy to user experience. Over 180,000 businesses, from Fortune 100 leaders to the world’s most innovative AI companies, trust 1Password to help their teams securely adopt the SaaS and AI tools they need to do their best work. If you're excited about the opportunity to contribute to the digital safety of millions, to work alongside a team of curious, driven individuals, and to solve hard problems in a fast-paced, dynamic environment, then we want to hear from you. Come join us and help shape a safer, simpler digital future. As Senior Staff Product Manager, Device Security, you’ll define the strategy and roadmap for the device security capabilities that help organizations understand, control, and govern access across their environments. You’ll work at the intersection of device health, identity, access management, and Artificial Intelligence (AI), helping customers reduce security risk while building a more unified experience across people, machines, and AI agents. You’ll partner with Engineering, Design, and Go To Market (GTM) teams to turn complex security challenges into products that are clear, useful, and measurable. Reporting to the Director, Product Management – Device Security, this is a remote role open to candidates in the United States or Canada. How we’re using AI today Our Engineering, Product, and Design teams are thoughtfully integrating AI across the full software and product development lifecycle to move faster without sacrificing quality or security. In practice, that looks like engineers using AI-assisted coding tools to accelerate reviews and catch bugs earlier, product managers synthesizing user research at scale, and designers rapidly prototyping and iter...",
-      "required_skills": [
-        "NLP"
-      ],
-      "matched_skills": [
-        "NLP"
-      ],
-      "missing_skills": [],
-      "rule_based_summary": "Senior Staff Product Manager, Device Security at 1Password, focused on NLP. Location: Canada,  USA.",
-      "rule_based_application_sentence": "Your Senior Staff Product Manager, Device Security role interests me because it connects directly with my work around NLP, especially applied AI systems that move from prototype to usable product.",
+      "rule_based_summary": "Niva - Head of Engineering at Silver.dev, focused on Python. Location: Argentina,  Brazil.",
+      "rule_based_application_sentence": "Your Niva - Head of Engineering role interests me because it connects directly with my work around Python, especially applied AI systems that move from prototype to usable product.",
       "score_explanation": [
         "The role is adjacent to the target profile but not a direct AI Engineer match.",
         "1 of 1 extracted skills match the profile.",
@@ -160,35 +130,135 @@
       ]
     },
     {
-      "id": "jobicy-168218",
-      "title": "Risk Analyst",
-      "company": "Fin",
-      "location": "USA",
+      "id": "jobicy-160685",
+      "title": "Demand Generation Manager (m/f/d)",
+      "company": "Kayzen",
+      "location": "EMEA",
       "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/168218-risk-analyst-2",
-      "published_at": "2026-12-09",
-      "match_score": 43,
-      "priority": "low",
-      "raw_description": "About Fin Fin is a next-generation payments platform built for high-value, global, and instant transactions. We are a Series A-stage company backed by Sequoia, Circle, and other notable investors. Powered by stablecoins, Fin enables users and businesses to move millions of dollars in seconds - whether to other Fin users, directly into bank accounts, or across crypto rails. By combining the speed of crypto with the reliability and trust of traditional finance, Fin reimagines how money moves worldwide. If banks and payment products were reinvented today, they would look like Fin. Role Overview We are hiring our first Fraud/Risk Analyst to join our Risk & Compliance team . This role will focus on identifying, analyzing, and mitigating risks associated with digital asset transactions – including ACH fraud and compliance with applicable regulations like the Patriot Act and Bank Secrecy Act. This is a critical position, reporting directly to the CEO, and will require a combination of technical, analytical, and regulatory expertise to build a robust fraud detection and risk assessment framework from the ground up. Key Responsibilities Develop and implement a comprehensive risk management strategy tailored to the evolving digital asset landscape. Take action to resolve automatically flagged transactions and individuals File suspicious activity reports as required Monitor and analyze transaction data to detect potential fraud, suspicious activities, and emerging risk trends. Utilize advanced data analysis techniques and fraud detection tools to identify anomalies and potential security threats. Create and maintain risk assessment models to evaluate the financial and reputational impact of potential fraud incidents. Partner with the engineering team to design and implement fraud detection systems, leveraging machine learning and predictive analytics. Ensure alignment with regulatory requirements, including AML, KYC, and digital asset regulations. Draft detailed reports and dashboards on risk findings, fraud incidents, and risk mitigation strategies for senior leadership and stakeholders. Lead cross-functional risk assessments for new product launches, ensuring security and fraud prevention measures are integrated into product design. Stay abreast of emerging risks in the digital asset space, including regulatory changes and new fraud tactics. Develop incident response plans for fraud detection and participate in incident response drills to assess and enhance our...",
+      "url": "https://jobicy.com/jobs/160685-demand-generation-manager-m-f-d",
+      "published_at": "2026-12-10",
+      "match_score": 58,
+      "priority": "medium",
+      "raw_description": "📍 Remote EMEA • Business • Kayzen 👋 Hello! I am Sebastian , Marketing Lead at Kayzen, and I am looking for a Demand Generation Manager to join our team. But wait, you have not heard of Kayzen before? Kayzen is the Apps DSP: an AI-native platform built on its own bidding engine, for buying app inventory across mobile and connected TV screens. App developers, agencies, media buyers and ad platforms use Kayzen to drive full-funnel outcomes across both screens, from awareness and consideration to installs, purchases and calls. Available through self-serve and managed services, Kayzen combines machine-learning optimisation with bid- and impression-level transparency, granular control over buying decisions, and AI capabilities that connect campaign data to the AI assistants teams already use. Kayzen’s vision is to democratise programmatic marketing by making it accessible to every team. Headquartered in Berlin, Kayzen operates globally. 🤝 The Team Join me as part of Kayzen’s growing marketing team, where we collaborate closely with stakeholders across the business to drive our strategy forward.You'll collaborate alongside a high-performing, international group spanning customer success, sales, product, engineering, data, operations, design, and marketing. We are strongly guided by the values of positivity, curiosity, collaboration and ownership. Together, we share a strong drive to transform the advertising industry. Sounds interesting? Responsibilities We are looking for a hands-on, data-minded B2B marketer to build a repeatable demand-generation and lifecycle engine for Kayzen. You will own the operational foundations that turn campaigns, contacts and customer signals into measurable growth, combining paid acquisition, CRM, automation and continuous optimization. Growth, CRM & Marketing Operations Plan and run targeted B2B acquisition campaigns across relevant paid channels, testing audiences, messages and conversion paths to generate qualified leads. Own the marketing-qualified lead (MQL) engine: lead capture, segmentation, scoring, routing and nurture journeys in close partnership with Sales. Build and optimize email campaigns, newsletters and lifecycle communications so the right audiences receive relevant messages at the right time. Configure, connect and continuously improve HubSpot, forms, campaign tracking and supporting MarTech tools; automate repeatable workflows and reduce manual effort. Develop clear reporting and dashboards for funnel performanc...",
       "required_skills": [
+        "Computer vision"
+      ],
+      "matched_skills": [
+        "Computer vision"
+      ],
+      "missing_skills": [],
+      "rule_based_summary": "Demand Generation Manager (m/f/d) at Kayzen, focused on Computer vision. Location: EMEA.",
+      "rule_based_application_sentence": "Your Demand Generation Manager (m/f/d) role interests me because it connects directly with my work around Computer vision, especially applied AI systems that move from prototype to usable product.",
+      "score_explanation": [
+        "The role is adjacent to the target profile but not a direct AI Engineer match.",
+        "1 of 1 extracted skills match the profile.",
+        "The location is less aligned with the preferred search area.",
+        "The offer looks more senior than the target profile.",
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
+      ]
+    },
+    {
+      "id": "jobicy-168394",
+      "title": "Senior AI Product Engineer",
+      "company": "Zone &#038; Co",
+      "location": "UK",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/168394-senior-ai-product-engineer",
+      "published_at": "2026-12-10",
+      "match_score": 56,
+      "priority": "medium",
+      "raw_description": "Zone & Company Software Consulting LLC (“Zone”) is the ERP-native AI platform for financial operations, purpose-built for organizations running on Oracle NetSuite. We are redefining how finance teams operate by delivering an AI-powered system that automates, connects, and scales financial workflows directly within the ERP. As the AI operating system for finance teams in NetSuite, Zone enables more than 4,500 customers worldwide to run smarter, faster, and with greater accuracy. Our platform spans the full financial lifecycle, including Quote-to-Cash, Procure-to-Pay, Treasury, Payroll Management, and Record-to-Report, eliminating manual processes and unlocking real-time financial intelligence. By embedding intelligence directly into NetSuite, Zone helps finance teams move beyond reactive work to proactive, strategic impact. Learn more at www.zoneandco.com or follow us on LinkedIn: linkedin.com/company/zoneandco . About the Job: The Senior AI Software Engineer acts as a high-leverage technical leader responsible for turning Zone & Co .’s 'Agentic Finance' vision into resilient, audit-ready production software. Operating in high-stakes ambiguity, this role owns the architecture and reliability of a platform domain across multiple squads on a multi-quarter horizon, sets the patterns other engineers follow, makes build-versus-buy and tradeoff calls, and partners with Product, Architecture, and FinOps leads to translate complex financial workflows into deterministic, testable, and scalable AI systems powering the Zoe agent platform and autonomous AP Clerk operations. The Senior AI Software Engineer ensures that as Zone & Co. scales its AI-native platform across global financial standards, our agentic systems execute high-consequence financial operations safely, transparently, and without unverified errors reaching the ledger. What You'll Do: System-Level Agentic Architecture: Design and deploy scalable, fault-tolerant LLM and multi-agent systems (using frameworks such as LangGraph, DSPy, or custom orchestration) for mission-critical platform capabilities, including the Zoe agent platform and deep workflow automation with agents. Own scalability and resilience of vector and data infrastructure: Own the lifecycle, stability, and disaster recovery of vector database infrastructure, and eliminate large-tenant scalability bottlenecks (indexing integrity, payload and query optimization, memory exhaustion, cloud timeouts) across high-volume ERP integrations. Data Go...",
+      "required_skills": [
+        "AWS",
+        "Azure",
+        "LLM",
+        "LangGraph",
+        "PostgreSQL",
+        "Python",
+        "RAG",
+        "SQL",
+        "Vector search"
+      ],
+      "matched_skills": [
+        "LLM",
+        "LangGraph",
+        "PostgreSQL",
+        "Python",
+        "RAG",
+        "Vector search"
+      ],
+      "missing_skills": [
+        "AWS",
+        "Azure",
+        "SQL"
+      ],
+      "rule_based_summary": "Senior AI Product Engineer at Zone &#038; Co, focused on AWS, Azure, LLM, LangGraph. Location: UK.",
+      "rule_based_application_sentence": "Your Senior AI Product Engineer role interests me because it connects directly with my work around LLM, LangGraph, PostgreSQL, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
+      "score_explanation": [
+        "The role is adjacent to the target profile but not a direct AI Engineer match.",
+        "6 of 9 extracted skills match the profile.",
+        "The location is less aligned with the preferred search area.",
+        "The offer explicitly appears junior or early-career compatible.",
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
+        "Main missing or weaker skills: AWS, Azure, SQL."
+      ]
+    },
+    {
+      "id": "jobicy-160694",
+      "title": "Growth Analyst (m/f/d)",
+      "company": "Kayzen",
+      "location": "EMEA,  LATAM",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/160694-growth-analyst-m-f-d",
+      "published_at": "2026-12-10",
+      "match_score": 48,
+      "priority": "low",
+      "raw_description": "🌎 Remote from EMEA or LATAM Remote from India ________________________ Hello👋I am Willian , Trading and Analytics Lead at Kayzen , and I am now looking for a Growth Analyst to join our team 🙌 About Kayzen Kayzen is the Apps DSP: an AI-native platform built on its own bidding engine, for buying app inventory across mobile and connected TV screens. App developers, agencies, media buyers and ad platforms use Kayzen to drive full-funnel outcomes across both screens, from awareness and consideration to installs, purchases and calls. Available through self-serve and managed services, Kayzen combines machine-learning optimisation with bid - and impression-level transparency, granular control over buying decisions, and AI capabilities that connect campaign data to the AI assistants teams already use. Kayzen’s vision is to democratise programmatic marketing by making it accessible to every team. Headquartered in Berlin, Kayzen operates globally. The Team The Trading team is responsible for creating growth through the management and optimization of mobile performance advertising campaigns for clients utilizing the managed service offering. The goal of the team is to deliver on the client's objectives through established or new trading best practices and communicate account status regularly and effectively with their CSM counterparts. Why this role This is a hands-on trading role where you'll manage mobile programmatic campaigns across verticals like gaming, fintech, and betting, optimizing toward CPA/ROAS targets while learning to scale efficiently. You'll work closely with senior growth analysts and cross-functional partners, gaining exposure to advanced analytics, LLM-powered workflows, and trading strategies that go well beyond what most desks offer at this level. If you're analytical, curious about automation, and want to accelerate your programmatic career, this is the role for you. What you’ll do Trading excellence Manage day-to-day campaign optimization across a set of advertisers; monitor and hit KPI targets (CPA, ROAS, retention) with guidance from senior growth analysts. Execute supply-side and audience optimization tactics including publisher management, bid adjustments, and dayparting across ad formats (banner, video, native, CTV). Run A/B tests on bids, budgets, creatives, and geos as part of broader testing roadmaps; document results and contribute learnings to the Trading Playbook. Monitor pacing and budget allocation daily, flagging risks and unde...",
+      "required_skills": [
+        "LLM",
         "Python",
         "SQL"
       ],
       "matched_skills": [
+        "LLM",
         "Python"
       ],
       "missing_skills": [
         "SQL"
       ],
-      "rule_based_summary": "Risk Analyst at Fin, focused on Python, SQL. Location: USA.",
-      "rule_based_application_sentence": "Your Risk Analyst role interests me because it connects directly with my work around Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen SQL.",
+      "rule_based_summary": "Growth Analyst (m/f/d) at Kayzen, focused on LLM, Python, SQL. Location: EMEA,  LATAM.",
+      "rule_based_application_sentence": "Your Growth Analyst (m/f/d) role interests me because it connects directly with my work around LLM, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen SQL.",
       "score_explanation": [
         "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "1 of 2 extracted skills match the profile.",
+        "2 of 3 extracted skills match the profile.",
         "The location is less aligned with the preferred search area.",
         "The offer looks more senior than the target profile.",
         "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
         "Main missing or weaker skills: SQL."
+      ]
+    },
+    {
+      "id": "remotive-2086540",
+      "title": "Inside Sales Contractor",
+      "company": "Credit Wellness, LLC",
+      "location": "Worldwide",
+      "source": "Remotive",
+      "url": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540",
+      "published_at": "2026-12-08",
+      "match_score": 40,
+      "priority": "low",
+      "raw_description": "About Us We are a financial services start up focusing on helping to improve consumer credit profiles. We are currently seeking KPI driven sales representatives looking to earn up to 45K in their first year while working remotely. We offer comprehensive training and continuous sales coaching to help you meet your financial goals. During our training period we offer a guaranteed training stipend while our trainees are acclimating to the position (*see weekly pay below). If you are a seasoned sales professional looking for the autonomy of a remote position combined with great compensation, we want to hear from you! Compensation Structure This role is 100% commission-based , which means your earning potential is unlimited. In addition, we regularly offer competitive performance-based bonuses to reward hard work and results. Training Period (Weeks 1–4) We invest in your success and want to make sure you’re supported as you get up to speed: Week 1: Commission-only (a chance to start earning right away while learning the ropes). Weeks 2–4: Guaranteed training stipend of $500 USD total – or your commission if it’s higher. You’ll always receive whichever amount benefits you most. Week 0: Unpaid Week 1: $100 guaranteed minimum Week 2: $150 guaranteed minimum Week 3: $250 guaranteed minimum By the end of training, you’ll have the skills to maximize commissions, with the safety net of a guaranteed base during your ramp-up period. Post Training Period: Average first year OTE: 25K-35K (US) Annually Top Rep first year OTE: 35K-45K (US) Annually *The above is the average pay you can expect, however, there is unlimited earning potential for those who are financially motivated top performers looking to exceed sales targets. What will you be doing? Educating inbound callers on their credit standing by providing consultations with the goal of enrolling them in one of our services should they be a good fit. We are looking for team members who are: Tech savvy with the ability to navigate digital tools such as SLACK, CRM software, google sheets, etc. Our team uses these digital tools daily. Growth oriented and always looking to learn and acquire new skills. Autonomous self starters who can work independently and efficiently. Team players with the ability to implement feedback from their sales coaches. Patient and professional with clients. Finances can be a difficult topic for some clients to discuss. We are looking for individuals who showcase empathy and professionalism es...",
+      "required_skills": [],
+      "matched_skills": [],
+      "missing_skills": [],
+      "rule_based_summary": "Inside Sales Contractor at Credit Wellness, LLC, focused on AI/data skills. Location: Worldwide.",
+      "rule_based_application_sentence": "Your Inside Sales Contractor role interests me because it connects directly with my work around AI engineering, especially applied AI systems that move from prototype to usable product.",
+      "score_explanation": [
+        "The role is adjacent to the target profile but not a direct AI Engineer match.",
+        "0 of 0 extracted skills match the profile.",
+        "The location is less aligned with the preferred search area.",
+        "The offer looks more senior than the target profile.",
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
       ]
     },
     {
@@ -216,86 +286,37 @@
       ]
     },
     {
-      "id": "jobicy-166955",
-      "title": "Lead Program Manager, AI & Work Transformation",
-      "company": "Socure",
-      "location": "USA",
+      "id": "jobicy-168395",
+      "title": "Cyber Incident Response Manager",
+      "company": "Fever",
+      "location": "Spain",
       "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/166955-lead-program-manager-ai-work-transformation",
-      "published_at": "2026-12-04",
-      "match_score": 40,
+      "url": "https://jobicy.com/jobs/168395-cyber-incident-response-manager",
+      "published_at": "2026-12-10",
+      "match_score": 38,
       "priority": "low",
-      "raw_description": "Why Socure ? Socure is building the identity trust infrastructure for the digital economy — verifying 100% of good identities in real time and stopping fraud before it starts. The mission is big, the problems are complex, and the impact is felt by businesses, governments, and millions of people every day. We hire people who want that level of responsibility. People who move fast, think critically, act like owners, and care deeply about solving customer problems with precision. If you want predictability or narrow scope, this won’t be your place. If you want to help build the future of identity with a team that holds a high bar for itself — keep reading. About Socure Socure is the leading platform for digital identity verification, fraud prevention, and compliance. We help the largest enterprises make accurate identity and risk decisions with the speed, precision, and trust required in a digital-first world. Job Overview As the Lead Program Manager, AI and Work Transformation at Socure, you will bring program management and strategic structure to our enterprise AI efforts across Internal Transformation, AIDLC, and the Agentic Flywheel initiatives. You will partner with business and technical leaders to translate priorities into clear plans, coordinate cross-functional execution, manage dependencies, and make progress and decisions visible. You will also shape how we approach enablement, change management, and adoption across these efforts, including facilitating AI governance forums and delivering practical programming that helps teams apply AI to their work. This role is ideal for someone who can navigate complex initiatives with senior technical stakeholders while understanding the people, processes, and behaviors needed to make change stick. You will combine disciplined project management with strategic thinking, helping teams align on ownership, work through ambiguity, and turn AI priorities into measurable improvements in how Socure operates, builds, and delivers value. Job Responsibilities AI Operations & Enablement • Lead program planning and coordination across Internal Transformation, AI-DLC, the Agentic Flywheel and customer-facing AI initiatives. Align stakeholders and track milestones, owners, dependencies and risks, with enablement and change management built into each pillar's plan. • Run portfolio intake and prioritization with executive sponsors and pillar leaders. Bring together business value, team capacity, dependencies and readiness i...",
-      "required_skills": [],
-      "matched_skills": [],
-      "missing_skills": [],
-      "rule_based_summary": "Lead Program Manager, AI & Work Transformation at Socure, focused on AI/data skills. Location: USA.",
-      "rule_based_application_sentence": "Your Lead Program Manager, AI & Work Transformation role interests me because it connects directly with my work around AI engineering, especially applied AI systems that move from prototype to usable product.",
-      "score_explanation": [
-        "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "0 of 0 extracted skills match the profile.",
-        "The location is less aligned with the preferred search area.",
-        "The offer looks more senior than the target profile.",
-        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
-      ]
-    },
-    {
-      "id": "jobicy-168217",
-      "title": "Senior Staff Security Engineer",
-      "company": "FanDuel",
-      "location": "USA",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/168217-senior-staff-security-engineer",
-      "published_at": "2026-12-09",
-      "match_score": 36,
-      "priority": "low",
-      "raw_description": "THE POSITION Our roster has an opening with your name on it FanDuel is expanding its Cyber Fusion Center designed to bring together detection, response, threat intelligence, vulnerability validation and offensive security into a tightly integrated security capability. We are looking for an exceptional Lead, Offensive Assurance (OA) to build and lead the offensive security capability within the Cyber Fusion Center. FanDuel Offensive Security Mindset: Real-world Continuous Adversarial Testing You will establish a highly technical team capable of conducting sophisticated and covert adversary operations across FanDuel's environment. The team will run multiple sustained campaigns throughout the year, emulating realistic threat actors and testing our ability to prevent, detect, investigate and respond to compromises. The remit also extends to the rapidly evolving AI attack surface. OA will use AI to enhance offensive operations while developing the capability to adversarially test AI systems, agents and the infrastructure and controls surrounding them. Alongside dedicated red team operations, OA will work closely with Detection & Response, Threat Intelligence, Vulnerability Validation, Security Engineering, AI and technology teams to conduct purple team exercises, adversary emulation and continuous control validation. OA will also collaborate and coordinate all offensive operations with our legal and GRC partner teams. This is an opportunity to build the capability from the ground up: its operating model, tooling, infrastructure, tradecraft, campaign methodology, AI capabilities, metrics and culture. Role Mission and Context THE GAME PLAN Everyone on our team has a part to play Offensive Assurance & Continuous Adversary Emulation Lead and mature FanDuel’s offensive assurance capability from first principles, moving the organization from periodic testing toward continuous, intelligence-driven validation. Program & Team Leadership: Define the operating model, rules of engagement, technical infrastructure, and multi-year maturity roadmap; mentor and lead a high-caliber offensive security team. Collaborate with relevant functions to develop the existing deconfliction process and the White Cell. Continuous Covert OffSec Operations: Design and execute discreet, multi-vector adversary campaigns across cloud, identity, endpoint, application, API, and third-party attack surfaces. Build campaign objectives around intelligence, realistic adversary behavior and FanDuel's...",
+      "raw_description": "Hey there! We’re Fever , the world’s leading tech platform for culture and live entertainment. Our mission? To democratize access to culture and entertainment. With our proprietary cutting-edge technology and data-driven approach, we’re revolutionizing the way people engage with live entertainment. Every month, our platform inspires over 300 million people in +55 countries (and counting) to discover unforgettable experiences while also empowering event creators with our data and technology, helping them scale, innovate, and enhance their events to reach new audiences. Our results? We’ve teamed up with major industry leaders like Netflix, F.C. Barcelona, and Primavera Sound, presented international award-winning experiences, and are backed by several leading global investors! Impressive, right? To achieve our mission, we are looking for bar-raisers with a hands-on mindset who are eager to help shape the future of entertainment! Ready to be part of the experience? Now, let’s discuss this role and what you will do to help achieve Fever’s mission. About the role: This role will be focused on understanding and reducing the security risk of Fever's cloud infrastructure and data. You will run technical risk assessments of our AWS environments, data platforms and new architectures, identify the weaknesses that could lead to a security incident or a data breach, and work with the owning teams until those risks are fixed. As part of the Cybersecurity team, you will focus on defensive security in cloud and data environments: where our sensitive data lives, who and what can access it, how it is protected, and how secure the infrastructure underneath is. This is an exciting opportunity to make a tangible impact in a high-growth global category leader, working alongside experts to implement best practices and innovative security solutions. If you're passionate about cloud and data security and enjoy tackling challenges in a dynamic environment, we’d love to have you on board! What would you do at Fever? On your first month in Fever: You will be fully integrated into the team. You will participate in planning and follow-up meetings with other areas. You will have met the departments of Fever. You will get familiar with Fever's technological structure and ecosystem (applications, infrastructure, data platforms, architecture, etc.) You will gain an understanding of our security processes, tools, risk methodology and overall security landscape. After 3 months in Fever: Y...",
       "required_skills": [
         "AWS",
-        "Azure",
-        "Kubernetes",
-        "Python"
+        "Python",
+        "Terraform"
       ],
       "matched_skills": [
         "Python"
       ],
       "missing_skills": [
         "AWS",
-        "Azure",
-        "Kubernetes"
+        "Terraform"
       ],
-      "rule_based_summary": "Senior Staff Security Engineer at FanDuel, focused on AWS, Azure, Kubernetes, Python. Location: USA.",
-      "rule_based_application_sentence": "Your Senior Staff Security Engineer role interests me because it connects directly with my work around Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
+      "rule_based_summary": "Cyber Incident Response Manager at Fever, focused on AWS, Python, Terraform. Location: Spain.",
+      "rule_based_application_sentence": "Your Cyber Incident Response Manager role interests me because it connects directly with my work around Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
       "score_explanation": [
         "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "1 of 4 extracted skills match the profile.",
+        "1 of 3 extracted skills match the profile.",
         "The location is less aligned with the preferred search area.",
         "The offer looks more senior than the target profile.",
         "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
-        "Main missing or weaker skills: AWS, Azure, Kubernetes."
-      ]
-    },
-    {
-      "id": "remotive-1185979",
-      "title": "Freelance Writer",
-      "company": "IAPWE",
-      "location": "Worldwide",
-      "source": "Remotive",
-      "url": "https://remotive.com/remote-jobs/writing/freelance-writer-1185979",
-      "published_at": "2026-12-04",
-      "match_score": 35,
-      "priority": "low",
-      "raw_description": "Our organization is seeking content writers to create articles and blog posts on a variety of topics. The rate of pay is $20 per 100 words (this comes out to approximately $100 per article or $50 per hour). Some topics you may be asked to write about include the following (you can always turn down a topic if you do not feel comfortable writing about it, however if you have experience or expertise in a specific area, please let us know): Health & beauty Fitness Home Decor Fashion Sports Do it yourself Finance Legal Medical Family/Parenting Relationships Real Estate Restaurants Contracting (plumbing, pool building, remodeling, etc.) These are just some of the more general industries and topics that we cover. Requirements : We ask that all work be completed using a word processor such as Microsoft Word or Open Office A reliable internet connection and the ability to meet deadlines Good communication skills and respond in a timely manner to editorial staff when they ask for updates on tasks, etc Work well as a team member with the rest of our content management and editorial staff Note : Applicants to this job signaled that accessing some writing tasks may require payment.",
-      "required_skills": [],
-      "matched_skills": [],
-      "missing_skills": [],
-      "rule_based_summary": "Freelance Writer at IAPWE, focused on AI/data skills. Location: Worldwide.",
-      "rule_based_application_sentence": "Your Freelance Writer role interests me because it connects directly with my work around AI engineering, especially applied AI systems that move from prototype to usable product.",
-      "score_explanation": [
-        "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "0 of 0 extracted skills match the profile.",
-        "The location is less aligned with the preferred search area.",
-        "The offer looks more senior than the target profile."
+        "Main missing or weaker skills: AWS, Terraform."
       ]
     },
     {
