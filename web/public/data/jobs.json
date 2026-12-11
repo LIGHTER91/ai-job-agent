@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:29:42Z",
+  "generated_at": "2026-12-11T23:19:33Z",
   "search_agent": {
     "queries": [
       "AI Engineer",
@@ -74,6 +74,34 @@
   },
   "jobs": [
     {
+      "id": "jobicy-168527",
+      "title": "Senior Software Engineer, Internal Tools & AI Automation",
+      "company": "TRM Labs",
+      "location": "Brazil,  Canada,  USA",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/168527-senior-software-engineer-internal-tools-ai-automation",
+      "published_at": "2026-12-11",
+      "match_score": 82,
+      "priority": "high",
+      "raw_description": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. As a Senior AI Engineer, you will be the embedded AI automation engineer for Product, building the agents, automations, and apps that help product managers, product marketers, and designers move faster. You work directly with them, and with engineering, across the product lifecycle from early discovery through launch and adoption. You sit inside the teams, not behind a ticket queue. The impact you will have: Move repetitive, manual work into agents and automations so Product, Product Marketing, and Design spend their time on judgment and customer work, not busywork. Give teams direct access to customer insight and the data behind it through the tools you build, so they make better-informed decisions. Ship agentic solutions teams actually adopt, so the same headcount operates at a scale it otherwise could not. Build reusable, maintained components so each new build is faster than the last and no one rebuilds what already exists. Turn a rough idea into a working prototype in hours and ship same-day production fixes to shared agents, driving faster speed to market across Product and Marketing. What we’re looking for: Strong software engineering in Python or TypeScript. You ship production code, not just workflows wired together. Very high AI fluency. You build with AI every day and build agentic solutions on current frontier models, including MCP, retrieval, evals, and observability. Show us something you built. Experience taking requirements from non-engineers and finding the need behind the ask. Judgment about where AI adds value and where it does not. Experience building solutions that non-technical teams adopted and kept using. Daily use of AI-assisted coding tools such as Claude Code or Cursor. Senior scope: you own problems end to end, need little direction, and are comfortable with ambiguity. About the Team: AI Automation Engineering is the engineering home for internal tooling and agents, embedded with Product, Product Marketing, and Design. You stay connected to engineering for standards, code review, and shared infrastructure, so what you build holds up in production and compound...",
+      "required_skills": [
+        "Python"
+      ],
+      "matched_skills": [
+        "Python"
+      ],
+      "missing_skills": [],
+      "rule_based_summary": "Senior Software Engineer, Internal Tools & AI Automation at TRM Labs, focused on Python. Location: Brazil,  Canada,  USA.",
+      "rule_based_application_sentence": "Your Senior Software Engineer, Internal Tools & AI Automation role interests me because it connects directly with my work around Python, especially applied AI systems that move from prototype to usable product.",
+      "score_explanation": [
+        "The role title or description is directly aligned with AI/LLM/Data target roles.",
+        "1 of 1 extracted skills match the profile.",
+        "The location is less aligned with the preferred search area.",
+        "The offer looks more senior than the target profile.",
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
+      ]
+    },
+    {
       "id": "jobicy-159801",
       "title": "Principal Data Scientist, User Ecosystem",
       "company": "Reddit",
@@ -102,31 +130,55 @@
       ]
     },
     {
-      "id": "jobicy-168370",
-      "title": "Niva - Head of Engineering",
-      "company": "Silver.dev",
-      "location": "Argentina,  Brazil",
+      "id": "jobicy-168495",
+      "title": "Fullstack Data Scientist - freelancer",
+      "company": "Lingaro",
+      "location": "Poland",
       "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/168370-niva-head-of-engineering",
-      "published_at": "2026-12-10",
-      "match_score": 58,
+      "url": "https://jobicy.com/jobs/168495-fullstack-data-scientist-freelancer",
+      "published_at": "2026-12-11",
+      "match_score": 72,
       "priority": "medium",
-      "raw_description": "We are looking for a Head of Engineering to join our team. This is a key leadership position that is deeply hands-on. We're a small team, so this is a builder's job as much as a leader's and you'll be in the code shipping alongside the engineers you lead, while owning the technology behind Niva, building and scaling the engineering organization, and turning our roadmap into product that leading banks and fintechs depend on every day. You'll work closely with our CEO and the leadership team to determine where the company is going and how engineering gets us there. ABOUT NIVA At Niva, we're developing a universal identity layer that enables trust between businesses all around the world. By using advanced AI, we are able to provide quick, reliable, and borderless business verification. Many leading fintechs, banks, and public companies already use Niva to verify businesses, prevent fraud, and meet Know Your Business (KYB) requirements in minutes. Business verification today is a manual process. It is slow and varies from one country to another. Analysts have to go through complex legal documents and do a thorough investigation of each business, which can take hours or even days. We now replace all of that with AI. One customer, Aplazo, cut merchant review time by 98% with Niva, and other industry leaders such as Mercado Libre, Uber, Klar, Jeeves and others use us to streamline their onboarding while also reducing their compliance and fraud risk. We're expanding fast across Latin America and beyond, backed by Kaszek, Gradient (Google's AI fund), Picus Capital, Canary, and numerous angel investors. We're afast moving team with the aim of making it easy to trust businesses based anywhere in the world, and we're looking for a leader to help us build the engine that gets us there. WHAT YOU'LL BE DOING Write production code and stay deep in the codebase every day. On a team our size, the person leading engineering is also one of our strongest builders Own the technical vision, architecture, and direction of our platform as we scale it across new countries, data sources, and customers Build and scale the engineering organization. Set the hiring bar, recruit exceptional engineers, and grow both the team and its future leaders Turn strategy into shipped, reliable software, and set the pace, quality bar, and engineering culture. You'll define not just what we build, but how we build Design and build our multi-agent AI systems that autonomously extract, validate, and...",
+      "raw_description": "Tasks: Lead discovery and solution design for GenAI use cases, translating business problems into concrete architectures (LLM decision, RAGs, fine-tuning, agents, guardrails). Build end-to-end GenAI applications: data ingestion, retrieval layer, orchestration (e.g. LangChain/LlamaIndex/LangGraph), API/backend, and simple UI where needed. Design and implement RAG pipelines with vector databases, hybrid search, rerankers, query transformation, and evaluation frameworks for relevance and robustness. Perform model selection, prompting strategies, and fine-tuning (LoRA/QLoRA/SFT) for text, code, and multimodal models, including evaluation and A/B testing. Implement safety, compliance, and governance controls (input/output filters, PII handling, audit logs, human-in-the-loop review where required). Collaborate with data engineers, product owners, and full-stack developers on scalable architectures, SLAs, and integration with existing enterprise systems. Gather technical requirements and estimate planned work. Mentor other data scientists/engineers in GenAI patterns, code quality, and best practices; contribute to internal libraries, templates, and reusable components. Stay current with GenAI landscape (new open and hosted models, agentic frameworks, evaluation techniques) and perform targeted PoCs to validate them. What We're Looking For: 6+ years of experience in Data Science/AI engineering. At least 4+ years of experience in production-ready Python AI-related code development. At least 2+ years of experience in production-ready LLM-related code development, preferably based on the Retrieval-Augmented Generation (RAG) concept. Strong analytical and problem-solving skills with the ability to optimize AI solutions for diverse applications. Strong knowledge and experience in Generative AI, including LLMs, chatbots, AI agents, and RAG mechanisms. Deep understanding of LLM evaluators, validators, and guardrails. Hands-on experience with one or more GenAI frameworks: LangChain, LlamaIndex, LangGraph, or similar orchestration stacks. Hands-on experience designing or operating MCP servers/clients for LLM agents Strong Python skills, including production-grade code, packaging, and testing for data/ML services Solid understanding of ML/AI concepts: types of algorithms, machine learning frameworks, model efficiency metrics, model lifecycle, AI architectures. Proven ability to collaborate effectively across technical and non-technical teams. Familiarity with cloud envir...",
       "required_skills": [
-        "Python"
+        "AWS",
+        "Azure",
+        "Docker",
+        "GitHub Actions",
+        "Kubernetes",
+        "LLM",
+        "LangChain",
+        "LangGraph",
+        "Prompt engineering",
+        "Python",
+        "RAG",
+        "Spark"
       ],
       "matched_skills": [
-        "Python"
+        "Docker",
+        "GitHub Actions",
+        "LLM",
+        "LangChain",
+        "LangGraph",
+        "Prompt engineering",
+        "Python",
+        "RAG"
       ],
-      "missing_skills": [],
-      "rule_based_summary": "Niva - Head of Engineering at Silver.dev, focused on Python. Location: Argentina,  Brazil.",
-      "rule_based_application_sentence": "Your Niva - Head of Engineering role interests me because it connects directly with my work around Python, especially applied AI systems that move from prototype to usable product.",
+      "missing_skills": [
+        "AWS",
+        "Azure",
+        "Kubernetes",
+        "Spark"
+      ],
+      "rule_based_summary": "Fullstack Data Scientist - freelancer at Lingaro, focused on AWS, Azure, Docker, GitHub Actions. Location: Poland.",
+      "rule_based_application_sentence": "Your Fullstack Data Scientist - freelancer role interests me because it connects directly with my work around Docker, GitHub Actions, LLM, LangChain, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
       "score_explanation": [
-        "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "1 of 1 extracted skills match the profile.",
+        "The role title or description is directly aligned with AI/LLM/Data target roles.",
+        "8 of 12 extracted skills match the profile.",
         "The location is less aligned with the preferred search area.",
         "The offer looks more senior than the target profile.",
-        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
+        "Main missing or weaker skills: AWS, Azure, Kubernetes, Spark."
       ]
     },
     {
@@ -158,49 +210,30 @@
       ]
     },
     {
-      "id": "jobicy-168394",
-      "title": "Senior AI Product Engineer",
-      "company": "Zone &#038; Co",
-      "location": "UK",
+      "id": "jobicy-168497",
+      "title": "Financial Data Sales Associate, EMEA",
+      "company": "Databento",
+      "location": "Anywhere",
       "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/168394-senior-ai-product-engineer",
-      "published_at": "2026-12-10",
-      "match_score": 56,
+      "url": "https://jobicy.com/jobs/168497-financial-data-sales-associate-emea",
+      "published_at": "2026-12-11",
+      "match_score": 53,
       "priority": "medium",
-      "raw_description": "Zone & Company Software Consulting LLC (“Zone”) is the ERP-native AI platform for financial operations, purpose-built for organizations running on Oracle NetSuite. We are redefining how finance teams operate by delivering an AI-powered system that automates, connects, and scales financial workflows directly within the ERP. As the AI operating system for finance teams in NetSuite, Zone enables more than 4,500 customers worldwide to run smarter, faster, and with greater accuracy. Our platform spans the full financial lifecycle, including Quote-to-Cash, Procure-to-Pay, Treasury, Payroll Management, and Record-to-Report, eliminating manual processes and unlocking real-time financial intelligence. By embedding intelligence directly into NetSuite, Zone helps finance teams move beyond reactive work to proactive, strategic impact. Learn more at www.zoneandco.com or follow us on LinkedIn: linkedin.com/company/zoneandco . About the Job: The Senior AI Software Engineer acts as a high-leverage technical leader responsible for turning Zone & Co .’s 'Agentic Finance' vision into resilient, audit-ready production software. Operating in high-stakes ambiguity, this role owns the architecture and reliability of a platform domain across multiple squads on a multi-quarter horizon, sets the patterns other engineers follow, makes build-versus-buy and tradeoff calls, and partners with Product, Architecture, and FinOps leads to translate complex financial workflows into deterministic, testable, and scalable AI systems powering the Zoe agent platform and autonomous AP Clerk operations. The Senior AI Software Engineer ensures that as Zone & Co. scales its AI-native platform across global financial standards, our agentic systems execute high-consequence financial operations safely, transparently, and without unverified errors reaching the ledger. What You'll Do: System-Level Agentic Architecture: Design and deploy scalable, fault-tolerant LLM and multi-agent systems (using frameworks such as LangGraph, DSPy, or custom orchestration) for mission-critical platform capabilities, including the Zoe agent platform and deep workflow automation with agents. Own scalability and resilience of vector and data infrastructure: Own the lifecycle, stability, and disaster recovery of vector database infrastructure, and eliminate large-tenant scalability bottlenecks (indexing integrity, payload and query optimization, memory exhaustion, cloud timeouts) across high-volume ERP integrations. Data Go...",
+      "raw_description": "The financial industry is growing at a record pace, but our data providers are still stuck in the past — with cumbersome onboarding processes, complicated APIs, slow infrastructure, and expensive licensing costs. Databento is the market data platform for modern finance. The company provides real-time and historical data across futures, options, and equities through a unified API. By owning the entire market data stack end-to-end, Databento is the first platform of its kind to combine the performance and reliability demanded by the world's leading trading firms with a dramatically simpler developer experience. Our team includes alumni of Two Sigma, Citadel Securities, Flow Traders, IMC, Tower Research, Jump Trading, HRT, Jane Street, and SIG. Responsibilities As a Financial Data Sales Associate based in the EMEA region, you will oversee the full scope of sales at Databento. This includes the following: Own the technical sales process, from answering technical customer inquiries and providing data samples to solving data-related issues that our customers raise. Create common examples and use-cases with market data, with examples in Python, C++, and/or Rust. Gather customer feedback, testimonials, case studies, and more. Establish and maintain accurate, timely, and documented forecasting and record-keeping procedures, keeping our CRM up-to-date and organized. Build a network of executive relationships across the industry and with key partners and customers. Stay up-to-date with industry trends, market dynamics, and competitor activities to identify potential business opportunities and adapt sales strategies accordingly. Collaborate across teams to align sales efforts with overall company objectives and ensure a seamless customer experience. Desired Qualifications The ideal candidate has experienced the end-to-end sales pipeline, including top-of-funnel, upselling, channel sales, customer success, and forecasting. Below are other skills that we look for: Understand and communicate with our user base of developers and quants. Experience with quant trading and market microstructure. Extreme attention to detail and record-keeping, as well as the ability to automate processes in HubSpot. Professional communication skills that align with the tone of an institutional financial product. White-glove management of the sales cycle with continual buy-in from the customer, discovering the user's pain points, signs of friction, being honest when our product isn't the be...",
       "required_skills": [
-        "AWS",
-        "Azure",
-        "LLM",
-        "LangGraph",
-        "PostgreSQL",
-        "Python",
-        "RAG",
-        "SQL",
-        "Vector search"
+        "Python"
       ],
       "matched_skills": [
-        "LLM",
-        "LangGraph",
-        "PostgreSQL",
-        "Python",
-        "RAG",
-        "Vector search"
+        "Python"
       ],
-      "missing_skills": [
-        "AWS",
-        "Azure",
-        "SQL"
-      ],
-      "rule_based_summary": "Senior AI Product Engineer at Zone &#038; Co, focused on AWS, Azure, LLM, LangGraph. Location: UK.",
-      "rule_based_application_sentence": "Your Senior AI Product Engineer role interests me because it connects directly with my work around LLM, LangGraph, PostgreSQL, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
+      "missing_skills": [],
+      "rule_based_summary": "Financial Data Sales Associate, EMEA at Databento, focused on Python. Location: Anywhere.",
+      "rule_based_application_sentence": "Your Financial Data Sales Associate, EMEA role interests me because it connects directly with my work around Python, especially applied AI systems that move from prototype to usable product.",
       "score_explanation": [
         "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "6 of 9 extracted skills match the profile.",
+        "1 of 1 extracted skills match the profile.",
         "The location is less aligned with the preferred search area.",
-        "The offer explicitly appears junior or early-career compatible.",
-        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
-        "Main missing or weaker skills: AWS, Azure, SQL."
+        "The offer looks more senior than the target profile."
       ]
     },
     {
@@ -283,40 +316,6 @@
         "The location is less aligned with the preferred search area.",
         "The offer looks more senior than the target profile.",
         "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
-      ]
-    },
-    {
-      "id": "jobicy-168395",
-      "title": "Cyber Incident Response Manager",
-      "company": "Fever",
-      "location": "Spain",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/168395-cyber-incident-response-manager",
-      "published_at": "2026-12-10",
-      "match_score": 38,
-      "priority": "low",
-      "raw_description": "Hey there! We’re Fever , the world’s leading tech platform for culture and live entertainment. Our mission? To democratize access to culture and entertainment. With our proprietary cutting-edge technology and data-driven approach, we’re revolutionizing the way people engage with live entertainment. Every month, our platform inspires over 300 million people in +55 countries (and counting) to discover unforgettable experiences while also empowering event creators with our data and technology, helping them scale, innovate, and enhance their events to reach new audiences. Our results? We’ve teamed up with major industry leaders like Netflix, F.C. Barcelona, and Primavera Sound, presented international award-winning experiences, and are backed by several leading global investors! Impressive, right? To achieve our mission, we are looking for bar-raisers with a hands-on mindset who are eager to help shape the future of entertainment! Ready to be part of the experience? Now, let’s discuss this role and what you will do to help achieve Fever’s mission. About the role: This role will be focused on understanding and reducing the security risk of Fever's cloud infrastructure and data. You will run technical risk assessments of our AWS environments, data platforms and new architectures, identify the weaknesses that could lead to a security incident or a data breach, and work with the owning teams until those risks are fixed. As part of the Cybersecurity team, you will focus on defensive security in cloud and data environments: where our sensitive data lives, who and what can access it, how it is protected, and how secure the infrastructure underneath is. This is an exciting opportunity to make a tangible impact in a high-growth global category leader, working alongside experts to implement best practices and innovative security solutions. If you're passionate about cloud and data security and enjoy tackling challenges in a dynamic environment, we’d love to have you on board! What would you do at Fever? On your first month in Fever: You will be fully integrated into the team. You will participate in planning and follow-up meetings with other areas. You will have met the departments of Fever. You will get familiar with Fever's technological structure and ecosystem (applications, infrastructure, data platforms, architecture, etc.) You will gain an understanding of our security processes, tools, risk methodology and overall security landscape. After 3 months in Fever: Y...",
-      "required_skills": [
-        "AWS",
-        "Python",
-        "Terraform"
-      ],
-      "matched_skills": [
-        "Python"
-      ],
-      "missing_skills": [
-        "AWS",
-        "Terraform"
-      ],
-      "rule_based_summary": "Cyber Incident Response Manager at Fever, focused on AWS, Python, Terraform. Location: Spain.",
-      "rule_based_application_sentence": "Your Cyber Incident Response Manager role interests me because it connects directly with my work around Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
-      "score_explanation": [
-        "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "1 of 3 extracted skills match the profile.",
-        "The location is less aligned with the preferred search area.",
-        "The offer looks more senior than the target profile.",
-        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
-        "Main missing or weaker skills: AWS, Terraform."
       ]
     },
     {
