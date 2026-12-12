@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T23:19:33Z",
+  "generated_at": "2026-12-12T22:00:03Z",
   "search_agent": {
     "queries": [
       "AI Engineer",
@@ -74,111 +74,138 @@
   },
   "jobs": [
     {
-      "id": "jobicy-168527",
-      "title": "Senior Software Engineer, Internal Tools & AI Automation",
-      "company": "TRM Labs",
-      "location": "Brazil,  Canada,  USA",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/168527-senior-software-engineer-internal-tools-ai-automation",
-      "published_at": "2026-12-11",
-      "match_score": 82,
-      "priority": "high",
-      "raw_description": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. As a Senior AI Engineer, you will be the embedded AI automation engineer for Product, building the agents, automations, and apps that help product managers, product marketers, and designers move faster. You work directly with them, and with engineering, across the product lifecycle from early discovery through launch and adoption. You sit inside the teams, not behind a ticket queue. The impact you will have: Move repetitive, manual work into agents and automations so Product, Product Marketing, and Design spend their time on judgment and customer work, not busywork. Give teams direct access to customer insight and the data behind it through the tools you build, so they make better-informed decisions. Ship agentic solutions teams actually adopt, so the same headcount operates at a scale it otherwise could not. Build reusable, maintained components so each new build is faster than the last and no one rebuilds what already exists. Turn a rough idea into a working prototype in hours and ship same-day production fixes to shared agents, driving faster speed to market across Product and Marketing. What we’re looking for: Strong software engineering in Python or TypeScript. You ship production code, not just workflows wired together. Very high AI fluency. You build with AI every day and build agentic solutions on current frontier models, including MCP, retrieval, evals, and observability. Show us something you built. Experience taking requirements from non-engineers and finding the need behind the ask. Judgment about where AI adds value and where it does not. Experience building solutions that non-technical teams adopted and kept using. Daily use of AI-assisted coding tools such as Claude Code or Cursor. Senior scope: you own problems end to end, need little direction, and are comfortable with ambiguity. About the Team: AI Automation Engineering is the engineering home for internal tooling and agents, embedded with Product, Product Marketing, and Design. You stay connected to engineering for standards, code review, and shared infrastructure, so what you build holds up in production and compound...",
-      "required_skills": [
-        "Python"
-      ],
-      "matched_skills": [
-        "Python"
-      ],
-      "missing_skills": [],
-      "rule_based_summary": "Senior Software Engineer, Internal Tools & AI Automation at TRM Labs, focused on Python. Location: Brazil,  Canada,  USA.",
-      "rule_based_application_sentence": "Your Senior Software Engineer, Internal Tools & AI Automation role interests me because it connects directly with my work around Python, especially applied AI systems that move from prototype to usable product.",
-      "score_explanation": [
-        "The role title or description is directly aligned with AI/LLM/Data target roles.",
-        "1 of 1 extracted skills match the profile.",
-        "The location is less aligned with the preferred search area.",
-        "The offer looks more senior than the target profile.",
-        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
-      ]
-    },
-    {
-      "id": "jobicy-159801",
-      "title": "Principal Data Scientist, User Ecosystem",
-      "company": "Reddit",
+      "id": "jobicy-161244",
+      "title": "AI Engineer",
+      "company": "Particle41",
       "location": "USA",
       "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/159801-principal-data-scientist-user-ecosystem",
-      "published_at": "2026-12-09",
-      "match_score": 82,
+      "url": "https://jobicy.com/jobs/161244-ai-engineer-2",
+      "published_at": "2026-12-12",
+      "match_score": 78,
       "priority": "high",
-      "raw_description": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com . Reddit is a complex consumer ecosystem where users, content, communities, and conversations interact over time. We are looking for a very senior data science thought leader to shape how Reddit understands and improves that ecosystem for the user / consumer flywheel. This role will define the measurement, modeling, and experimentation strategy for major Consumer questions: how users discover value, form habits, and deepen engagement; how we understand and serve user intent; how content and communities evolve; and how our systems create durable value for users, contributors, communities, and Reddit. The ideal candidate will bring deep expertise in one or more areas of consumer science, such as: Recommender systems and information retrieval User modeling, personalization, lifecycle, LTV, or optimization Content, community, or ecosystem modeling Knowledge graphs and representations of users, content, and communities Causal inference, experimentation, and long-term consumer measurement You will partner with leaders across Product, Engineering, Research, and Community to turn ambiguous consumer problems into clear scientific questions, durable analytical systems, and decisions that improve Reddit at scale. What you’ll do Set the scientific direction for high-impact Consumer problems spanning discovery, relevance, personalization, user growth, retention, content, and communities. Build a durable understanding of users, their intent, their needs, and the behaviors that lead to lasting value Develop models and frameworks that represent users, content, communities, and their relationships over time for use in systems that operate at scale Determine how to measure consumer and ecosystem health when objectives compete and short-term engagement may differ from long-term value. Set learning agendas and steer experimentation strategy to distinguish durable improvement from temporary metric movement. Build state-of-the-art measurement systems to evaluate heterogeneous effects across user personas, acquisition cohorts, plat...",
+      "raw_description": "AI Engineer Role Overview: As an AI Engineer at Particle41 you will design, develop and deploy machine-learning and deep-learning models/solutions (including generative-AI) that address complex business problems. You will collaborate with data scientists, data engineers, software engineers and client stakeholders. You will also build scalable pipelines, ensure production readiness, monitor performance and iterate proactively. In This Role, You Will: Lead end-to-end development of AI/ML models: from data ingestion & preprocessing to model training, evaluation, deployment and monitoring. Build generative-AI solutions (RAG, Agentic Workflows, MCP Servers, Conversation AI Agents) aligned with business goals. Work closely with data engineering teams to build/maintain data pipelines, feature stores and orchestration frameworks. Develop and integrate AI models into production systems (APIs, microservices, cloud deployments). Optimize models/solutions for performance, scalability, robustness and cost-efficiency. Monitor models/ solutions’ performance in production (drift, bias, fairness, reliability) and implement remediation. Document model design, experiments, data provenance and solution rationale. Stay abreast of latest AI/ML research, frameworks, tools (e.g. LangChain, LangGraph, MCP Clients/Servers, Agents SDKs, LiveKit etc.) and propose innovative ideas. Work directly with clients to understand problem statements, translate business requirements into AI solutions, and clearly communicate results. Skills and Experience We Value: Bachelor’s or Master’s degree in Computer Science, Engineering, Data Science, or related field. 3+ years of hands-on experience in AI/ML model development and deployment. Strong programming skills in Python and experience with major ML/AI frameworks (TensorFlow, PyTorch, scikit-learn, LangChain, LangGraph). Experience with vector databases (e.g., Pinecone, FAISS), RAG and Agentic workflows. Experience building or fine-tuning Large Language Models (LLMs). Experience deploying models into production: building REST APIs, microservices and monitoring. Familiarity with Text-to-Speech and Speech-to-Text models/solutions like Deepgram, ElevenLabs, Cartesia etc. Experience in computer vision, time-series modelling (ARIMA, Prophet) or multimodal AI. Familiarity with MLOps tools and frameworks (e.g., MLflow, Kubeflow, SageMaker). Strong understanding of algorithms, data structures, statistics, and machine-learning fundamentals (classificati...",
       "required_skills": [
-        "Knowledge graphs"
-      ],
-      "matched_skills": [
-        "Knowledge graphs"
-      ],
-      "missing_skills": [],
-      "rule_based_summary": "Principal Data Scientist, User Ecosystem at Reddit, focused on Knowledge graphs. Location: USA.",
-      "rule_based_application_sentence": "Your Principal Data Scientist, User Ecosystem role interests me because it connects directly with my work around Knowledge graphs, especially applied AI systems that move from prototype to usable product.",
-      "score_explanation": [
-        "The role title or description is directly aligned with AI/LLM/Data target roles.",
-        "1 of 1 extracted skills match the profile.",
-        "The location is less aligned with the preferred search area.",
-        "The offer looks more senior than the target profile.",
-        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
-      ]
-    },
-    {
-      "id": "jobicy-168495",
-      "title": "Fullstack Data Scientist - freelancer",
-      "company": "Lingaro",
-      "location": "Poland",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/168495-fullstack-data-scientist-freelancer",
-      "published_at": "2026-12-11",
-      "match_score": 72,
-      "priority": "medium",
-      "raw_description": "Tasks: Lead discovery and solution design for GenAI use cases, translating business problems into concrete architectures (LLM decision, RAGs, fine-tuning, agents, guardrails). Build end-to-end GenAI applications: data ingestion, retrieval layer, orchestration (e.g. LangChain/LlamaIndex/LangGraph), API/backend, and simple UI where needed. Design and implement RAG pipelines with vector databases, hybrid search, rerankers, query transformation, and evaluation frameworks for relevance and robustness. Perform model selection, prompting strategies, and fine-tuning (LoRA/QLoRA/SFT) for text, code, and multimodal models, including evaluation and A/B testing. Implement safety, compliance, and governance controls (input/output filters, PII handling, audit logs, human-in-the-loop review where required). Collaborate with data engineers, product owners, and full-stack developers on scalable architectures, SLAs, and integration with existing enterprise systems. Gather technical requirements and estimate planned work. Mentor other data scientists/engineers in GenAI patterns, code quality, and best practices; contribute to internal libraries, templates, and reusable components. Stay current with GenAI landscape (new open and hosted models, agentic frameworks, evaluation techniques) and perform targeted PoCs to validate them. What We're Looking For: 6+ years of experience in Data Science/AI engineering. At least 4+ years of experience in production-ready Python AI-related code development. At least 2+ years of experience in production-ready LLM-related code development, preferably based on the Retrieval-Augmented Generation (RAG) concept. Strong analytical and problem-solving skills with the ability to optimize AI solutions for diverse applications. Strong knowledge and experience in Generative AI, including LLMs, chatbots, AI agents, and RAG mechanisms. Deep understanding of LLM evaluators, validators, and guardrails. Hands-on experience with one or more GenAI frameworks: LangChain, LlamaIndex, LangGraph, or similar orchestration stacks. Hands-on experience designing or operating MCP servers/clients for LLM agents Strong Python skills, including production-grade code, packaging, and testing for data/ML services Solid understanding of ML/AI concepts: types of algorithms, machine learning frameworks, model efficiency metrics, model lifecycle, AI architectures. Proven ability to collaborate effectively across technical and non-technical teams. Familiarity with cloud envir...",
-      "required_skills": [
-        "AWS",
-        "Azure",
-        "Docker",
-        "GitHub Actions",
-        "Kubernetes",
+        "Computer vision",
+        "FAISS",
         "LLM",
         "LangChain",
         "LangGraph",
-        "Prompt engineering",
+        "MLOps",
         "Python",
-        "RAG",
-        "Spark"
+        "RAG"
       ],
       "matched_skills": [
-        "Docker",
-        "GitHub Actions",
+        "Computer vision",
+        "FAISS",
         "LLM",
         "LangChain",
         "LangGraph",
-        "Prompt engineering",
         "Python",
         "RAG"
       ],
       "missing_skills": [
-        "AWS",
-        "Azure",
-        "Kubernetes",
-        "Spark"
+        "MLOps"
       ],
-      "rule_based_summary": "Fullstack Data Scientist - freelancer at Lingaro, focused on AWS, Azure, Docker, GitHub Actions. Location: Poland.",
-      "rule_based_application_sentence": "Your Fullstack Data Scientist - freelancer role interests me because it connects directly with my work around Docker, GitHub Actions, LLM, LangChain, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
+      "rule_based_summary": "AI Engineer at Particle41, focused on Computer vision, FAISS, LLM, LangChain. Location: USA.",
+      "rule_based_application_sentence": "Your AI Engineer role interests me because it connects directly with my work around Computer vision, FAISS, LLM, LangChain, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen MLOps.",
       "score_explanation": [
         "The role title or description is directly aligned with AI/LLM/Data target roles.",
-        "8 of 12 extracted skills match the profile.",
+        "7 of 8 extracted skills match the profile.",
         "The location is less aligned with the preferred search area.",
         "The offer looks more senior than the target profile.",
         "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
-        "Main missing or weaker skills: AWS, Azure, Kubernetes, Spark."
+        "Main missing or weaker skills: MLOps."
+      ]
+    },
+    {
+      "id": "jobicy-168702",
+      "title": "Actuary, UK",
+      "company": "Lemonade",
+      "location": "UK",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/168702-actuary-uk-7",
+      "published_at": "2026-12-12",
+      "match_score": 66,
+      "priority": "medium",
+      "raw_description": "We’re looking for a technically savvy Pricing Actuary to join the UK team and support pricing adequacy, accuracy, and competitiveness of our European products. You will contribute your actuarial expertise as part of an interdisciplinary team that includes data scientists, insurance Product and Underwriting professionals. Working in collaboration, you’ll help develop and implement new pricing capabilities that blend actuarial approaches with predictive modeling, machine learning, and artificial intelligence. In this role you’ll Help shape our UK pricing strategy, balancing profitable growth, competitive prices and great customer outcomes. Recommend pricing and underwriting actions based on ongoing performance monitoring and competitive analysis Build a deep understanding of competitor pricing and our position on price comparison websites, using those insights to improve how we price. Own pricing changes from idea to launch, testing their impact and tracking what happens once they’re live. Partner with Data Science, Product and Underwriting to bring together predictive models, customer behaviour and commercial insight. Bring your UK insurance expertise to our global team, sharing knowledge and challenging assumptions to help us make better decisions. Help build a faster, smarter pricing engine through automation, experimentation and thoughtful use of AI. Further your actuarial education through industry research and stay on top of changing regulatory requirements What you’ll need 5-7 years of UK personal lines pricing experience, including hands-on commercial or street pricing. Fellow of the Institute and Faculty of Actuaries (IFoA) A strong understanding of how the UK insurance market works, with practical experience of price comparison websites, competitor pricing and customer behaviour. A track record of turning analysis into pricing changes that deliver measurable results. Strong SQL and Python or R skills, with confidence exploring data independently and checking that your conclusions hold up. Commercial judgement and curiosity: you ask good questions, challenge assumptions and connect the numbers to what’s happening in the market. Clear communication skills and enthusiasm for sharing your UK market knowledge with colleagues across the business. Working knowledge of UK pricing/insurance regulations UK home pricing experience is a strong plus, as is experience with demand modelling or optimisation. Enthusiasm for learning and working with AI, and expl...",
+      "required_skills": [
+        "Python",
+        "SQL"
+      ],
+      "matched_skills": [
+        "Python"
+      ],
+      "missing_skills": [
+        "SQL"
+      ],
+      "rule_based_summary": "Actuary, UK at Lemonade, focused on Python, SQL. Location: UK.",
+      "rule_based_application_sentence": "Your Actuary, UK role interests me because it connects directly with my work around Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen SQL.",
+      "score_explanation": [
+        "The role title or description is directly aligned with AI/LLM/Data target roles.",
+        "1 of 2 extracted skills match the profile.",
+        "The location is less aligned with the preferred search area.",
+        "The seniority is not explicit, so the project treats it as moderately compatible.",
+        "Main missing or weaker skills: SQL."
+      ]
+    },
+    {
+      "id": "jobicy-168706",
+      "title": "Engineering Manager/Network Team Lead",
+      "company": "Nebius",
+      "location": "APAC",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/168706-engineering-manager-network-team-lead-3",
+      "published_at": "2026-12-12",
+      "match_score": 58,
+      "priority": "medium",
+      "raw_description": "About Nebius : Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI. Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&D. The role: Network Engineering Manager APAC / Network Team Lead APAC We are looking for a Staff Network Engineer / Player-Coach Team Lead to lead the growth, deployment, and operational execution of our APAC Network Infrastructure emerging team . In this role, you will combine direct people leadership with high-end technical expertise. You will lead a growing regional team of 2–5 jun/mid-to-senior network engineers , driving their professional development, cross-project prioritization across our Global Network , and overall execution aligned with global business objectives, with a priority on the APAC Region and backbone network development across EU and the US for APAC. As a hands-on technical manager, you will remain deeply embedded in engineering execution, dedicating approximately 50–70% of your time to hands-on engineering during your first year, with the role evolving naturally alongside organizational scale and regional team expansion. Crucially, this position demands a high degree of operational autonomy . Due to the timezone differences, you will serve as the primary regional networking authority, bridging global network architecture defined with our EU/EMEA/the US engineering headquarters and regional execution across APAC colocation sites, cable landings, and data centers. This position is remote within the APAC region (with preferred hubs in India, Singapore), with regular visits to regional DC facilities and our European headquarters in Amsterdam. Your responsibilities will include: Team Leadership & People Management Deploy APAC network part and BackBone. Lead, mentor, and structurally develop a regional engineering team of 2–5 jun/mid-to-senior network engineers across the APAC. Own regional task pla...",
+      "required_skills": [
+        "Python"
+      ],
+      "matched_skills": [
+        "Python"
+      ],
+      "missing_skills": [],
+      "rule_based_summary": "Engineering Manager/Network Team Lead at Nebius, focused on Python. Location: APAC.",
+      "rule_based_application_sentence": "Your Engineering Manager/Network Team Lead role interests me because it connects directly with my work around Python, especially applied AI systems that move from prototype to usable product.",
+      "score_explanation": [
+        "The role is adjacent to the target profile but not a direct AI Engineer match.",
+        "1 of 1 extracted skills match the profile.",
+        "The location is less aligned with the preferred search area.",
+        "The offer looks more senior than the target profile.",
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
+      ]
+    },
+    {
+      "id": "jobicy-168704",
+      "title": "Applied Researcher - Quantitative Finance",
+      "company": "Prime Intellect",
+      "location": "UK,  USA",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/168704-applied-researcher-quantitative-finance",
+      "published_at": "2026-12-12",
+      "match_score": 58,
+      "priority": "medium",
+      "raw_description": "Own Your Intelligence Prime Intellect is building the open superintelligence stack: the infrastructure frontier AI labs build internally, made available to every ambitious AI team. We believe every company should own the entire process of building and improving its models. Teams working in scientific discovery, chip design, finance, and other specialized domains know their problems in far greater detail than any general-purpose model provider. With Prime's Model Factory, those teams can train a model on their own tasks and data, deploy it, study how it performs, and use what they learn to train the next one. Their alpha stays in-house. Prime Intellect has raised $150M in total funding from Founders Fund, Radical Ventures, NVIDIA, and exceptional AI, infrastructure, and enterprise operators — including Andrej Karpathy, Dwarkesh Patel, and leaders and founders from Ramp, Perplexity, Harvey, Mercor, Zapier, Datadog, Cognition, OpenAI, Thinking Machines, Together AI, SemiAnalysis, LangChain, Browserbase, Cloudflare, Sierra, Databricks, Airbnb, OpenRouter, Standard Intelligence, Fleet, Core Auto, and more. We are looking for people who want to build at the intersection of frontier research, real infrastructure, and go-to-market for a category that does not fully exist yet. Role Impact Quantitative finance is a demanding setting for agentic reinforcement learning: observations are noisy and non-stationary, actions have delayed and path-dependent consequences, naive objectives invite exploitation, and a convincing historical result can disappear under costs, constraints, or a new regime. You will build environments, evaluations, agents, and post-training methods for quantitative research and systematic decision-making. We have active programs with quantitative funds and other finance teams. The work may span research agents, market and portfolio simulators, time-series reasoning, execution, risk, and the production feedback loops that connect hypotheses to deployed systems. Responsibilities Applied Research at Prime We turn a workflow into tasks, environments, evaluations, and reward signals, run post-training experiments against real baselines, and deploy what works. When a result looks good, we find out whether the gain came from the model or from the data, harness, inference, or infrastructure. The reusable parts become shared research, open-source systems, and product capabilities. Every Applied Research role is externally facing. Most researchers work dir...",
+      "required_skills": [
+        "LangChain",
+        "OpenAI",
+        "Python"
+      ],
+      "matched_skills": [
+        "LangChain",
+        "OpenAI",
+        "Python"
+      ],
+      "missing_skills": [],
+      "rule_based_summary": "Applied Researcher - Quantitative Finance at Prime Intellect, focused on LangChain, OpenAI, Python. Location: UK,  USA.",
+      "rule_based_application_sentence": "Your Applied Researcher - Quantitative Finance role interests me because it connects directly with my work around LangChain, OpenAI, Python, especially applied AI systems that move from prototype to usable product.",
+      "score_explanation": [
+        "The role is adjacent to the target profile but not a direct AI Engineer match.",
+        "3 of 3 extracted skills match the profile.",
+        "The location is less aligned with the preferred search area.",
+        "The offer looks more senior than the target profile.",
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
       ]
     },
     {
@@ -207,33 +234,6 @@
         "The location is less aligned with the preferred search area.",
         "The offer looks more senior than the target profile.",
         "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
-      ]
-    },
-    {
-      "id": "jobicy-168497",
-      "title": "Financial Data Sales Associate, EMEA",
-      "company": "Databento",
-      "location": "Anywhere",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/168497-financial-data-sales-associate-emea",
-      "published_at": "2026-12-11",
-      "match_score": 53,
-      "priority": "medium",
-      "raw_description": "The financial industry is growing at a record pace, but our data providers are still stuck in the past — with cumbersome onboarding processes, complicated APIs, slow infrastructure, and expensive licensing costs. Databento is the market data platform for modern finance. The company provides real-time and historical data across futures, options, and equities through a unified API. By owning the entire market data stack end-to-end, Databento is the first platform of its kind to combine the performance and reliability demanded by the world's leading trading firms with a dramatically simpler developer experience. Our team includes alumni of Two Sigma, Citadel Securities, Flow Traders, IMC, Tower Research, Jump Trading, HRT, Jane Street, and SIG. Responsibilities As a Financial Data Sales Associate based in the EMEA region, you will oversee the full scope of sales at Databento. This includes the following: Own the technical sales process, from answering technical customer inquiries and providing data samples to solving data-related issues that our customers raise. Create common examples and use-cases with market data, with examples in Python, C++, and/or Rust. Gather customer feedback, testimonials, case studies, and more. Establish and maintain accurate, timely, and documented forecasting and record-keeping procedures, keeping our CRM up-to-date and organized. Build a network of executive relationships across the industry and with key partners and customers. Stay up-to-date with industry trends, market dynamics, and competitor activities to identify potential business opportunities and adapt sales strategies accordingly. Collaborate across teams to align sales efforts with overall company objectives and ensure a seamless customer experience. Desired Qualifications The ideal candidate has experienced the end-to-end sales pipeline, including top-of-funnel, upselling, channel sales, customer success, and forecasting. Below are other skills that we look for: Understand and communicate with our user base of developers and quants. Experience with quant trading and market microstructure. Extreme attention to detail and record-keeping, as well as the ability to automate processes in HubSpot. Professional communication skills that align with the tone of an institutional financial product. White-glove management of the sales cycle with continual buy-in from the customer, discovering the user's pain points, signs of friction, being honest when our product isn't the be...",
-      "required_skills": [
-        "Python"
-      ],
-      "matched_skills": [
-        "Python"
-      ],
-      "missing_skills": [],
-      "rule_based_summary": "Financial Data Sales Associate, EMEA at Databento, focused on Python. Location: Anywhere.",
-      "rule_based_application_sentence": "Your Financial Data Sales Associate, EMEA role interests me because it connects directly with my work around Python, especially applied AI systems that move from prototype to usable product.",
-      "score_explanation": [
-        "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "1 of 1 extracted skills match the profile.",
-        "The location is less aligned with the preferred search area.",
-        "The offer looks more senior than the target profile."
       ]
     },
     {
@@ -271,6 +271,30 @@
       ]
     },
     {
+      "id": "remotive-2091171",
+      "title": "Customer Service Representative",
+      "company": "ShyftOff",
+      "location": "USA",
+      "source": "Remotive",
+      "url": "https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171",
+      "published_at": "2026-12-11",
+      "match_score": 40,
+      "priority": "low",
+      "raw_description": "Work From Home. Pick Your Schedule. Get Paid Weekly. Welcome to ShyftOff! Tired of traditional jobs that expect you to build your life around a fixed schedule? At ShyftOff, we believe work should fit into your life, not the other way around! We're changing the way customer service works by connecting independent professionals with exciting opportunities to support established businesses, all from the comfort of home. Whether you're looking to earn extra income, take greater control of your schedule, or explore a flexible remote opportunity, ShyftOff gives you the freedom to work differently. Why Choose ShyftOff? No commute. No traditional fixed schedule. More flexibility. More control. 100% Remote: Forget the commute! Work from the comfort of your own home. Weekly Pay: Get paid every week for eligible completed work. You Make Your Schedule: Choose available shifts that fit your lifestyle. Work when opportunities align with your availability. Earn $14-$20 Per Hour: Competitive campaign pay with opportunities to increase your earnings based on program and eligibility. Important: Applications will only be considered if you apply on the ShyftOff website at https://www.shyftoff.com/agents The Role As an independent agent, you take inbound calls for ShyftOff client programs and help customers answer questions, resolve issues, and get what they need. After you join, you choose which programs to apply for based on your qualifications and availability. One of our newest programs include: Financial Services Program — $15–$20 per hour plus incentives + $300 certification bonus Help cardholders manage their money with confidence. You'll take inbound calls from people who rely on their banking cards for everyday life: activating a new card, replacing a lost one, sorting out a disputed charge, or getting a time-sensitive payment through. This is credentialed financial services work on an established account, built for people who want to meet a real bar and stick around. What you'll do: Handle inbound calls on card activation, replacements, lost or stolen cards, balances, and account questions Help customers with payments, transfers, and disputes, accurately and securely Verify customer identity and follow strict security and compliance protocols on every call Spot and help resolve potential fraud with composure Document every interaction accurately in the account's systems Who you'll talk to: cardholders and their benefits managers, often at a stressful moment like a...",
+      "required_skills": [],
+      "matched_skills": [],
+      "missing_skills": [],
+      "rule_based_summary": "Customer Service Representative at ShyftOff, focused on AI/data skills. Location: USA.",
+      "rule_based_application_sentence": "Your Customer Service Representative role interests me because it connects directly with my work around AI engineering, especially applied AI systems that move from prototype to usable product.",
+      "score_explanation": [
+        "The role is adjacent to the target profile but not a direct AI Engineer match.",
+        "0 of 0 extracted skills match the profile.",
+        "The location is less aligned with the preferred search area.",
+        "The offer looks more senior than the target profile.",
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
+      ]
+    },
+    {
       "id": "remotive-2086540",
       "title": "Inside Sales Contractor",
       "company": "Credit Wellness, LLC",
@@ -286,30 +310,6 @@
       "missing_skills": [],
       "rule_based_summary": "Inside Sales Contractor at Credit Wellness, LLC, focused on AI/data skills. Location: Worldwide.",
       "rule_based_application_sentence": "Your Inside Sales Contractor role interests me because it connects directly with my work around AI engineering, especially applied AI systems that move from prototype to usable product.",
-      "score_explanation": [
-        "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "0 of 0 extracted skills match the profile.",
-        "The location is less aligned with the preferred search area.",
-        "The offer looks more senior than the target profile.",
-        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
-      ]
-    },
-    {
-      "id": "remotive-2091168",
-      "title": "US Remote Patient Care Advocate (Customer Service)",
-      "company": "VXI Global Solutions",
-      "location": "USA",
-      "source": "Remotive",
-      "url": "https://remotive.com/remote-jobs/customer-service/us-remote-patient-care-advocate-customer-service-2091168",
-      "published_at": "2026-12-05",
-      "match_score": 40,
-      "priority": "low",
-      "raw_description": "Job Title: Patient Care Advocate Job Location: Remote About Us: We are a dedicated team focused on improving access to affordable prescription medications for patients. By partnering with insurance companies, healthcare providers, and pharmacies, we work to reduce the financial burden of medications, ensuring that patients can access the treatments they need without excessive costs. Role Overview: As a key member of our team, you will help patients navigate our Prescription Payment Plan. This involves working closely with patients, insurance providers, healthcare professionals, and pharmacies to ensure seamless enrollment, eligibility verification, cost-sharing, and prescription fulfillment. What You’ll Do: Patient Enrollment & Eligibility : Assist patients with enrolling in the program, ensuring all necessary personal and insurance information is provided and verifying eligibility. Prescription Coverage : Help patients confirm that their prescribed medications are covered under the program, and manage the approval process for eligible medications. Cost-Sharing & Payment : Reduce patients' out-of-pocket costs by applying the program benefits. Manage copayments, coinsurance, and assist with additional copay assistance when applicable. Prescription Fulfillment : Coordinate with participating pharmacies to ensure the correct application of benefits during prescription filling, ensuring patients pay the reduced amount. Refills & Continued Use : Support patients by ensuring they continue receiving medications at reduced costs, monitoring adherence to medication regimens, and ensuring continued eligibility. Program Renewal & Updates : Guide patients through annual renewals and inform them about any updates to the program or medication formulary. What We’re Looking For: High school diploma or GED required Experience in healthcare, insurance or customer service required (experience with prescription assistance programs is a plus) Strong attention to detail and ability to navigate complex processes Excellent communication skills for working with patients, healthcare providers, and pharmacies A genuine passion for helping others and making a positive impact on their healthcare access The ability to work efficiently and collaboratively within a team environment Success Factors for Working from Home Private Workspace: A dedicated, quiet workspace with a door that closes, free from ambient noise. Ergonomics : A comfortable desk and chair setup that allows for the pr...",
-      "required_skills": [],
-      "matched_skills": [],
-      "missing_skills": [],
-      "rule_based_summary": "US Remote Patient Care Advocate (Customer Service) at VXI Global Solutions, focused on AI/data skills. Location: USA.",
-      "rule_based_application_sentence": "Your US Remote Patient Care Advocate (Customer Service) role interests me because it connects directly with my work around AI engineering, especially applied AI systems that move from prototype to usable product.",
       "score_explanation": [
         "The role is adjacent to the target profile but not a direct AI Engineer match.",
         "0 of 0 extracted skills match the profile.",
