@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T22:00:03Z",
+  "generated_at": "2026-12-13T21:23:08Z",
   "search_agent": {
     "queries": [
       "AI Engineer",
@@ -118,94 +118,37 @@
       ]
     },
     {
-      "id": "jobicy-168702",
-      "title": "Actuary, UK",
-      "company": "Lemonade",
+      "id": "jobicy-168843",
+      "title": "Staff Backend Engineer, SF Extensibility and Ecosystem",
+      "company": "GitLab",
       "location": "UK",
       "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/168702-actuary-uk-7",
-      "published_at": "2026-12-12",
-      "match_score": 66,
+      "url": "https://jobicy.com/jobs/168843-staff-backend-engineer-sf-extensibility-and-ecosystem",
+      "published_at": "2026-12-13",
+      "match_score": 72,
       "priority": "medium",
-      "raw_description": "We’re looking for a technically savvy Pricing Actuary to join the UK team and support pricing adequacy, accuracy, and competitiveness of our European products. You will contribute your actuarial expertise as part of an interdisciplinary team that includes data scientists, insurance Product and Underwriting professionals. Working in collaboration, you’ll help develop and implement new pricing capabilities that blend actuarial approaches with predictive modeling, machine learning, and artificial intelligence. In this role you’ll Help shape our UK pricing strategy, balancing profitable growth, competitive prices and great customer outcomes. Recommend pricing and underwriting actions based on ongoing performance monitoring and competitive analysis Build a deep understanding of competitor pricing and our position on price comparison websites, using those insights to improve how we price. Own pricing changes from idea to launch, testing their impact and tracking what happens once they’re live. Partner with Data Science, Product and Underwriting to bring together predictive models, customer behaviour and commercial insight. Bring your UK insurance expertise to our global team, sharing knowledge and challenging assumptions to help us make better decisions. Help build a faster, smarter pricing engine through automation, experimentation and thoughtful use of AI. Further your actuarial education through industry research and stay on top of changing regulatory requirements What you’ll need 5-7 years of UK personal lines pricing experience, including hands-on commercial or street pricing. Fellow of the Institute and Faculty of Actuaries (IFoA) A strong understanding of how the UK insurance market works, with practical experience of price comparison websites, competitor pricing and customer behaviour. A track record of turning analysis into pricing changes that deliver measurable results. Strong SQL and Python or R skills, with confidence exploring data independently and checking that your conclusions hold up. Commercial judgement and curiosity: you ask good questions, challenge assumptions and connect the numbers to what’s happening in the market. Clear communication skills and enthusiasm for sharing your UK market knowledge with colleagues across the business. Working knowledge of UK pricing/insurance regulations UK home pricing experience is a strong plus, as is experience with demand modelling or optimisation. Enthusiasm for learning and working with AI, and expl...",
+      "raw_description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. * Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. As a Staff Backend Engineer in GitLab's Agent Foundations stage, you'll be a technical leader for the platform that lets AI agents work across the whole software delivery lifecycle, not just write code. You'll set technical direction for one or more of the stage's domains, lead work that spans teams, and take on the most wide-ranging and ambiguous problems in the area. You'll work with Product to decide what we build, not just how we build it, and you'll make the engineers around you more effective. This is a high-visibility area where GitLab's core platform meets its AI strategy, and you'll influence technical decisions across the stage and other AI Engineering teams without formal authority. Projects you'd lead: Define how external AI tools such as Claude Code, Codex and other Model Context Protocol (MCP) clients connect to and act within GitLab, including the interfaces those tools share with GitLab Duo agents Design how agents run on GitLab runners and how customers inspect runs, measure results and troubleshoot failures Shape how agents and flows are created, shared and governed through the AI Catalog as adoption gro...",
       "required_skills": [
+        "PostgreSQL",
         "Python",
         "SQL"
       ],
       "matched_skills": [
+        "PostgreSQL",
         "Python"
       ],
       "missing_skills": [
         "SQL"
       ],
-      "rule_based_summary": "Actuary, UK at Lemonade, focused on Python, SQL. Location: UK.",
-      "rule_based_application_sentence": "Your Actuary, UK role interests me because it connects directly with my work around Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen SQL.",
+      "rule_based_summary": "Staff Backend Engineer, SF Extensibility and Ecosystem at GitLab, focused on PostgreSQL, Python, SQL. Location: UK.",
+      "rule_based_application_sentence": "Your Staff Backend Engineer, SF Extensibility and Ecosystem role interests me because it connects directly with my work around PostgreSQL, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen SQL.",
       "score_explanation": [
         "The role title or description is directly aligned with AI/LLM/Data target roles.",
-        "1 of 2 extracted skills match the profile.",
+        "2 of 3 extracted skills match the profile.",
         "The location is less aligned with the preferred search area.",
-        "The seniority is not explicit, so the project treats it as moderately compatible.",
+        "The offer looks more senior than the target profile.",
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
         "Main missing or weaker skills: SQL."
-      ]
-    },
-    {
-      "id": "jobicy-168706",
-      "title": "Engineering Manager/Network Team Lead",
-      "company": "Nebius",
-      "location": "APAC",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/168706-engineering-manager-network-team-lead-3",
-      "published_at": "2026-12-12",
-      "match_score": 58,
-      "priority": "medium",
-      "raw_description": "About Nebius : Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI. Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&D. The role: Network Engineering Manager APAC / Network Team Lead APAC We are looking for a Staff Network Engineer / Player-Coach Team Lead to lead the growth, deployment, and operational execution of our APAC Network Infrastructure emerging team . In this role, you will combine direct people leadership with high-end technical expertise. You will lead a growing regional team of 2–5 jun/mid-to-senior network engineers , driving their professional development, cross-project prioritization across our Global Network , and overall execution aligned with global business objectives, with a priority on the APAC Region and backbone network development across EU and the US for APAC. As a hands-on technical manager, you will remain deeply embedded in engineering execution, dedicating approximately 50–70% of your time to hands-on engineering during your first year, with the role evolving naturally alongside organizational scale and regional team expansion. Crucially, this position demands a high degree of operational autonomy . Due to the timezone differences, you will serve as the primary regional networking authority, bridging global network architecture defined with our EU/EMEA/the US engineering headquarters and regional execution across APAC colocation sites, cable landings, and data centers. This position is remote within the APAC region (with preferred hubs in India, Singapore), with regular visits to regional DC facilities and our European headquarters in Amsterdam. Your responsibilities will include: Team Leadership & People Management Deploy APAC network part and BackBone. Lead, mentor, and structurally develop a regional engineering team of 2–5 jun/mid-to-senior network engineers across the APAC. Own regional task pla...",
-      "required_skills": [
-        "Python"
-      ],
-      "matched_skills": [
-        "Python"
-      ],
-      "missing_skills": [],
-      "rule_based_summary": "Engineering Manager/Network Team Lead at Nebius, focused on Python. Location: APAC.",
-      "rule_based_application_sentence": "Your Engineering Manager/Network Team Lead role interests me because it connects directly with my work around Python, especially applied AI systems that move from prototype to usable product.",
-      "score_explanation": [
-        "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "1 of 1 extracted skills match the profile.",
-        "The location is less aligned with the preferred search area.",
-        "The offer looks more senior than the target profile.",
-        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
-      ]
-    },
-    {
-      "id": "jobicy-168704",
-      "title": "Applied Researcher - Quantitative Finance",
-      "company": "Prime Intellect",
-      "location": "UK,  USA",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/168704-applied-researcher-quantitative-finance",
-      "published_at": "2026-12-12",
-      "match_score": 58,
-      "priority": "medium",
-      "raw_description": "Own Your Intelligence Prime Intellect is building the open superintelligence stack: the infrastructure frontier AI labs build internally, made available to every ambitious AI team. We believe every company should own the entire process of building and improving its models. Teams working in scientific discovery, chip design, finance, and other specialized domains know their problems in far greater detail than any general-purpose model provider. With Prime's Model Factory, those teams can train a model on their own tasks and data, deploy it, study how it performs, and use what they learn to train the next one. Their alpha stays in-house. Prime Intellect has raised $150M in total funding from Founders Fund, Radical Ventures, NVIDIA, and exceptional AI, infrastructure, and enterprise operators — including Andrej Karpathy, Dwarkesh Patel, and leaders and founders from Ramp, Perplexity, Harvey, Mercor, Zapier, Datadog, Cognition, OpenAI, Thinking Machines, Together AI, SemiAnalysis, LangChain, Browserbase, Cloudflare, Sierra, Databricks, Airbnb, OpenRouter, Standard Intelligence, Fleet, Core Auto, and more. We are looking for people who want to build at the intersection of frontier research, real infrastructure, and go-to-market for a category that does not fully exist yet. Role Impact Quantitative finance is a demanding setting for agentic reinforcement learning: observations are noisy and non-stationary, actions have delayed and path-dependent consequences, naive objectives invite exploitation, and a convincing historical result can disappear under costs, constraints, or a new regime. You will build environments, evaluations, agents, and post-training methods for quantitative research and systematic decision-making. We have active programs with quantitative funds and other finance teams. The work may span research agents, market and portfolio simulators, time-series reasoning, execution, risk, and the production feedback loops that connect hypotheses to deployed systems. Responsibilities Applied Research at Prime We turn a workflow into tasks, environments, evaluations, and reward signals, run post-training experiments against real baselines, and deploy what works. When a result looks good, we find out whether the gain came from the model or from the data, harness, inference, or infrastructure. The reusable parts become shared research, open-source systems, and product capabilities. Every Applied Research role is externally facing. Most researchers work dir...",
-      "required_skills": [
-        "LangChain",
-        "OpenAI",
-        "Python"
-      ],
-      "matched_skills": [
-        "LangChain",
-        "OpenAI",
-        "Python"
-      ],
-      "missing_skills": [],
-      "rule_based_summary": "Applied Researcher - Quantitative Finance at Prime Intellect, focused on LangChain, OpenAI, Python. Location: UK,  USA.",
-      "rule_based_application_sentence": "Your Applied Researcher - Quantitative Finance role interests me because it connects directly with my work around LangChain, OpenAI, Python, especially applied AI systems that move from prototype to usable product.",
-      "score_explanation": [
-        "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "3 of 3 extracted skills match the profile.",
-        "The location is less aligned with the preferred search area.",
-        "The offer looks more senior than the target profile.",
-        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
       ]
     },
     {
@@ -234,6 +177,46 @@
         "The location is less aligned with the preferred search area.",
         "The offer looks more senior than the target profile.",
         "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
+      ]
+    },
+    {
+      "id": "jobicy-168811",
+      "title": "Staff DevSecOps Engineer",
+      "company": "Legion Intelligence",
+      "location": "USA",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/168811-staff-devsecops-engineer",
+      "published_at": "2026-12-13",
+      "match_score": 48,
+      "priority": "low",
+      "raw_description": "About Legion Let’s be real, AI isn’t magic; Legion was built to move beyond AI hype—delivering secure, reliable systems that work alongside the people tackling the world’s most critical challenges. Born from a Department of Defense partnership and trusted by leaders across government and enterprise, Legion embeds intelligence inside complex systems, unlocking data, accelerating human workflows, and strengthening mission-critical systems. We don’t replace workflows—we optimize them, ensuring quality, efficiency, and reliability inside the platforms our partners already use. With world-class collaborators like Palantir, Nvidia, HPE, and Oracle, we’re building intelligent infrastructure that enhances human capability and drives impact at the edge and across a range of enterprises. We’re looking for bold thinkers and doers to join us in shaping the future of AI that’s secure, grounded, and built to work. Location: US - remote with travel (up to 50%). Clearance: Active US Department of War (DoW) or Intelligence TS required. Legion Intelligence is the agent workspace where national security work comes back done. Legion runs on the systems and networks mission teams already use, including classified networks and places with no connection at all. Each Legion Pack is set up for a specific job, so the reports, plans, and work orders teams build by hand arrive finished and ready to approve. People decide who can act, on what data, and when. Agents do the work. You stay in charge. We’re looking for a Staff DevSecOps Engineer who will set technical direction across Platform DevOps and customer delivery. You will shape the engineering systems and practices that take Legion from development to dependable operation, enabling teams to deliver improvements faster and customers to realize mission value sooner. Job Description: This position requires a US DoW or Intelligence TS/SCI clearance. As a Staff DevSecOps Engineer on the Mission Engineering team, which also owns Platform DevOps, you will provide technical leadership across internal build and release systems, platform operations, and customer deployments. You will work directly with customer mission owners, IT teams, and security stakeholders to understand their needs, achieve technical alignment, and deliver Legion into their operating environments. You will define the architecture and improvement roadmap for this domain and lead complex initiatives from problem definition through deployment, adoption, and measured...",
+      "required_skills": [
+        "Docker",
+        "GitHub Actions",
+        "Kubernetes",
+        "PostgreSQL",
+        "Python",
+        "Terraform"
+      ],
+      "matched_skills": [
+        "Docker",
+        "GitHub Actions",
+        "PostgreSQL",
+        "Python"
+      ],
+      "missing_skills": [
+        "Kubernetes",
+        "Terraform"
+      ],
+      "rule_based_summary": "Staff DevSecOps Engineer at Legion Intelligence, focused on Docker, GitHub Actions, Kubernetes, PostgreSQL. Location: USA.",
+      "rule_based_application_sentence": "Your Staff DevSecOps Engineer role interests me because it connects directly with my work around Docker, GitHub Actions, PostgreSQL, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen Kubernetes.",
+      "score_explanation": [
+        "The role is adjacent to the target profile but not a direct AI Engineer match.",
+        "4 of 6 extracted skills match the profile.",
+        "The location is less aligned with the preferred search area.",
+        "The offer looks more senior than the target profile.",
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
+        "Main missing or weaker skills: Kubernetes, Terraform."
       ]
     },
     {
@@ -268,6 +251,68 @@
         "The offer looks more senior than the target profile.",
         "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
         "Main missing or weaker skills: SQL."
+      ]
+    },
+    {
+      "id": "jobicy-168818",
+      "title": "Senior Solutions Architect, Commercial",
+      "company": "Temporal Technologies",
+      "location": "UK",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/168818-senior-solutions-architect-commercial",
+      "published_at": "2026-12-13",
+      "match_score": 46,
+      "priority": "low",
+      "raw_description": "Role Summary Temporal is looking for a Senior Solutions Architect to support our EMEA Commercial Sales team in a consumption-based business where customer success drives revenue growth. You'll work across the full sales cycle, from initial technical evaluations with new prospects through helping existing customers expand their use of Temporal in production. The nature of our business means you'll spend significant time helping customers who've already adopted Temporal unlock more value by expanding into additional use cases, teams, and workloads. This is a high-velocity, technically deep role. You'll partner with developers, architects, and engineering leaders at fast-moving companies to help them understand how Temporal fits into their existing architecture and prove out value through hands-on technical work. You'll be working in a consumption model where usage grows over time, which means building strong technical relationships and staying engaged with accounts as they scale. As an early member of a growing team, you should be comfortable with ambiguity, frequent context switching, and creating leverage through reusable assets that help the broader team move faster. What You'll Do Partner with Account Executives throughout the sales cycle to qualify new opportunities, run technical evaluations, and expand production usage with existing customers. Lead technical conversations with developers, architects, and engineering leaders to understand their systems, constraints, and business objectives. Build tailored demos and proof-of-concepts that showcase how Temporal solves specific customer problems, including orchestration of AI and agentic workloads. Deliver enablement sessions that help customer engineering teams adopt Temporal effectively. Create reusable technical assets that accelerate deals and scale the team's impact. Enable the Commercial Sales team by educating AEs on Temporal fundamentals, common patterns, and opportunity qualification. Manage multiple prospects and customers simultaneously, prioritizing effectively across urgent needs and strategic work in a fast-moving environment. Collaborate with Product, Engineering, and Developer Success to surface field insights that influence the roadmap. What You'll Bring Strong development background with hands-on coding experience in at least one modern language (Go, Java, TypeScript, or Python). Deep understanding of distributed systems (reliability, observability, and fault tolerance). Proven experi...",
+      "required_skills": [
+        "AWS",
+        "Azure",
+        "LLM",
+        "OpenAI",
+        "Python"
+      ],
+      "matched_skills": [
+        "LLM",
+        "OpenAI",
+        "Python"
+      ],
+      "missing_skills": [
+        "AWS",
+        "Azure"
+      ],
+      "rule_based_summary": "Senior Solutions Architect, Commercial at Temporal Technologies, focused on AWS, Azure, LLM, OpenAI. Location: UK.",
+      "rule_based_application_sentence": "Your Senior Solutions Architect, Commercial role interests me because it connects directly with my work around LLM, OpenAI, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
+      "score_explanation": [
+        "The role is adjacent to the target profile but not a direct AI Engineer match.",
+        "3 of 5 extracted skills match the profile.",
+        "The location is less aligned with the preferred search area.",
+        "The offer looks more senior than the target profile.",
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
+        "Main missing or weaker skills: AWS, Azure."
+      ]
+    },
+    {
+      "id": "remotive-1680495",
+      "title": "Remote Office Assistant",
+      "company": "Coalition Technologies ",
+      "location": "Worldwide",
+      "source": "Remotive",
+      "url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
+      "published_at": "2026-12-11",
+      "match_score": 40,
+      "priority": "low",
+      "raw_description": "Coalition Technologies is seeking a reliable, detail-oriented, and highly organized Remote Office Assistant to support administrative, bookkeeping, billing, reporting, data entry, and internal operations tasks. This role is ideal for someone with strong communication skills, discretion, attention to detail, and a willingness to learn and grow within a fast-paced remote work environment. As an Office Assistant, you will help support daily administrative operations, assist with entry-level bookkeeping, organize client documents, support internal reporting, and help maintain accurate company records. This position offers strong growth potential for the right candidate, including opportunities for advancement within the Accounting team or other departments. We are looking for talented and diligent candidates who perform well on our skills assessments. Strong skills test performance may be considered even if a candidate does not meet every preferred experience or educational background requirement. Why Join Coalition Technologies? Coalition Technologies is committed to delivering high-quality work for our clients while providing our team with a fun, thriving, innovative, and growth-focused work environment. We offer: 100% remote work with a company that has supported remote team members for more than a decade Competitive profit-sharing bonus plan, with up to 50% of company profits paid to full-time employees each month Competitive Paid Time Off plan that supports work-life balance Subsidized gym memberships Medical, dental, vision, and life insurance packages for eligible US-based team members International Health Insurance Reimbursement Program for eligible international team members Device upgrade and learning reimbursement programs Career development plans with clearly defined goals and rewards Additional job-specific incentives and bonuses Office Assistant Responsibilities As an Office Assistant, your duties will include: Answering phones and emails Completing entry-level bookkeeping tasks, including recording expenses, organizing receipts, and maintaining transaction records Resolving billing issues with clients and internal team members Providing account access, usage reports, data analysis, and other ad hoc support for team members Supporting quality assurance checks for internal and client-facing reports Organizing new client contracts, creating invoices, and processing client payments Contributing to internal database maintenance, upkeep, and data e...",
+      "required_skills": [],
+      "matched_skills": [],
+      "missing_skills": [],
+      "rule_based_summary": "Remote Office Assistant at Coalition Technologies , focused on AI/data skills. Location: Worldwide.",
+      "rule_based_application_sentence": "Your Remote Office Assistant role interests me because it connects directly with my work around AI engineering, especially applied AI systems that move from prototype to usable product.",
+      "score_explanation": [
+        "The role is adjacent to the target profile but not a direct AI Engineer match.",
+        "0 of 0 extracted skills match the profile.",
+        "The location is less aligned with the preferred search area.",
+        "The offer looks more senior than the target profile.",
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
       ]
     },
     {
@@ -316,35 +361,6 @@
         "The location is less aligned with the preferred search area.",
         "The offer looks more senior than the target profile.",
         "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
-      ]
-    },
-    {
-      "id": "remotive-2091045",
-      "title": "Tier III Service Desk Engineer",
-      "company": "Unio Digital",
-      "location": "Worldwide",
-      "source": "Remotive",
-      "url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045",
-      "published_at": "2026-12-07",
-      "match_score": 28,
-      "priority": "low",
-      "raw_description": "Unió Digital is an Arizona-based managed service provider (MSP) delivering Managed IT Services, Low Voltage Cabling, Access Control, Video Surveillance, and Intrusion Services. We believe technology should be intuitive, not intimidating. We are looking for an experienced Tier 3 Service Desk Technician with exceptional problem-solving skills. You will serve as the escalation point within the team, resolving complex technical issues while also leading client onboarding and project initiatives. You are expected to be involved in direct end-user support when required. If you have a passion for ensuring top-quality user support and thrive in a collaborative environment, this role is for you. Duties · Lead and support our helpdesk environment for managed service clients · Coordinate and manage client projects, acting as a bridge between the technical team and the client to ensure project success · Provide above and beyond support to our clients and respond to queries for technical assistance in person, via phone, or electronically as required · Provide training and support to clients during the onboarding process to ensure they understand how to effectively use their new IT systems and services. · Develop project plans for client onboarding and standardization projects, outlining tasks, resources required, and estimated timelines · Install, configure, diagnose, test and resolve technical hardware and software issues · Maintain and update written client and process documentation to ensure effective knowledge management · Provide mentorship and guidance to Tier I and Tier II service desk technicians, fostering a collaborative and knowledgeable team environment · Contribute to the development and improvement of IT service management processes and practices · Evaluate and anticipate IT trends and recommend strategies and implement improvement initiatives Our Technology Stack · Helpdesk / Ticketing – HaloPSA · Documentation – Hudu · RMM – Intune / Immybot · Networking – Meraki · Email/Calendar/Voice/AD – Microsoft 365 · Security Cameras – Rhombus / Avigilon · Door Access – Avigilon Qualification · 6+ years of experience providing IT services and end-user support · Prior experience at a managed service provider is critical to understand the fast-paced nature of the industry · Client-oriented approach with a passion for delivering high-quality customer service · Proven experience leading IT projects · A self-starter who is eager to expand their qualifications · Back...",
-      "required_skills": [
-        "Azure"
-      ],
-      "matched_skills": [],
-      "missing_skills": [
-        "Azure"
-      ],
-      "rule_based_summary": "Tier III Service Desk Engineer at Unio Digital, focused on Azure. Location: Worldwide.",
-      "rule_based_application_sentence": "Your Tier III Service Desk Engineer role interests me because it connects directly with my work around AI engineering, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen Azure.",
-      "score_explanation": [
-        "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "0 of 1 extracted skills match the profile.",
-        "The location is less aligned with the preferred search area.",
-        "The offer looks more senior than the target profile.",
-        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
-        "Main missing or weaker skills: Azure."
       ]
     }
   ]
