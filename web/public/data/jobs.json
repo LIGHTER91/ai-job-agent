@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T21:23:08Z",
+  "generated_at": "2026-12-15T01:26:17Z",
   "search_agent": {
     "queries": [
       "AI Engineer",
@@ -118,50 +118,46 @@
       ]
     },
     {
-      "id": "jobicy-168843",
-      "title": "Staff Backend Engineer, SF Extensibility and Ecosystem",
-      "company": "GitLab",
-      "location": "UK",
+      "id": "jobicy-169050",
+      "title": "Niva - Software Engineer",
+      "company": "Silver.dev",
+      "location": "Argentina,  Brazil",
       "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/168843-staff-backend-engineer-sf-extensibility-and-ecosystem",
-      "published_at": "2026-12-13",
-      "match_score": 72,
+      "url": "https://jobicy.com/jobs/169050-niva-software-engineer",
+      "published_at": "2026-12-14",
+      "match_score": 58,
       "priority": "medium",
-      "raw_description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software. * Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. As a Staff Backend Engineer in GitLab's Agent Foundations stage, you'll be a technical leader for the platform that lets AI agents work across the whole software delivery lifecycle, not just write code. You'll set technical direction for one or more of the stage's domains, lead work that spans teams, and take on the most wide-ranging and ambiguous problems in the area. You'll work with Product to decide what we build, not just how we build it, and you'll make the engineers around you more effective. This is a high-visibility area where GitLab's core platform meets its AI strategy, and you'll influence technical decisions across the stage and other AI Engineering teams without formal authority. Projects you'd lead: Define how external AI tools such as Claude Code, Codex and other Model Context Protocol (MCP) clients connect to and act within GitLab, including the interfaces those tools share with GitLab Duo agents Design how agents run on GitLab runners and how customers inspect runs, measure results and troubleshoot failures Shape how agents and flows are created, shared and governed through the AI Catalog as adoption gro...",
+      "raw_description": "About Niva At Niva, we’re building a universal identity layer that enables trust between businesses worldwide. We leverage modern AI to deliver instant, reliable, and borderless business verification. Leading fintechs, banks, and public companies already use Niva to verify businesses, prevent fraud, and meet Know Your Business (KYB) requirements in minutes. Read more about how Niva’s platform reduced time spent to verify businesses by 98% with a customer here . We’re a fast-moving team on a mission to make it effortless to trust businesses anywhere in the world and we’re looking for eager new teammates to help us accelerate our mission. What You'll Be Doing As a founding member of our team, you'll have the opportunity to contribute directly to our company's achievements and be instrumental in forming our team culture. You will: Collaborate closely with the CEO to build and refine our product. Engage directly with customers to understand their needs and gather feedback. Research and define product requirements to solve our customers’ needs. Help set the culture of the company, promoting a collaborative, innovative and fun environment. Play a crucial role in building great software from the ground up. You're Probably a Match If You Have At least 5 years of experience working with Ruby on Rails. Familiarity with Python and/or JavaScript. Experience working with relational databases, such as MySQL or Postgres. Experience using LLMs and machine learning is preferred. A passion for going deep into complex problems and and building efficient solutions. A proactive attitude and the ability to thrive in a fast-paced startup environment. What We Offer Competitive salary Substantial equity in the company Comprehensive health benefits (medical, dental, vision) Flexible working hours and flexible time off A chance to be a part of a pioneering company with a mission to revolutionize global trust and commerce",
       "required_skills": [
         "PostgreSQL",
-        "Python",
-        "SQL"
+        "Python"
       ],
       "matched_skills": [
         "PostgreSQL",
         "Python"
       ],
-      "missing_skills": [
-        "SQL"
-      ],
-      "rule_based_summary": "Staff Backend Engineer, SF Extensibility and Ecosystem at GitLab, focused on PostgreSQL, Python, SQL. Location: UK.",
-      "rule_based_application_sentence": "Your Staff Backend Engineer, SF Extensibility and Ecosystem role interests me because it connects directly with my work around PostgreSQL, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen SQL.",
+      "missing_skills": [],
+      "rule_based_summary": "Niva - Software Engineer at Silver.dev, focused on PostgreSQL, Python. Location: Argentina,  Brazil.",
+      "rule_based_application_sentence": "Your Niva - Software Engineer role interests me because it connects directly with my work around PostgreSQL, Python, especially applied AI systems that move from prototype to usable product.",
       "score_explanation": [
-        "The role title or description is directly aligned with AI/LLM/Data target roles.",
-        "2 of 3 extracted skills match the profile.",
+        "The role is adjacent to the target profile but not a direct AI Engineer match.",
+        "2 of 2 extracted skills match the profile.",
         "The location is less aligned with the preferred search area.",
         "The offer looks more senior than the target profile.",
-        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
-        "Main missing or weaker skills: SQL."
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
       ]
     },
     {
-      "id": "jobicy-160685",
-      "title": "Demand Generation Manager (m/f/d)",
+      "id": "jobicy-161762",
+      "title": "(Senior) Product Marketing Manager (m/f/d)",
       "company": "Kayzen",
       "location": "EMEA",
       "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/160685-demand-generation-manager-m-f-d",
-      "published_at": "2026-12-10",
+      "url": "https://jobicy.com/jobs/161762-senior-product-marketing-manager-m-f-d",
+      "published_at": "2026-12-14",
       "match_score": 58,
       "priority": "medium",
-      "raw_description": "📍 Remote EMEA • Business • Kayzen 👋 Hello! I am Sebastian , Marketing Lead at Kayzen, and I am looking for a Demand Generation Manager to join our team. But wait, you have not heard of Kayzen before? Kayzen is the Apps DSP: an AI-native platform built on its own bidding engine, for buying app inventory across mobile and connected TV screens. App developers, agencies, media buyers and ad platforms use Kayzen to drive full-funnel outcomes across both screens, from awareness and consideration to installs, purchases and calls. Available through self-serve and managed services, Kayzen combines machine-learning optimisation with bid- and impression-level transparency, granular control over buying decisions, and AI capabilities that connect campaign data to the AI assistants teams already use. Kayzen’s vision is to democratise programmatic marketing by making it accessible to every team. Headquartered in Berlin, Kayzen operates globally. 🤝 The Team Join me as part of Kayzen’s growing marketing team, where we collaborate closely with stakeholders across the business to drive our strategy forward.You'll collaborate alongside a high-performing, international group spanning customer success, sales, product, engineering, data, operations, design, and marketing. We are strongly guided by the values of positivity, curiosity, collaboration and ownership. Together, we share a strong drive to transform the advertising industry. Sounds interesting? Responsibilities We are looking for a hands-on, data-minded B2B marketer to build a repeatable demand-generation and lifecycle engine for Kayzen. You will own the operational foundations that turn campaigns, contacts and customer signals into measurable growth, combining paid acquisition, CRM, automation and continuous optimization. Growth, CRM & Marketing Operations Plan and run targeted B2B acquisition campaigns across relevant paid channels, testing audiences, messages and conversion paths to generate qualified leads. Own the marketing-qualified lead (MQL) engine: lead capture, segmentation, scoring, routing and nurture journeys in close partnership with Sales. Build and optimize email campaigns, newsletters and lifecycle communications so the right audiences receive relevant messages at the right time. Configure, connect and continuously improve HubSpot, forms, campaign tracking and supporting MarTech tools; automate repeatable workflows and reduce manual effort. Develop clear reporting and dashboards for funnel performanc...",
+      "raw_description": "📍 Remote EMEA • Business • Kayzen 👋 Hello! I am Sebastian , Marketing Lead at Kayzen, and I am now looking for a Product Marketing Manager to join our team. But wait, you have not heard of Kayzen before? Kayzen is the Apps DSP: an AI-native platform built on its own bidding engine, for buying app inventory across mobile and connected TV screens. App developers, agencies, media buyers and ad platforms use Kayzen to drive full-funnel outcomes across both screens, from awareness and consideration to installs, purchases and calls. Available through self-serve and managed services, Kayzen combines machine-learning optimisation with bid- and impression-level transparency, granular control over buying decisions, and AI capabilities that connect campaign data to the AI assistants teams already use. Kayzen’s vision is to democratise programmatic marketing by making it accessible to every team. Headquartered in Berlin, Kayzen operates globally. 🤝 The Team Join me as the second member of our marketing team, where we collaborate very closely with stakeholders across various departments to drive our strategy forward. You'll collaborate alongside a high-performing, international group spanning customer success, sales, product, engineering, data, operations, design, and marketing. We are strongly guided by the values of positivity, curiosity, collaboration and ownership. Together, we share a strong drive to transform the advertising industry. Sounds interesting? Responsibilities We are seeking a highly proactive Product Marketing Manager who will take full ownership of product marketing. You will develop and execute product marketing strategies, collaborate with cross-functional teams, and provide data-driven recommendations to market Kayzen’s products and services. Product Marketing Develop and execute product marketing strategies to effectively promote Kayzen’s products to existing and potential clients. Lead the creation of compelling product marketing content, crafting bold narratives around Kayzen’s products and solutions. Collaborate with the product team to ensure marketing messages align with product features. Enable GTM teams on new product releases and messaging. Engage regularly with customers and internal teams to gather feedback, understand market needs, and identify trends to refine product marketing strategies. Work closely with sales and customer success teams to ensure marketing execution is aligned with business objectives and driven by customer insi...",
       "required_skills": [
         "Computer vision"
       ],
@@ -169,54 +165,14 @@
         "Computer vision"
       ],
       "missing_skills": [],
-      "rule_based_summary": "Demand Generation Manager (m/f/d) at Kayzen, focused on Computer vision. Location: EMEA.",
-      "rule_based_application_sentence": "Your Demand Generation Manager (m/f/d) role interests me because it connects directly with my work around Computer vision, especially applied AI systems that move from prototype to usable product.",
+      "rule_based_summary": "(Senior) Product Marketing Manager (m/f/d) at Kayzen, focused on Computer vision. Location: EMEA.",
+      "rule_based_application_sentence": "Your (Senior) Product Marketing Manager (m/f/d) role interests me because it connects directly with my work around Computer vision, especially applied AI systems that move from prototype to usable product.",
       "score_explanation": [
         "The role is adjacent to the target profile but not a direct AI Engineer match.",
         "1 of 1 extracted skills match the profile.",
         "The location is less aligned with the preferred search area.",
         "The offer looks more senior than the target profile.",
         "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
-      ]
-    },
-    {
-      "id": "jobicy-168811",
-      "title": "Staff DevSecOps Engineer",
-      "company": "Legion Intelligence",
-      "location": "USA",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/168811-staff-devsecops-engineer",
-      "published_at": "2026-12-13",
-      "match_score": 48,
-      "priority": "low",
-      "raw_description": "About Legion Let’s be real, AI isn’t magic; Legion was built to move beyond AI hype—delivering secure, reliable systems that work alongside the people tackling the world’s most critical challenges. Born from a Department of Defense partnership and trusted by leaders across government and enterprise, Legion embeds intelligence inside complex systems, unlocking data, accelerating human workflows, and strengthening mission-critical systems. We don’t replace workflows—we optimize them, ensuring quality, efficiency, and reliability inside the platforms our partners already use. With world-class collaborators like Palantir, Nvidia, HPE, and Oracle, we’re building intelligent infrastructure that enhances human capability and drives impact at the edge and across a range of enterprises. We’re looking for bold thinkers and doers to join us in shaping the future of AI that’s secure, grounded, and built to work. Location: US - remote with travel (up to 50%). Clearance: Active US Department of War (DoW) or Intelligence TS required. Legion Intelligence is the agent workspace where national security work comes back done. Legion runs on the systems and networks mission teams already use, including classified networks and places with no connection at all. Each Legion Pack is set up for a specific job, so the reports, plans, and work orders teams build by hand arrive finished and ready to approve. People decide who can act, on what data, and when. Agents do the work. You stay in charge. We’re looking for a Staff DevSecOps Engineer who will set technical direction across Platform DevOps and customer delivery. You will shape the engineering systems and practices that take Legion from development to dependable operation, enabling teams to deliver improvements faster and customers to realize mission value sooner. Job Description: This position requires a US DoW or Intelligence TS/SCI clearance. As a Staff DevSecOps Engineer on the Mission Engineering team, which also owns Platform DevOps, you will provide technical leadership across internal build and release systems, platform operations, and customer deployments. You will work directly with customer mission owners, IT teams, and security stakeholders to understand their needs, achieve technical alignment, and deliver Legion into their operating environments. You will define the architecture and improvement roadmap for this domain and lead complex initiatives from problem definition through deployment, adoption, and measured...",
-      "required_skills": [
-        "Docker",
-        "GitHub Actions",
-        "Kubernetes",
-        "PostgreSQL",
-        "Python",
-        "Terraform"
-      ],
-      "matched_skills": [
-        "Docker",
-        "GitHub Actions",
-        "PostgreSQL",
-        "Python"
-      ],
-      "missing_skills": [
-        "Kubernetes",
-        "Terraform"
-      ],
-      "rule_based_summary": "Staff DevSecOps Engineer at Legion Intelligence, focused on Docker, GitHub Actions, Kubernetes, PostgreSQL. Location: USA.",
-      "rule_based_application_sentence": "Your Staff DevSecOps Engineer role interests me because it connects directly with my work around Docker, GitHub Actions, PostgreSQL, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen Kubernetes.",
-      "score_explanation": [
-        "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "4 of 6 extracted skills match the profile.",
-        "The location is less aligned with the preferred search area.",
-        "The offer looks more senior than the target profile.",
-        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
-        "Main missing or weaker skills: Kubernetes, Terraform."
       ]
     },
     {
@@ -254,41 +210,77 @@
       ]
     },
     {
-      "id": "jobicy-168818",
-      "title": "Senior Solutions Architect, Commercial",
-      "company": "Temporal Technologies",
-      "location": "UK",
+      "id": "jobicy-169065",
+      "title": "Senior Support Engineer I",
+      "company": "Afresh",
+      "location": "USA",
       "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/168818-senior-solutions-architect-commercial",
-      "published_at": "2026-12-13",
-      "match_score": 46,
+      "url": "https://jobicy.com/jobs/169065-senior-support-engineer-i",
+      "published_at": "2026-12-14",
+      "match_score": 43,
       "priority": "low",
-      "raw_description": "Role Summary Temporal is looking for a Senior Solutions Architect to support our EMEA Commercial Sales team in a consumption-based business where customer success drives revenue growth. You'll work across the full sales cycle, from initial technical evaluations with new prospects through helping existing customers expand their use of Temporal in production. The nature of our business means you'll spend significant time helping customers who've already adopted Temporal unlock more value by expanding into additional use cases, teams, and workloads. This is a high-velocity, technically deep role. You'll partner with developers, architects, and engineering leaders at fast-moving companies to help them understand how Temporal fits into their existing architecture and prove out value through hands-on technical work. You'll be working in a consumption model where usage grows over time, which means building strong technical relationships and staying engaged with accounts as they scale. As an early member of a growing team, you should be comfortable with ambiguity, frequent context switching, and creating leverage through reusable assets that help the broader team move faster. What You'll Do Partner with Account Executives throughout the sales cycle to qualify new opportunities, run technical evaluations, and expand production usage with existing customers. Lead technical conversations with developers, architects, and engineering leaders to understand their systems, constraints, and business objectives. Build tailored demos and proof-of-concepts that showcase how Temporal solves specific customer problems, including orchestration of AI and agentic workloads. Deliver enablement sessions that help customer engineering teams adopt Temporal effectively. Create reusable technical assets that accelerate deals and scale the team's impact. Enable the Commercial Sales team by educating AEs on Temporal fundamentals, common patterns, and opportunity qualification. Manage multiple prospects and customers simultaneously, prioritizing effectively across urgent needs and strategic work in a fast-moving environment. Collaborate with Product, Engineering, and Developer Success to surface field insights that influence the roadmap. What You'll Bring Strong development background with hands-on coding experience in at least one modern language (Go, Java, TypeScript, or Python). Deep understanding of distributed systems (reliability, observability, and fault tolerance). Proven experi...",
+      "raw_description": "Afresh , the AI platform for grocery, began by tackling the most complex problem in the industry: fresh, and has evolved into the core AI platform for grocers. By leveraging proprietary AI designed for high-volatility environments, we empower partners like Albertsons, Meijer, and Wakefern to drive smarter decisions across their entire enterprise. Following record-breaking 70% revenue growth in 2025, we have scaled to 6 enterprise-grade solutions, with solutions live in over 10% of the U.S. grocery market. Our platform now orchestrates billions of decisions from the store floor to the distribution center and prevented over 200 million pounds of food waste last year alone. If you're looking for a role where your work directly translates into massive scale and social good, and you want to be part of the team that defines how the world eats, there is no better time to join us. Afresh, the AI platform for grocery, began by tackling the most complex problem in the industry: fresh, and has evolved into the core AI platform for grocers. By leveraging proprietary AI designed for high-volatility environments, we empower partners like Albertsons, Meijer, and Wakefern to drive smarter decisions across their entire enterprise. Following record-breaking 70% revenue growth in 2025, we have scaled to 6 enterprise-grade solutions, with solutions live in over 10% of the U.S. grocery market. Our platform now orchestrates billions of decisions from the store floor to the distribution center and prevented over 200 million pounds of food waste last year alone. If you're looking for a role where your work directly translates into massive scale and social good, and you want to be part of the team that defines how the world eats, there is no better time to join us. About the Role As a Senior Support Engineer at Afresh, you are the person who understands how our platform actually behaves for our grocery partners. You have deep technical support, solutions, or data engineering experience, you communicate with equal clarity to a store director and a staff engineer, and you are excited to reduce fresh food waste in the grocery industry. Support Engineering is the complex technical investigation arm of our Support organization — the last stop for internal escalations to resolve customer-facing problems across all Afresh products. You will own the complex escalations that others cannot resolve and then work upstream to eliminate or minimize future recurrence; quantifying impact, buil...",
+      "required_skills": [
+        "Python",
+        "SQL"
+      ],
+      "matched_skills": [
+        "Python"
+      ],
+      "missing_skills": [
+        "SQL"
+      ],
+      "rule_based_summary": "Senior Support Engineer I at Afresh, focused on Python, SQL. Location: USA.",
+      "rule_based_application_sentence": "Your Senior Support Engineer I role interests me because it connects directly with my work around Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen SQL.",
+      "score_explanation": [
+        "The role is adjacent to the target profile but not a direct AI Engineer match.",
+        "1 of 2 extracted skills match the profile.",
+        "The location is less aligned with the preferred search area.",
+        "The offer looks more senior than the target profile.",
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
+        "Main missing or weaker skills: SQL."
+      ]
+    },
+    {
+      "id": "jobicy-169038",
+      "title": "Techical Support Engineer",
+      "company": "Binance",
+      "location": "Singapore",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/169038-techical-support-engineer",
+      "published_at": "2026-12-14",
+      "match_score": 41,
+      "priority": "low",
+      "raw_description": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, and more. Our mission is to increase the freedom of money and financial access for people around the world. What You'll Do Support retail and VIP users on the App, Website, Desktop Client and API. Troubleshoot and resolve technical issues, using logs, databases, monitoring and code to find root causes. Identify product bugs and improvement opportunities. Work with the BUs to improve the product and the user experience. Assist the Incident Management team with technical incidents. Join post-incident reviews and give recommendations. Build and maintain internal tools and automation, including AI-driven ones, to make the team more efficient. What We're Looking For 5+ years of experience in one or a combination of the following. Depth in one area plus the ability to learn the rest matters more than covering everything. DevOps / Infrastructure: CI/CD, public cloud (AWS / GCP / Azure / Alibaba Cloud), Linux, containers (Docker / Kubernetes), IaC, monitoring and logging, scripting. Solid networking fundamentals: HTTP(S), DNS, proxies, VPN. Software Development: Java / Spring Boot, Go, Python, Node.js or Rust on the backend. Or JavaScript / TypeScript on the frontend. Android, iOS, H5 or Flutter on the client. Technical Support / Solutions / Project Management: pre-sales or post-sales technical support, solutions engineering, or technical project management for products with a million-level user base. Plus: production AI project experience (skills, harnesses, agentic loops), a financial services or Web3 background. Fluency in English is required to be able to coordinate with overseas partners and stakeholders. Additional languages, such as Mandarin, would be an advantage. Why Binance Shape the future of finance Collaborate with world-class talent in a user-centric global organization with a flat structure Tackle challenging projects in a fast-paced and innovative enviornment with autonomy Thrive in a results-driven workplace with opportunities for career growth and continuous learning Competitive salary and company...",
       "required_skills": [
         "AWS",
         "Azure",
-        "LLM",
-        "OpenAI",
-        "Python"
+        "Docker",
+        "GitHub Actions",
+        "Kubernetes",
+        "Python",
+        "Terraform"
       ],
       "matched_skills": [
-        "LLM",
-        "OpenAI",
+        "Docker",
+        "GitHub Actions",
         "Python"
       ],
       "missing_skills": [
         "AWS",
-        "Azure"
+        "Azure",
+        "Kubernetes",
+        "Terraform"
       ],
-      "rule_based_summary": "Senior Solutions Architect, Commercial at Temporal Technologies, focused on AWS, Azure, LLM, OpenAI. Location: UK.",
-      "rule_based_application_sentence": "Your Senior Solutions Architect, Commercial role interests me because it connects directly with my work around LLM, OpenAI, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
+      "rule_based_summary": "Techical Support Engineer at Binance, focused on AWS, Azure, Docker, GitHub Actions. Location: Singapore.",
+      "rule_based_application_sentence": "Your Techical Support Engineer role interests me because it connects directly with my work around Docker, GitHub Actions, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
       "score_explanation": [
         "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "3 of 5 extracted skills match the profile.",
+        "3 of 7 extracted skills match the profile.",
         "The location is less aligned with the preferred search area.",
         "The offer looks more senior than the target profile.",
         "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
-        "Main missing or weaker skills: AWS, Azure."
+        "Main missing or weaker skills: AWS, Azure, Kubernetes, Terraform."
       ]
     },
     {
