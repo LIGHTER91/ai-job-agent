@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T01:26:17Z",
+  "generated_at": "2026-12-16T02:14:28Z",
   "search_agent": {
     "queries": [
       "AI Engineer",
@@ -74,134 +74,32 @@
   },
   "jobs": [
     {
-      "id": "jobicy-161244",
-      "title": "AI Engineer",
-      "company": "Particle41",
-      "location": "USA",
+      "id": "jobicy-169229",
+      "title": "Fuse - AI Engineer, People Operations",
+      "company": "Silver.dev",
+      "location": "LATAM",
       "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/161244-ai-engineer-2",
-      "published_at": "2026-12-12",
-      "match_score": 78,
-      "priority": "high",
-      "raw_description": "AI Engineer Role Overview: As an AI Engineer at Particle41 you will design, develop and deploy machine-learning and deep-learning models/solutions (including generative-AI) that address complex business problems. You will collaborate with data scientists, data engineers, software engineers and client stakeholders. You will also build scalable pipelines, ensure production readiness, monitor performance and iterate proactively. In This Role, You Will: Lead end-to-end development of AI/ML models: from data ingestion & preprocessing to model training, evaluation, deployment and monitoring. Build generative-AI solutions (RAG, Agentic Workflows, MCP Servers, Conversation AI Agents) aligned with business goals. Work closely with data engineering teams to build/maintain data pipelines, feature stores and orchestration frameworks. Develop and integrate AI models into production systems (APIs, microservices, cloud deployments). Optimize models/solutions for performance, scalability, robustness and cost-efficiency. Monitor models/ solutions’ performance in production (drift, bias, fairness, reliability) and implement remediation. Document model design, experiments, data provenance and solution rationale. Stay abreast of latest AI/ML research, frameworks, tools (e.g. LangChain, LangGraph, MCP Clients/Servers, Agents SDKs, LiveKit etc.) and propose innovative ideas. Work directly with clients to understand problem statements, translate business requirements into AI solutions, and clearly communicate results. Skills and Experience We Value: Bachelor’s or Master’s degree in Computer Science, Engineering, Data Science, or related field. 3+ years of hands-on experience in AI/ML model development and deployment. Strong programming skills in Python and experience with major ML/AI frameworks (TensorFlow, PyTorch, scikit-learn, LangChain, LangGraph). Experience with vector databases (e.g., Pinecone, FAISS), RAG and Agentic workflows. Experience building or fine-tuning Large Language Models (LLMs). Experience deploying models into production: building REST APIs, microservices and monitoring. Familiarity with Text-to-Speech and Speech-to-Text models/solutions like Deepgram, ElevenLabs, Cartesia etc. Experience in computer vision, time-series modelling (ARIMA, Prophet) or multimodal AI. Familiarity with MLOps tools and frameworks (e.g., MLflow, Kubeflow, SageMaker). Strong understanding of algorithms, data structures, statistics, and machine-learning fundamentals (classificati...",
+      "url": "https://jobicy.com/jobs/169229-fuse-ai-engineer-people-operations",
+      "published_at": "2026-12-15",
+      "match_score": 72,
+      "priority": "medium",
+      "raw_description": "About Fuse We are building the AI-native Loan Origination System (LOS), made for automation. Backed by top-tier Series A investors, with over $25M raised and headquartered in New York City, we partner with US finance companies, credit unions, and banks to transform their lending operations. Our remote-first team spans the Americas, with hubs in Colombia and Argentina. We are united by one mission: to redefine the lending experience through intelligent automation and an exceptional borrower journey. Location: Remote — LATAM Contract: Full-time (B2B contractor) Team: People Operations Reports to: Head of People Operations Build the AI agents, automations and integrations that run People Operations at Fuse, so a small team can hire, onboard and grow our people as fast as the company grows. The Role People Operations makes sure every team at Fuse has the right person at the right time, and that each new person gets up to speed fast. Today that work runs across several platforms: Pipol for hiring, Fuse Academy for onboarding, and our platforms for performance, events and time off. Your job is to turn them into one AI-driven system. You design the agents, connect the platforms through APIs and MCP, and decide how much of the work runs on its own. You own how well those agents perform, not only whether they run. This is an AI engineering role, embedded in People Operations. You do not run interviews, fill vacancies, organize events or build Fuse's core product. The People team and the hiring managers make the decisions about people; you make sure the system gives them everything they need and that the process runs without manual work. What You Will Own The People platforms. Pipol, Fuse Academy and the performance, events and time-off platforms work as one system, with clear data, roles and permissions. The integrations. You connect the platforms with each other and with the tools around them (Willo, Fireflies, Apollo, Slack, Gmail and Calendar), so information flows from the first contact to onboarding without copying it by hand. The automations and agents. You build, run and improve the AI agents and automations that remove manual work: CV screening and profile validation, interview and video analysis, emails and reminders by stage, onboarding flows, pulse surveys, and time-off requests with their coverage plan. Security and data quality. You protect sensitive candidate and employee data, with clear permissions and in line with Compliance and SOC 2. You detec...",
       "required_skills": [
-        "Computer vision",
-        "FAISS",
         "LLM",
-        "LangChain",
-        "LangGraph",
-        "MLOps",
         "Python",
-        "RAG"
+        "SQL"
       ],
       "matched_skills": [
-        "Computer vision",
-        "FAISS",
         "LLM",
-        "LangChain",
-        "LangGraph",
-        "Python",
-        "RAG"
+        "Python"
       ],
       "missing_skills": [
-        "MLOps"
+        "SQL"
       ],
-      "rule_based_summary": "AI Engineer at Particle41, focused on Computer vision, FAISS, LLM, LangChain. Location: USA.",
-      "rule_based_application_sentence": "Your AI Engineer role interests me because it connects directly with my work around Computer vision, FAISS, LLM, LangChain, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen MLOps.",
+      "rule_based_summary": "Fuse - AI Engineer, People Operations at Silver.dev, focused on LLM, Python, SQL. Location: LATAM.",
+      "rule_based_application_sentence": "Your Fuse - AI Engineer, People Operations role interests me because it connects directly with my work around LLM, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen SQL.",
       "score_explanation": [
         "The role title or description is directly aligned with AI/LLM/Data target roles.",
-        "7 of 8 extracted skills match the profile.",
-        "The location is less aligned with the preferred search area.",
-        "The offer looks more senior than the target profile.",
-        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
-        "Main missing or weaker skills: MLOps."
-      ]
-    },
-    {
-      "id": "jobicy-169050",
-      "title": "Niva - Software Engineer",
-      "company": "Silver.dev",
-      "location": "Argentina,  Brazil",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/169050-niva-software-engineer",
-      "published_at": "2026-12-14",
-      "match_score": 58,
-      "priority": "medium",
-      "raw_description": "About Niva At Niva, we’re building a universal identity layer that enables trust between businesses worldwide. We leverage modern AI to deliver instant, reliable, and borderless business verification. Leading fintechs, banks, and public companies already use Niva to verify businesses, prevent fraud, and meet Know Your Business (KYB) requirements in minutes. Read more about how Niva’s platform reduced time spent to verify businesses by 98% with a customer here . We’re a fast-moving team on a mission to make it effortless to trust businesses anywhere in the world and we’re looking for eager new teammates to help us accelerate our mission. What You'll Be Doing As a founding member of our team, you'll have the opportunity to contribute directly to our company's achievements and be instrumental in forming our team culture. You will: Collaborate closely with the CEO to build and refine our product. Engage directly with customers to understand their needs and gather feedback. Research and define product requirements to solve our customers’ needs. Help set the culture of the company, promoting a collaborative, innovative and fun environment. Play a crucial role in building great software from the ground up. You're Probably a Match If You Have At least 5 years of experience working with Ruby on Rails. Familiarity with Python and/or JavaScript. Experience working with relational databases, such as MySQL or Postgres. Experience using LLMs and machine learning is preferred. A passion for going deep into complex problems and and building efficient solutions. A proactive attitude and the ability to thrive in a fast-paced startup environment. What We Offer Competitive salary Substantial equity in the company Comprehensive health benefits (medical, dental, vision) Flexible working hours and flexible time off A chance to be a part of a pioneering company with a mission to revolutionize global trust and commerce",
-      "required_skills": [
-        "PostgreSQL",
-        "Python"
-      ],
-      "matched_skills": [
-        "PostgreSQL",
-        "Python"
-      ],
-      "missing_skills": [],
-      "rule_based_summary": "Niva - Software Engineer at Silver.dev, focused on PostgreSQL, Python. Location: Argentina,  Brazil.",
-      "rule_based_application_sentence": "Your Niva - Software Engineer role interests me because it connects directly with my work around PostgreSQL, Python, especially applied AI systems that move from prototype to usable product.",
-      "score_explanation": [
-        "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "2 of 2 extracted skills match the profile.",
-        "The location is less aligned with the preferred search area.",
-        "The offer looks more senior than the target profile.",
-        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
-      ]
-    },
-    {
-      "id": "jobicy-161762",
-      "title": "(Senior) Product Marketing Manager (m/f/d)",
-      "company": "Kayzen",
-      "location": "EMEA",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/161762-senior-product-marketing-manager-m-f-d",
-      "published_at": "2026-12-14",
-      "match_score": 58,
-      "priority": "medium",
-      "raw_description": "📍 Remote EMEA • Business • Kayzen 👋 Hello! I am Sebastian , Marketing Lead at Kayzen, and I am now looking for a Product Marketing Manager to join our team. But wait, you have not heard of Kayzen before? Kayzen is the Apps DSP: an AI-native platform built on its own bidding engine, for buying app inventory across mobile and connected TV screens. App developers, agencies, media buyers and ad platforms use Kayzen to drive full-funnel outcomes across both screens, from awareness and consideration to installs, purchases and calls. Available through self-serve and managed services, Kayzen combines machine-learning optimisation with bid- and impression-level transparency, granular control over buying decisions, and AI capabilities that connect campaign data to the AI assistants teams already use. Kayzen’s vision is to democratise programmatic marketing by making it accessible to every team. Headquartered in Berlin, Kayzen operates globally. 🤝 The Team Join me as the second member of our marketing team, where we collaborate very closely with stakeholders across various departments to drive our strategy forward. You'll collaborate alongside a high-performing, international group spanning customer success, sales, product, engineering, data, operations, design, and marketing. We are strongly guided by the values of positivity, curiosity, collaboration and ownership. Together, we share a strong drive to transform the advertising industry. Sounds interesting? Responsibilities We are seeking a highly proactive Product Marketing Manager who will take full ownership of product marketing. You will develop and execute product marketing strategies, collaborate with cross-functional teams, and provide data-driven recommendations to market Kayzen’s products and services. Product Marketing Develop and execute product marketing strategies to effectively promote Kayzen’s products to existing and potential clients. Lead the creation of compelling product marketing content, crafting bold narratives around Kayzen’s products and solutions. Collaborate with the product team to ensure marketing messages align with product features. Enable GTM teams on new product releases and messaging. Engage regularly with customers and internal teams to gather feedback, understand market needs, and identify trends to refine product marketing strategies. Work closely with sales and customer success teams to ensure marketing execution is aligned with business objectives and driven by customer insi...",
-      "required_skills": [
-        "Computer vision"
-      ],
-      "matched_skills": [
-        "Computer vision"
-      ],
-      "missing_skills": [],
-      "rule_based_summary": "(Senior) Product Marketing Manager (m/f/d) at Kayzen, focused on Computer vision. Location: EMEA.",
-      "rule_based_application_sentence": "Your (Senior) Product Marketing Manager (m/f/d) role interests me because it connects directly with my work around Computer vision, especially applied AI systems that move from prototype to usable product.",
-      "score_explanation": [
-        "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "1 of 1 extracted skills match the profile.",
-        "The location is less aligned with the preferred search area.",
-        "The offer looks more senior than the target profile.",
-        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
-      ]
-    },
-    {
-      "id": "jobicy-160694",
-      "title": "Growth Analyst (m/f/d)",
-      "company": "Kayzen",
-      "location": "EMEA,  LATAM",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/160694-growth-analyst-m-f-d",
-      "published_at": "2026-12-10",
-      "match_score": 48,
-      "priority": "low",
-      "raw_description": "🌎 Remote from EMEA or LATAM Remote from India ________________________ Hello👋I am Willian , Trading and Analytics Lead at Kayzen , and I am now looking for a Growth Analyst to join our team 🙌 About Kayzen Kayzen is the Apps DSP: an AI-native platform built on its own bidding engine, for buying app inventory across mobile and connected TV screens. App developers, agencies, media buyers and ad platforms use Kayzen to drive full-funnel outcomes across both screens, from awareness and consideration to installs, purchases and calls. Available through self-serve and managed services, Kayzen combines machine-learning optimisation with bid - and impression-level transparency, granular control over buying decisions, and AI capabilities that connect campaign data to the AI assistants teams already use. Kayzen’s vision is to democratise programmatic marketing by making it accessible to every team. Headquartered in Berlin, Kayzen operates globally. The Team The Trading team is responsible for creating growth through the management and optimization of mobile performance advertising campaigns for clients utilizing the managed service offering. The goal of the team is to deliver on the client's objectives through established or new trading best practices and communicate account status regularly and effectively with their CSM counterparts. Why this role This is a hands-on trading role where you'll manage mobile programmatic campaigns across verticals like gaming, fintech, and betting, optimizing toward CPA/ROAS targets while learning to scale efficiently. You'll work closely with senior growth analysts and cross-functional partners, gaining exposure to advanced analytics, LLM-powered workflows, and trading strategies that go well beyond what most desks offer at this level. If you're analytical, curious about automation, and want to accelerate your programmatic career, this is the role for you. What you’ll do Trading excellence Manage day-to-day campaign optimization across a set of advertisers; monitor and hit KPI targets (CPA, ROAS, retention) with guidance from senior growth analysts. Execute supply-side and audience optimization tactics including publisher management, bid adjustments, and dayparting across ad formats (banner, video, native, CTV). Run A/B tests on bids, budgets, creatives, and geos as part of broader testing roadmaps; document results and contribute learnings to the Trading Playbook. Monitor pacing and budget allocation daily, flagging risks and unde...",
-      "required_skills": [
-        "LLM",
-        "Python",
-        "SQL"
-      ],
-      "matched_skills": [
-        "LLM",
-        "Python"
-      ],
-      "missing_skills": [
-        "SQL"
-      ],
-      "rule_based_summary": "Growth Analyst (m/f/d) at Kayzen, focused on LLM, Python, SQL. Location: EMEA,  LATAM.",
-      "rule_based_application_sentence": "Your Growth Analyst (m/f/d) role interests me because it connects directly with my work around LLM, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen SQL.",
-      "score_explanation": [
-        "The role is adjacent to the target profile but not a direct AI Engineer match.",
         "2 of 3 extracted skills match the profile.",
         "The location is less aligned with the preferred search area.",
         "The offer looks more senior than the target profile.",
@@ -210,16 +108,124 @@
       ]
     },
     {
-      "id": "jobicy-169065",
-      "title": "Senior Support Engineer I",
-      "company": "Afresh",
+      "id": "jobicy-162166",
+      "title": "Senior Programmatic Trader (m/f/d)",
+      "company": "Kayzen",
+      "location": "Europe",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/162166-senior-programmatic-trader-m-f-d",
+      "published_at": "2026-12-15",
+      "match_score": 66,
+      "priority": "medium",
+      "raw_description": "Senior Programmatic Trader (m/f/d) Berlin, Bangalore, Remote ________________________ Hello👋I am Willian , Trading and Analytics Lead at Kayzen , and I am now looking for a Senior Programmatic Trader to join our team 🙌 About Kayzen Kayzen is the Apps DSP: an AI-native platform built on its own bidding engine, for buying app inventory across mobile and connected TV screens. App developers, agencies, media buyers and ad platforms use Kayzen to drive full-funnel outcomes across both screens, from awareness and consideration to installs, purchases and calls. Available through self-serve and managed services, Kayzen combines machine-learning optimisation with bid - and impression-level transparency, granular control over buying decisions, and AI capabilities that connect campaign data to the AI assistants teams already use. Kayzen’s vision is to democratise programmatic marketing by making it accessible to every team. Headquartered in Berlin, Kayzen operates globally. The Team The Trading team is responsible for creating growth through the management and optimization of mobile performance advertising campaigns for clients utilizing the managed service offering. The goal of the team is to deliver on the client's objectives through established or new trading best practices and communicate account status regularly and effectively with their CSM counterparts. Why this role In this role, you will own and grow a portfolio of mobile programmatic campaigns (UA/RT) across verticals including gaming, fintech, betting, and CTV, delivering CPA/ROAS targets while scaling FCT and protecting contribution margin. You'll pair deep trading skills with analytics (SQL must have / Python desirable. What matters most: the analytical instinct to ask the right questions and the resourcefulness to find answers, whether through code or AI tools) and LLM-accelerated workflows to move faster than a traditional desk. You won't just optimize campaigns, you'll shape the tools, analytical frameworks, and trading playbooks the team uses to win. What you’ll do Trading excellence Own end-to-end campaign delivery across multiple advertisers; hit KPI targets (CPA, ROAS, retention) and scale when unit economics allow. Develop audience targeting strategies and supply-side optimization (audience, publisher selection, bid shading, dayparting) across ad formats (banner, video, native, CTV) to unlock incremental scale. Build and execute testing roadmaps (optimization models, bids, budgets, frequency,...",
+      "required_skills": [
+        "LLM",
+        "Python",
+        "SQL"
+      ],
+      "matched_skills": [
+        "LLM",
+        "Python"
+      ],
+      "missing_skills": [
+        "SQL"
+      ],
+      "rule_based_summary": "Senior Programmatic Trader (m/f/d) at Kayzen, focused on LLM, Python, SQL. Location: Europe.",
+      "rule_based_application_sentence": "Your Senior Programmatic Trader (m/f/d) role interests me because it connects directly with my work around LLM, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen SQL.",
+      "score_explanation": [
+        "The role is adjacent to the target profile but not a direct AI Engineer match.",
+        "2 of 3 extracted skills match the profile.",
+        "The location matches Bordeaux/Paris/France/Europe/remote preferences.",
+        "The offer explicitly appears junior or early-career compatible.",
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
+        "Main missing or weaker skills: SQL."
+      ]
+    },
+    {
+      "id": "jobicy-162149",
+      "title": "Senior Data Scientist, Hardware Quality",
+      "company": "ŌURA",
       "location": "USA",
       "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/169065-senior-support-engineer-i",
-      "published_at": "2026-12-14",
+      "url": "https://jobicy.com/jobs/162149-senior-data-scientist-hardware-quality",
+      "published_at": "2026-12-15",
+      "match_score": 62,
+      "priority": "medium",
+      "raw_description": "Our mission at ŌURA is to empower every person to own their inner potential. Our award-winning products help our global community gain a deeper knowledge of their readiness, activity, and sleep quality by using their Oura Ring and its connected app. We've helped millions of people understand and improve their health by providing daily insights and practical steps to inspire healthy lifestyles. Empowering the world starts with living our values and empowering our team. As a quickly growing company focused on helping people live healthier and happier lives, we ensure that our team members have what they need to do their best work — both in and out of the office. At Oura, our mission is to empower every person to own their inner potential. With our award-winning Oura Ring and app, we help millions of people turn insights about sleep, activity, and readiness into healthier, more balanced lives.We are looking for an experienced Senior Data Scientist to partner with Oura’s Hardware, Quality, Firmware, Manufacturing, Supply Chain, Support Engineering, and Finance teams. This role will help build the data science and decision systems that make Oura hardware more reliable, from early product testing and launch readiness through field performance, warranty outcomes, and long-term product improvement.You will work on some of the most important problems in consumer hardware: understanding why products fail, predicting reliability before issues reach members, connecting manufacturing and testing data to field outcomes, and turning complex engineering data into clear decisions. This is a full-stack applied data science role that combines data foundations, statistical modeling, machine learning, experimentation, and cross-functional technical leadership. What You Will Do: Build and evolve reliability and quality models for current and next-generation Oura Ring products, including warranty forecasts, runtime degradation, survival analysis, failure-mode prediction, and cohort-based field-performance analysis. Develop diagnostics and root-cause analysis systems that connect ring telemetry, firmware and engineering diagnostics, manufacturing records, supplier and component data, testing results, activations, and warranty outcomes. Partner with Hardware, Quality, Firmware, Battery Engineering, Manufacturing, Supply Chain, and Support Engineering to identify the highest-leverage reliability risks and translate them into measurable analytical problems. Analyze component, sup...",
+      "required_skills": [
+        "AWS",
+        "Python",
+        "SQL"
+      ],
+      "matched_skills": [
+        "Python"
+      ],
+      "missing_skills": [
+        "AWS",
+        "SQL"
+      ],
+      "rule_based_summary": "Senior Data Scientist, Hardware Quality at ŌURA, focused on AWS, Python, SQL. Location: USA.",
+      "rule_based_application_sentence": "Your Senior Data Scientist, Hardware Quality role interests me because it connects directly with my work around Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
+      "score_explanation": [
+        "The role title or description is directly aligned with AI/LLM/Data target roles.",
+        "1 of 3 extracted skills match the profile.",
+        "The location is less aligned with the preferred search area.",
+        "The offer looks more senior than the target profile.",
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
+        "Main missing or weaker skills: AWS, SQL."
+      ]
+    },
+    {
+      "id": "jobicy-169231",
+      "title": "Site Reliability Engineer (f/m/d)",
+      "company": "ecosio",
+      "location": "Austria,  Croatia,  Germany,  Hungary,  Italy,  Poland,  UK",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/169231-site-reliability-engineer-f-m-d-2",
+      "published_at": "2026-12-15",
       "match_score": 43,
       "priority": "low",
-      "raw_description": "Afresh , the AI platform for grocery, began by tackling the most complex problem in the industry: fresh, and has evolved into the core AI platform for grocers. By leveraging proprietary AI designed for high-volatility environments, we empower partners like Albertsons, Meijer, and Wakefern to drive smarter decisions across their entire enterprise. Following record-breaking 70% revenue growth in 2025, we have scaled to 6 enterprise-grade solutions, with solutions live in over 10% of the U.S. grocery market. Our platform now orchestrates billions of decisions from the store floor to the distribution center and prevented over 200 million pounds of food waste last year alone. If you're looking for a role where your work directly translates into massive scale and social good, and you want to be part of the team that defines how the world eats, there is no better time to join us. Afresh, the AI platform for grocery, began by tackling the most complex problem in the industry: fresh, and has evolved into the core AI platform for grocers. By leveraging proprietary AI designed for high-volatility environments, we empower partners like Albertsons, Meijer, and Wakefern to drive smarter decisions across their entire enterprise. Following record-breaking 70% revenue growth in 2025, we have scaled to 6 enterprise-grade solutions, with solutions live in over 10% of the U.S. grocery market. Our platform now orchestrates billions of decisions from the store floor to the distribution center and prevented over 200 million pounds of food waste last year alone. If you're looking for a role where your work directly translates into massive scale and social good, and you want to be part of the team that defines how the world eats, there is no better time to join us. About the Role As a Senior Support Engineer at Afresh, you are the person who understands how our platform actually behaves for our grocery partners. You have deep technical support, solutions, or data engineering experience, you communicate with equal clarity to a store director and a staff engineer, and you are excited to reduce fresh food waste in the grocery industry. Support Engineering is the complex technical investigation arm of our Support organization — the last stop for internal escalations to resolve customer-facing problems across all Afresh products. You will own the complex escalations that others cannot resolve and then work upstream to eliminate or minimize future recurrence; quantifying impact, buil...",
+      "raw_description": "Company Description ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of Vertex, Inc., a leading global provider of indirect tax solutions listed on Nasdaq (VERX). Our brand slogan is Connections That Work as we believe strong connections are central to successful business relationships - both external and internal. At ecosio, we hire individuals from all backgrounds and are committed to creating an inclusive work environment. We are technology lovers, set the highest standards for our solutions, and put innovative ideas first. Job Description You'll connect with the role if you enjoy... Supporting and developing our AWS cloud infrastructure (EC2, Docker, MongoDB, ElasticSearch, Redis) Working with the team on our primary goals: high availability, scalability, security and performance Managing Kubernetes infrastructure and Linux-based EC2 instances Solving complex technical problems with clean, sustainable solutions Taking over some tasks in security management and monitoring Supporting our build management/deployment (GitLab, Docker) Taking care of the development and optimisation of the CI/CD pipelines together with our developers Our current tech stack in the SRE team is: Infrastructure: Kubernetes, AWS, ArgoCD, Terraform, HAProxy, GitLab CI Data storage and querying: MongoDB, Redis, Elasticsearch Monitoring and performance tools: Prometheus, Datadog Qualifications To connect with ecosio it is important to have… Professional experience as a Site Reliability Engineer or a similar role Scripting skills in at least one of the following languages: Bash, Python, Go In-depth knowledge of Linux and Networking In-depth knowledge of the following technologies: Kubernetes, AWS or GCP, Continuous Integration, GitLab A good command of written and spoken technical English Willingness to take part in on-call rotations And nice to have.. . A running or completed education in the field of computer science or engineering Some experience with system monitoring platforms (e.g. Prometheus, Datadog) Additional Information By connecting with us you will experience... Our remote-first culture lets you work remotely from one of our designated countries Flexible working hours to suit your schedule and priorities Annual personal development budget to invest in conferences, courses, or career coaching Home office allowance to create a workspa...",
+      "required_skills": [
+        "AWS",
+        "Docker",
+        "GitHub Actions",
+        "Kubernetes",
+        "Python",
+        "Terraform"
+      ],
+      "matched_skills": [
+        "Docker",
+        "GitHub Actions",
+        "Python"
+      ],
+      "missing_skills": [
+        "AWS",
+        "Kubernetes",
+        "Terraform"
+      ],
+      "rule_based_summary": "Site Reliability Engineer (f/m/d) at ecosio, focused on AWS, Docker, GitHub Actions, Kubernetes. Location: Austria,  Croatia,  Germany,  Hungary,  Italy,  Poland,  UK.",
+      "rule_based_application_sentence": "Your Site Reliability Engineer (f/m/d) role interests me because it connects directly with my work around Docker, GitHub Actions, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
+      "score_explanation": [
+        "The role is adjacent to the target profile but not a direct AI Engineer match.",
+        "3 of 6 extracted skills match the profile.",
+        "The location is less aligned with the preferred search area.",
+        "The offer looks more senior than the target profile.",
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
+        "Main missing or weaker skills: AWS, Kubernetes, Terraform."
+      ]
+    },
+    {
+      "id": "jobicy-169223",
+      "title": "Fuse - Forward Deployed Engineer, Business Optimization",
+      "company": "Silver.dev",
+      "location": "LATAM",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/169223-fuse-forward-deployed-engineer-business-optimization",
+      "published_at": "2026-12-15",
+      "match_score": 43,
+      "priority": "low",
+      "raw_description": "About Fuse Fuse is an AI-native fintech building the modern loan origination system, and the automation products around it, for US credit unions and banks. With Fuse 3.0 we rebuilt the product to be fast to implement and fully configurable, and rebuilt how we work around it: small, forward-deployed teams that take a client from signed to live and build that client's product directly. We are a Series A company scaling from about 40 to 200 clients, and keeping every one of them feeling like our most important client. Team: Business Optimization Reports to: Head of Business Optimization Contract: Full-time (B2B contractor) Location: Remote — LATAM Seniority: Senior Build and keep alive the system that tells Fuse what every client has, uses and pays, and what every vendor offers, so the business can grow to 200 clients without losing sight of a single one. The Role Business Optimization owns two things: that every client stays and pays more, and that every vendor and partner relationship is visible, controlled and profitable. Today that knowledge lives in contracts, emails, Slack threads and people's heads. Your job is to turn it into a system. You build and maintain the Fuse ecosystem system: the databases of clients, products, contracts, billing, vendors and partner relationships; the gates that stop an implementation from starting without a signed contract and a ready vendor; and the agents that read every source (Fuse World, Fuse Contracts, Linear, Gmail, Slack, Teams, Fathom, Finance billing) and keep the numbers current without anyone typing them in. You also make sure the system is secure, because it holds sensitive client and contract data. This is a technical role. It is not actively client-facing, it does not build the core product, and it is not a go-to-market role. The client business advisors and the partnerships team sit with clients and vendors; you make sure they walk in knowing everything, and you answer their technical questions day to day. From time to time you will join a call with a client or a partner to work through an integration or a data question, so you need to communicate well in English. What You Will Own The source of truth. One record per client and per vendor: products, contract terms, renewal and notice dates, price clauses, billing, integrations and relationship status. Reconciled against contracts and Finance billing, and kept current. The gates. No implementation starts without a signed contract and fee schedule, and no v...",
       "required_skills": [
         "Python",
         "SQL"
@@ -230,8 +236,8 @@
       "missing_skills": [
         "SQL"
       ],
-      "rule_based_summary": "Senior Support Engineer I at Afresh, focused on Python, SQL. Location: USA.",
-      "rule_based_application_sentence": "Your Senior Support Engineer I role interests me because it connects directly with my work around Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen SQL.",
+      "rule_based_summary": "Fuse - Forward Deployed Engineer, Business Optimization at Silver.dev, focused on Python, SQL. Location: LATAM.",
+      "rule_based_application_sentence": "Your Fuse - Forward Deployed Engineer, Business Optimization role interests me because it connects directly with my work around Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen SQL.",
       "score_explanation": [
         "The role is adjacent to the target profile but not a direct AI Engineer match.",
         "1 of 2 extracted skills match the profile.",
@@ -239,48 +245,6 @@
         "The offer looks more senior than the target profile.",
         "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
         "Main missing or weaker skills: SQL."
-      ]
-    },
-    {
-      "id": "jobicy-169038",
-      "title": "Techical Support Engineer",
-      "company": "Binance",
-      "location": "Singapore",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/169038-techical-support-engineer",
-      "published_at": "2026-12-14",
-      "match_score": 41,
-      "priority": "low",
-      "raw_description": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, and more. Our mission is to increase the freedom of money and financial access for people around the world. What You'll Do Support retail and VIP users on the App, Website, Desktop Client and API. Troubleshoot and resolve technical issues, using logs, databases, monitoring and code to find root causes. Identify product bugs and improvement opportunities. Work with the BUs to improve the product and the user experience. Assist the Incident Management team with technical incidents. Join post-incident reviews and give recommendations. Build and maintain internal tools and automation, including AI-driven ones, to make the team more efficient. What We're Looking For 5+ years of experience in one or a combination of the following. Depth in one area plus the ability to learn the rest matters more than covering everything. DevOps / Infrastructure: CI/CD, public cloud (AWS / GCP / Azure / Alibaba Cloud), Linux, containers (Docker / Kubernetes), IaC, monitoring and logging, scripting. Solid networking fundamentals: HTTP(S), DNS, proxies, VPN. Software Development: Java / Spring Boot, Go, Python, Node.js or Rust on the backend. Or JavaScript / TypeScript on the frontend. Android, iOS, H5 or Flutter on the client. Technical Support / Solutions / Project Management: pre-sales or post-sales technical support, solutions engineering, or technical project management for products with a million-level user base. Plus: production AI project experience (skills, harnesses, agentic loops), a financial services or Web3 background. Fluency in English is required to be able to coordinate with overseas partners and stakeholders. Additional languages, such as Mandarin, would be an advantage. Why Binance Shape the future of finance Collaborate with world-class talent in a user-centric global organization with a flat structure Tackle challenging projects in a fast-paced and innovative enviornment with autonomy Thrive in a results-driven workplace with opportunities for career growth and continuous learning Competitive salary and company...",
-      "required_skills": [
-        "AWS",
-        "Azure",
-        "Docker",
-        "GitHub Actions",
-        "Kubernetes",
-        "Python",
-        "Terraform"
-      ],
-      "matched_skills": [
-        "Docker",
-        "GitHub Actions",
-        "Python"
-      ],
-      "missing_skills": [
-        "AWS",
-        "Azure",
-        "Kubernetes",
-        "Terraform"
-      ],
-      "rule_based_summary": "Techical Support Engineer at Binance, focused on AWS, Azure, Docker, GitHub Actions. Location: Singapore.",
-      "rule_based_application_sentence": "Your Techical Support Engineer role interests me because it connects directly with my work around Docker, GitHub Actions, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
-      "score_explanation": [
-        "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "3 of 7 extracted skills match the profile.",
-        "The location is less aligned with the preferred search area.",
-        "The offer looks more senior than the target profile.",
-        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
-        "Main missing or weaker skills: AWS, Azure, Kubernetes, Terraform."
       ]
     },
     {
@@ -353,6 +317,29 @@
         "The location is less aligned with the preferred search area.",
         "The offer looks more senior than the target profile.",
         "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
+      ]
+    },
+    {
+      "id": "jobicy-162160",
+      "title": "Sales Director, Performance (m/f/d)",
+      "company": "Kayzen",
+      "location": "Germany,  Netherlands,  UK",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/162160-sales-director-performance-m-f-d",
+      "published_at": "2026-12-15",
+      "match_score": 35,
+      "priority": "low",
+      "raw_description": "Berlin, Amsterdam or London based (hybrid or remote) ________________________ Hello👋I am Kate , Lead of Performance Sales at Kayzen . I am now looking for a Sales Director, Performance to join our global team and play a pivotal role in scaling our reach to top app developers 🙌 In this role, you will play a vital role in driving customer satisfaction, fostering long- term relationships and contributing to the overall growth and success of the company. As a growing company and team there is a lot of opportunity for the right candidate to grow and develop with the company. But wait, you have not heard of Kayzen before?😃 Kayzen is the Apps DSP: an AI-native platform built on its own bidding engine, for buying app inventory across mobile and connected TV screens. App developers, agencies, media buyers and ad platforms use Kayzen to drive full-funnel outcomes across both screens, from awareness and consideration to installs, purchases and calls. Available through self-serve and managed services, Kayzen combines machine-learning optimisation with bid - and impression-level transparency, granular control over buying decisions, and AI capabilities that connect campaign data to the AI assistants teams already use. Kayzen’s vision is to democratise programmatic marketing by making it accessible to every team. Headquartered in Berlin, Kayzen operates globally. The Team You will work with a carefully selected, diverse and globally distributed team from customer success, engineering, data science, design, marketing, product and more. We are highly motivated and aligned in our quest to disrupt the multi-billion dollar mobile ad-tech industry. Sounds interesting? The Role As our Sales Director, Performance, your primary focus will be to drive new business from mobile app developers and advertisers. This is a senior individual contributor role with no direct people management responsibility. You will own your pipeline and sales cycle end-to-end, from opening doors and building relationships to closing new customers. The leaders in Kayzen’s team who you will closely with are our marketing lead, SDR resources and our customer success lead (onboarding and growing customers you sign and bring on board). Apart from your primary tasks, you are welcome to contribute to multiple areas in the organization such as product, marketing and partnerships. Since our key product and customer success team members are located globally, we are open to a remote setup for this position. For...",
+      "required_skills": [],
+      "matched_skills": [],
+      "missing_skills": [],
+      "rule_based_summary": "Sales Director, Performance (m/f/d) at Kayzen, focused on AI/data skills. Location: Germany,  Netherlands,  UK.",
+      "rule_based_application_sentence": "Your Sales Director, Performance (m/f/d) role interests me because it connects directly with my work around AI engineering, especially applied AI systems that move from prototype to usable product.",
+      "score_explanation": [
+        "The role is adjacent to the target profile but not a direct AI Engineer match.",
+        "0 of 0 extracted skills match the profile.",
+        "The location is less aligned with the preferred search area.",
+        "The offer looks more senior than the target profile."
       ]
     }
   ]
