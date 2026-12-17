@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T17:06:20Z",
+  "generated_at": "2026-12-17T12:54:19Z",
   "search_agent": {
     "queries": [
       "AI Engineer",
@@ -108,38 +108,6 @@
       ]
     },
     {
-      "id": "jobicy-169478",
-      "title": "Full-Stack Engineer - Poland",
-      "company": "Elevenlabs",
-      "location": "Poland",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/169478-full-stack-engineer-poland",
-      "published_at": "2026-12-16",
-      "match_score": 58,
-      "priority": "medium",
-      "raw_description": "ElevenLabs was founded by two Poles, and we're now building our strongest engineering teams in Poland. Teams here own products used by millions and some of the hardest problems in AI, with the autonomy to set direction and ship fast. We back our people in becoming recognised technical pioneers whose work is seen worldwide. If you've built something genuinely hard and can show it, this could be the most ambitious work of your career, done from Poland. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale. ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages. ElevenAPI gives developers access to our leading AI audio foundational models. Everything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you. How we work High-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy. Impact not job titles: We don’t have job titles. Instead, it’s about the impact you have. No task is above or beneath you. AI first: We use AI to move faster with higher-quality results. We do this across the whole company—from engineering to growth to operations. Excellence everywhere: Everything we do should match the quality of our AI models. Global team: We prioritize your talent, not your location. What we offer Innovative culture: You’ll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of what’s possible. Growth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities. Learning & development : ElevenLabs proactiv...",
-      "required_skills": [
-        "LLM",
-        "Python",
-        "React"
-      ],
-      "matched_skills": [
-        "LLM",
-        "Python",
-        "React"
-      ],
-      "missing_skills": [],
-      "rule_based_summary": "Full-Stack Engineer - Poland at Elevenlabs, focused on LLM, Python, React. Location: Poland.",
-      "rule_based_application_sentence": "Your Full-Stack Engineer - Poland role interests me because it connects directly with my work around LLM, Python, React, especially applied AI systems that move from prototype to usable product.",
-      "score_explanation": [
-        "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "3 of 3 extracted skills match the profile.",
-        "The location is less aligned with the preferred search area.",
-        "The offer looks more senior than the target profile.",
-        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
-      ]
-    },
-    {
       "id": "remotive-2069746",
       "title": "Tech Lead Full-Stack Rails Engineer",
       "company": "Mitre Media",
@@ -182,6 +150,94 @@
       ]
     },
     {
+      "id": "jobicy-169514",
+      "title": "Senior Engineer, AI & Data Platform",
+      "company": "Vantage",
+      "location": "Canada",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/169514-senior-engineer-ai-data-platform",
+      "published_at": "2026-12-17",
+      "match_score": 54,
+      "priority": "medium",
+      "raw_description": "About the Team The AI & Data Platform team builds the foundation that makes Vantage 's retail media platform intelligent. We own the data platform that turns campaign activity across onsite, offsite, and in-store channels into the trusted reporting that retailers and brands rely on to understand what their advertising delivers. And we're building Vantage's AI platform: the intelligent systems, automation, and workflows that help advertisers scale their operations, and the foundation that lets every team at Vantage bring agents into the product safely. About the Role In this role you'll focus on building and evolving the data platform behind Vantage's reporting and the AI platform that lets teams build agents on top of it, while acting as a subject matter expert and mentor for our engineering team. Expect heavy use of external APIs and data feeds to pull data from ad platforms and partner systems, as well as designing and delivering pipelines, data models, and agent-facing services that other teams at Vantage depend on. You'll work with large datasets, perform hands-on coding, and keep our pipelines and services reliable, and fast. In this role you'll be called on to support multiple product teams to uphold sound architecture, high code quality, and on-time delivery across both halves of what we own. On the data side, you'll be a trusted go-to reviewer for SQL, dbt, and data model changes, and set clear standards for warehouse performance and data trust. On the AI side, you'll shape the intelligent systems and automated workflows advertisers rely on inside Vantage and how other teams build agents on our platform: which tools an agent can call, how it reaches data securely, and whether the answer it gives actually solves the customer's problem. We're a platform team, but we measure ourselves by what our customers can do with what we build. You'll talk to the people who use it, care about whether it delights them, and guide design and trade-off decisions that keep the platform scalable while solving real problems. This posting is for an existing vacancy (backfill). Minimum Requirements 6+ years of professional experience with a strong record in software development, testing, software design, and architecture. Advanced SQL expertise: comfortable reading query plans, designing data models, tuning complex joins and aggregations, and refactoring queries for reliability and speed on large datasets. Hands-on experience with a cloud data warehouse and a transform...",
+      "required_skills": [
+        "Docker",
+        "GitHub Actions",
+        "LLM",
+        "LangChain",
+        "LangGraph",
+        "PostgreSQL",
+        "Python",
+        "SQL"
+      ],
+      "matched_skills": [
+        "Docker",
+        "GitHub Actions",
+        "LLM",
+        "LangChain",
+        "LangGraph",
+        "PostgreSQL",
+        "Python"
+      ],
+      "missing_skills": [
+        "SQL"
+      ],
+      "rule_based_summary": "Senior Engineer, AI & Data Platform at Vantage, focused on Docker, GitHub Actions, LLM, LangChain. Location: Canada.",
+      "rule_based_application_sentence": "Your Senior Engineer, AI & Data Platform role interests me because it connects directly with my work around Docker, GitHub Actions, LLM, LangChain, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen SQL.",
+      "score_explanation": [
+        "The role is adjacent to the target profile but not a direct AI Engineer match.",
+        "7 of 8 extracted skills match the profile.",
+        "The location is less aligned with the preferred search area.",
+        "The offer looks more senior than the target profile.",
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
+        "Main missing or weaker skills: SQL."
+      ]
+    },
+    {
+      "id": "jobicy-169517",
+      "title": "Automation Engineer",
+      "company": "RFA",
+      "location": "USA",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/169517-automation-engineer",
+      "published_at": "2026-12-17",
+      "match_score": 50,
+      "priority": "medium",
+      "raw_description": "Automation Engineer RFA is investing heavily in automation and AI to improve client experience, reduce ticket volume, and free our engineers for higher-value work. As an Automation Engineer, you will design, build, and maintain automations across our RMM, PSA, security, and cloud platforms, combining traditional scripting with AI agents, SOAR playbooks, and RPA workflows. Your work will speed up ticket resolution, shorten the time to remediate vulnerabilities, and keep client environments secure, compliant, and consistently configured at scale. You will partner with our service desk, security, and project teams to find the best automation opportunities, deliver them safely, and measure the results. Responsibilities: You will work closely with other Automation Engineers to administer our server and workstation application monitoring and management platforms. You will provide programming/scripting assistance to support system automation, using AI coding assistants (e.g., GitHub Copilot, Claude, Cursor) to accelerate development while reviewing, testing, and validating all AI-generated code. You will review known vulnerability findings and work to develop and deploy automated remediations to client systems. You will build, maintain, and optimize automation policies, scripts, monitors, and self-healing remediations across our RMM platforms (NinjaOne, ConnectWise Automate, etc.) for alert remediation, patching, software deployment, and configuration drift correction. You will design, build, and maintain AI-powered workflows and agents (e.g., Microsoft Copilot Studio, Azure OpenAI, LLM APIs) to support ticket triage, summarization, documentation, and common issue remediation. You will develop and maintain SOAR playbooks that automate security alert enrichment, triage, and incident response, integrating with EDR, SIEM, email security, and PSA ticketing. You will build RPA and workflow automations (e.g., Rewst, Microsoft Power Automate, Azure Logic Apps, n8n) that integrate PSA, RMM, documentation, and line-of-business systems through APIs and webhooks. You will establish guardrails for AI and automation, including human-in-the-loop review, testing, version control, logging, and data privacy controls that protect RFA and client data. You will work closely with our other departments to identify opportunities in automating tasks and workflows and provide solutions. You will perform complex configuration, change management and testing activities to support a servi...",
+      "required_skills": [
+        "Azure",
+        "GitHub Actions",
+        "LLM",
+        "OpenAI",
+        "Prompt engineering",
+        "Python",
+        "RAG",
+        "SQL"
+      ],
+      "matched_skills": [
+        "GitHub Actions",
+        "LLM",
+        "OpenAI",
+        "Prompt engineering",
+        "Python",
+        "RAG"
+      ],
+      "missing_skills": [
+        "Azure",
+        "SQL"
+      ],
+      "rule_based_summary": "Automation Engineer at RFA, focused on Azure, GitHub Actions, LLM, OpenAI. Location: USA.",
+      "rule_based_application_sentence": "Your Automation Engineer role interests me because it connects directly with my work around GitHub Actions, LLM, OpenAI, Prompt engineering, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen Azure.",
+      "score_explanation": [
+        "The role is adjacent to the target profile but not a direct AI Engineer match.",
+        "6 of 8 extracted skills match the profile.",
+        "The location is less aligned with the preferred search area.",
+        "The offer looks more senior than the target profile.",
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
+        "Main missing or weaker skills: Azure, SQL."
+      ]
+    },
+    {
       "id": "jobicy-169460",
       "title": "Business Development Lead - Media Buyers (m/f/d)",
       "company": "Kayzen",
@@ -203,74 +259,6 @@
         "The location matches Bordeaux/Paris/France/Europe/remote preferences.",
         "The offer looks more senior than the target profile.",
         "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
-      ]
-    },
-    {
-      "id": "jobicy-169455",
-      "title": "AWS Cloud Engineer",
-      "company": "Oowlish Technology",
-      "location": "Brazil",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/169455-aws-cloud-engineer",
-      "published_at": "2026-12-16",
-      "match_score": 47,
-      "priority": "low",
-      "raw_description": "Join Our Team Oowlish, one of Latin America's rapidly expanding software development companies, is seeking experienced technology professionals to enhance our diverse and vibrant team. As a valued member of Oowlish, you will collaborate with premier clients from the United States and Europe, contributing to pioneering digital solutions. Our commitment to creating a nurturing work environment is recognized by our certification as a Great Place to Work, where you will have opportunities for professional development, growth, and a chance to make a significant international impact. We offer the convenience of remote work, allowing you to craft a work-life balance that suits your personal and professional needs. We're looking for candidates who are passionate about technology, proficient in English, and excited to engage in remote collaboration for a worldwide presence. About the Role: We are looking for an experienced AWS Cloud Engineer with strong hands-on expertise in Amazon Web Services (AWS), cloud infrastructure administration, and cloud operations to support the administration, maintenance, and continuous improvement of enterprise cloud environments within the Financial Services industry. In this role, you will be responsible for deploying, configuring, monitoring, and maintaining AWS infrastructure and services across compute, networking, storage, identity, security, and monitoring. You will collaborate with globally distributed Cloud Engineering, Architecture, Security, Networking, DevOps, and Application Development teams to ensure the availability, performance, security, and reliability of cloud infrastructure and business-critical applications. The ideal candidate has a strong foundation in AWS infrastructure administration, cloud monitoring, production troubleshooting, and infrastructure automation, with the ability to work effectively in complex enterprise environments and communicate directly with U.S.-based technical and business stakeholders. Key Responsibilities: Support the administration, operation, maintenance, and continuous improvement of AWS cloud environments. Deploy, configure, monitor, and maintain AWS infrastructure and services across compute, networking, storage, identity, security, and monitoring. Administer and support core AWS services, including EC2, S3, VPC, IAM, CloudWatch, RDS, Elastic Load Balancing, Route 53, and related services. Monitor cloud infrastructure availability, performance, capacity, and security. Troublesho...",
-      "required_skills": [
-        "AWS",
-        "GitHub Actions",
-        "Python",
-        "Terraform"
-      ],
-      "matched_skills": [
-        "GitHub Actions",
-        "Python"
-      ],
-      "missing_skills": [
-        "AWS",
-        "Terraform"
-      ],
-      "rule_based_summary": "AWS Cloud Engineer at Oowlish Technology, focused on AWS, GitHub Actions, Python, Terraform. Location: Brazil.",
-      "rule_based_application_sentence": "Your AWS Cloud Engineer role interests me because it connects directly with my work around GitHub Actions, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
-      "score_explanation": [
-        "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "2 of 4 extracted skills match the profile.",
-        "The location is less aligned with the preferred search area.",
-        "The seniority is not explicit, so the project treats it as moderately compatible.",
-        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
-        "Main missing or weaker skills: AWS, Terraform."
-      ]
-    },
-    {
-      "id": "jobicy-169469",
-      "title": "Full-Stack Engineer (Backend Leaning) - Poland",
-      "company": "Elevenlabs",
-      "location": "Poland",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/169469-full-stack-engineer-backend-leaning-poland",
-      "published_at": "2026-12-16",
-      "match_score": 43,
-      "priority": "low",
-      "raw_description": "ElevenLabs was founded by two Poles, and we're now building our strongest engineering teams in Poland. Teams here own products used by millions and some of the hardest problems in AI, with the autonomy to set direction and ship fast. We back our people in becoming recognised technical pioneers whose work is seen worldwide. If you've built something genuinely hard and can show it, this could be the most ambitious work of your career, done from Poland. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents enables businesses to deliver seamless and intelligent customer experiences, with the integrations, testing, monitoring, and reliability necessary to deploy voice and chat agents at scale. ElevenCreative empowers creators and marketers to generate and edit speech, music, image, and video across 70+ languages. ElevenAPI gives developers access to our leading AI audio foundational models. Everything we do is the result of the creativity and commitment of our team - builders doing the best work of their lives. We are researchers, engineers, and operators. IOI medalists and ex-founders. If you want to work hard and create lasting positive impact, we want to hear from you. How we work High-velocity: Rapid experimentation, lean autonomous teams, and minimal bureaucracy. Impact not job titles: We don’t have job titles. Instead, it’s about the impact you have. No task is above or beneath you. AI first: We use AI to move faster with higher-quality results. We do this across the whole company—from engineering to growth to operations. Excellence everywhere: Everything we do should match the quality of our AI models. Global team: We prioritize your talent, not your location. What we offer Innovative culture: You’ll be part of a generational opportunity to define the trajectory of AI, surrounded by a team pushing the boundaries of what’s possible. Growth paths: Joining ElevenLabs means joining a dynamic team with countless opportunities to drive impact - beyond your immediate role and responsibilities. Learning & development : ElevenLabs proactiv...",
-      "required_skills": [
-        "Kubernetes",
-        "Python"
-      ],
-      "matched_skills": [
-        "Python"
-      ],
-      "missing_skills": [
-        "Kubernetes"
-      ],
-      "rule_based_summary": "Full-Stack Engineer (Backend Leaning) - Poland at Elevenlabs, focused on Kubernetes, Python. Location: Poland.",
-      "rule_based_application_sentence": "Your Full-Stack Engineer (Backend Leaning) - Poland role interests me because it connects directly with my work around Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen Kubernetes.",
-      "score_explanation": [
-        "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "1 of 2 extracted skills match the profile.",
-        "The location is less aligned with the preferred search area.",
-        "The offer looks more senior than the target profile.",
-        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
-        "Main missing or weaker skills: Kubernetes."
       ]
     },
     {
@@ -319,6 +307,41 @@
         "The location is less aligned with the preferred search area.",
         "The offer looks more senior than the target profile.",
         "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
+      ]
+    },
+    {
+      "id": "jobicy-169513",
+      "title": "Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (DR)",
+      "company": "Truelogic",
+      "location": "LATAM",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/169513-senior-back-end-engineer-net-azure-creative-media-social-dr",
+      "published_at": "2026-12-17",
+      "match_score": 38,
+      "priority": "low",
+      "raw_description": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we’ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals. Our team of 600+ highly skilled tech professionals, based in Latin America, drives digital disruption by partnering with U.S. companies on their most impactful projects. Whether collaborating with Fortune 500 giants or scaling startups, we deliver results that make a difference. By applying for this position, you’re taking the first step in joining a dynamic team that values your expertise and aspirations. We aim to align your skills with opportunities that foster exceptional career growth and success while contributing to transformative projects that shape the future. Our Client Our client is an award-winning, independent creative and advertising agency with a rich history of redefining the industry through bold ideas and innovative thinking. Since its founding in 1965, the company has partnered with some of the world's most recognized brands to deliver impactful, results-driven marketing solutions. Combining creativity, data, technology, and strategic business insight, the agency develops integrated campaigns across digital, social, media, and performance marketing, helping brands build meaningful connections with audiences and drive measurable business growth. Job Summary We are seeking a Senior C#/.NET Backend Engineer with deep Microsoft Azure expertise to help build and scale serverless middleware for an enterprise e-commerce platform. In this role, you will extend an existing production proof of concept into multiple load-balanced Azure Function Apps, integrating Shopify Plus (including Shop Pay) and BigCommerce with several enterprise systems. You will join the client's Web team, focusing on Azure architecture, backend integration engineering, scalability, and reliability. This is a 4-month contract opportunity, with an anticipated start date around December 10, offering the chance to contribute to a critical e-commerce integration project in an enterprise environment. Responsibilities Extend an existing, in-production proof of concept into a suite of load-balanced Azure Function Apps using C#/.NET. Build event-driven integrations between Shopify Plus, BigCommerce, and multiple enterprise systems using Azure Functions, API M...",
+      "required_skills": [
+        "Azure",
+        "GitHub Actions",
+        "Python",
+        "Terraform"
+      ],
+      "matched_skills": [
+        "GitHub Actions",
+        "Python"
+      ],
+      "missing_skills": [
+        "Azure",
+        "Terraform"
+      ],
+      "rule_based_summary": "Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (DR) at Truelogic, focused on Azure, GitHub Actions, Python, Terraform. Location: LATAM.",
+      "rule_based_application_sentence": "Your Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (DR) role interests me because it connects directly with my work around GitHub Actions, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen Azure.",
+      "score_explanation": [
+        "The role is adjacent to the target profile but not a direct AI Engineer match.",
+        "2 of 4 extracted skills match the profile.",
+        "The location is less aligned with the preferred search area.",
+        "The offer looks more senior than the target profile.",
+        "Main missing or weaker skills: Azure, Terraform."
       ]
     },
     {
