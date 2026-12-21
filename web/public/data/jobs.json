@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:02:59Z",
+  "generated_at": "2026-12-21T14:59:59Z",
   "search_agent": {
     "queries": [
       "AI Engineer",
@@ -148,68 +148,6 @@
       ]
     },
     {
-      "id": "jobicy-170118",
-      "title": "Forward Deployed Engineer, AI Trust and Reliability",
-      "company": "Hopper",
-      "location": "USA",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/170118-forward-deployed-engineer-ai-trust-and-reliability",
-      "published_at": "2026-12-20",
-      "match_score": 58,
-      "priority": "medium",
-      "raw_description": "About the Role Hopper powers travel for some of the world's largest banks, airlines and travel companies, and our AI agents act on their customers' behalf by looking up accounts, changing and cancelling bookings, and handling payments and loyalty points. As the Forward Deployed Engineer, AI Trust and Reliability, you make sure that AI is safe, secure and ready for production in every partner deployment. You work in a small forward-deployed team as the person who owns guardrails, adversarial testing, launch readiness and partner security reviews, and you are the bridge between our partners' security, risk and IT teams and Hopper's engineering and security teams. What would your day-to-day look like Tailor guardrails to each partner's policies, regulations, risk appetite and languages, covering what the AI may do, what it must refuse and when it hands off to a human Design protections for sensitive data and actions, including data masking, identity checks and customer consent before any change to a booking or payment Tune guardrails so they stop real risks without blocking legitimate customers Red-team every deployment before launch and after significant changes, testing for jailbreaks, prompt injection, data leakage, unauthorized actions and social engineering Build and maintain automated adversarial test suites that run continuously, in every language a partner serves Turn findings into fixes with engineering, and into regression tests so they stay fixed Lead partner security questionnaires, architecture reviews and AI or model-risk reviews, and respond to partner penetration-test findings Document how our AI handles data, access and decisions in terms a regulator or auditor would accept Own the go-live checklist for each deployment, covering functional, regression, safety and load testing, sign-off criteria and rollback plans Extend our automated testing across products, so every model, prompt or configuration change is tested before it reaches customers Coordinate user acceptance testing with partners and close out issues before launch Lead the security and privacy side of partner data access for our forward-deployed teams, including data-sharing agreements, IT security reviews and secure access to partner systems, including on-premise ones Define how partner data is handled, stored, separated and deleted across deployments and model training, and make sure it is followed Monitor live deployments for quality, reliability, abuse and safety failures, an...",
-      "required_skills": [
-        "LLM",
-        "Python"
-      ],
-      "matched_skills": [
-        "LLM",
-        "Python"
-      ],
-      "missing_skills": [],
-      "rule_based_summary": "Forward Deployed Engineer, AI Trust and Reliability at Hopper, focused on LLM, Python. Location: USA.",
-      "rule_based_application_sentence": "Your Forward Deployed Engineer, AI Trust and Reliability role interests me because it connects directly with my work around LLM, Python, especially applied AI systems that move from prototype to usable product.",
-      "score_explanation": [
-        "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "2 of 2 extracted skills match the profile.",
-        "The location is less aligned with the preferred search area.",
-        "The offer looks more senior than the target profile.",
-        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
-      ]
-    },
-    {
-      "id": "jobicy-170116",
-      "title": "Applied AI Architect",
-      "company": "OpenAI",
-      "location": "USA",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/170116-applied-ai-architect-2",
-      "published_at": "2026-12-20",
-      "match_score": 58,
-      "priority": "medium",
-      "raw_description": "About the Team The AI Architect team partners with organizations to turn OpenAI 's most capable models into meaningful, real-world impact. We work with customers across industries and digital-native businesses to identify where AI can create value, design secure and scalable solutions, and help those solutions move from early exploration into sustained production adoption. The team brings together technical strategy, customer partnership, and practical deployment expertise, working closely with Sales, Product, Engineering, Research, and specialist delivery teams. About the Role As an AI Architect, you will be the senior technical owner for a named portfolio of customers and the primary technical counterpart to their leadership teams. You will act as the “CTO of your book of business”, shaping each customer's AI strategy and guiding their journey from pre-sales discovery and solution evaluation through deployment, adoption, and measurable business impact. You will own the technical account plan across ChatGPT Enterprise, the OpenAI API, Codex, and other agentic AI solutions. In partnership with the Account Director, you will translate business priorities into a focused use-case portfolio, an actionable adoption roadmap, and a clear path to durable customer value and growth. The Account Director owns commercial strategy; you own the technical strategy, customer journey, and path to production value. You will remain accountable for the technical outcome while bringing in the right specialists across deployment, implementation, enablement, security, product, and partners to provide deeper expertise and execute work where needed. This role calls for strong industry fluency, sound architectural judgment, and the ability to move confidently between executive strategy and hands-on technical conversations. In this role, you will: Serve as the primary technical advisor and long-term technical relationship owner for a named portfolio of existing customers and pre-sales prospects. Partner with Account Directors on account strategy while owning the technical account plan, technical milestones, adoption priorities, and expansion opportunities. Lead discovery with executives and technical teams to identify, qualify, and prioritize use cases tied to meaningful business outcomes. Develop clear Applied AI Architectures spanning models, applications, data, integration, security, privacy, governance, evaluation, and deployment. Guide customers through technical evaluations...",
-      "required_skills": [
-        "LLM",
-        "OpenAI",
-        "Python"
-      ],
-      "matched_skills": [
-        "LLM",
-        "OpenAI",
-        "Python"
-      ],
-      "missing_skills": [],
-      "rule_based_summary": "Applied AI Architect at OpenAI, focused on LLM, OpenAI, Python. Location: USA.",
-      "rule_based_application_sentence": "Your Applied AI Architect role interests me because it connects directly with my work around LLM, OpenAI, Python, especially applied AI systems that move from prototype to usable product.",
-      "score_explanation": [
-        "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "3 of 3 extracted skills match the profile.",
-        "The location is less aligned with the preferred search area.",
-        "The offer looks more senior than the target profile.",
-        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
-      ]
-    },
-    {
       "id": "remotive-2069746",
       "title": "Tech Lead Full-Stack Rails Engineer",
       "company": "Mitre Media",
@@ -252,6 +190,42 @@
       ]
     },
     {
+      "id": "jobicy-170297",
+      "title": "QA Automation Engineer, Oracle ERP",
+      "company": "Discord",
+      "location": "USA",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/170297-qa-automation-engineer-oracle-erp",
+      "published_at": "2026-12-21",
+      "match_score": 50,
+      "priority": "medium",
+      "raw_description": "Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: play video games. Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and more fun for people to hang out before, during, and after playing games. We are seeking a QA Automation Engineer to join Discord’s Business Systems team. In this role, you will own automated test suite development and maintenance across Oracle ERP Cloud (Fusion) and Salesforce, with a focus on Tosca-based regression and progression testing. You will embed automated testing into CI/CD pipelines and partner closely with ERP Functional, Technical, and DevOps teams to ensure every release is tested consistently and defects are caught early. What you'll be doing Run Oracle ERP Cloud and Salesforce QA automation suites for all quarterly patch upgrades end-to-end. Review new Oracle and SFDC release features and recommend improvements to existing testing processes. Build and improve regression and progression test automation in the Tosca environment for Oracle Fusion and Salesforce. Create, maintain, and update Tosca scripts to reflect system and process changes across GL, AP, AR, and FAH modules. Translate user stories and new enhancements into test cases, and expand coverage as new features go live. Lead feature enhancement reviews as part of quarterly patch assessment cycles and new enhancement projects. Integrate automated test suites into CI/CD pipelines; trigger regression suites automatically on every release candidate build. Maintain test infrastructure and environments in collaboration with DevOps and ERP Technical teams. Document test coverage, defect trends, and release readiness in Jira and shared reporting dashboards. What you should have 3-5+ years of QA experience on Oracle ERP Cloud (Fusion). Experience on another cloud ERP (such as NetSuite, Workday Financials, or SAP S/4HANA) or Oracle E-Business Suite also counts if you’ve tested core ERP processes like procure-to-pay or quote-to-cash. Hands-on experience testing an ERP system through quarterly patch updates or recurring release cycles, including regression testing across modules such as GL, AP, AR, and FAH. QA automation experience, including building and modifying automated tests yourself (not only running existing scripts) in Tosca, Selenium, or a similar platform. Strong QA fundamentals: regressio...",
+      "required_skills": [
+        "Docker",
+        "GitHub Actions",
+        "Python",
+        "Terraform"
+      ],
+      "matched_skills": [
+        "Docker",
+        "GitHub Actions",
+        "Python"
+      ],
+      "missing_skills": [
+        "Terraform"
+      ],
+      "rule_based_summary": "QA Automation Engineer, Oracle ERP at Discord, focused on Docker, GitHub Actions, Python, Terraform. Location: USA.",
+      "rule_based_application_sentence": "Your QA Automation Engineer, Oracle ERP role interests me because it connects directly with my work around Docker, GitHub Actions, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen Terraform.",
+      "score_explanation": [
+        "The role is adjacent to the target profile but not a direct AI Engineer match.",
+        "3 of 4 extracted skills match the profile.",
+        "The location is less aligned with the preferred search area.",
+        "The offer looks more senior than the target profile.",
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
+        "Main missing or weaker skills: Terraform."
+      ]
+    },
+    {
       "id": "jobicy-169460",
       "title": "Business Development Lead - Media Buyers (m/f/d)",
       "company": "Kayzen",
@@ -276,43 +250,85 @@
       ]
     },
     {
-      "id": "jobicy-170106",
-      "title": "Growth Engineer",
-      "company": "Pika",
+      "id": "jobicy-170293",
+      "title": "People AI Operations Specialist",
+      "company": "Deepgram",
       "location": "USA",
       "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/170106-growth-engineer-2",
-      "published_at": "2026-12-20",
-      "match_score": 48,
+      "url": "https://jobicy.com/jobs/170293-people-ai-operations-specialist",
+      "published_at": "2026-12-21",
+      "match_score": 43,
       "priority": "low",
-      "raw_description": "About Pika At Pika, we’re building the next generation of AI creative tools to empower human creativity. Our mission is to make video creation seamless, intuitive, and accessible to everyone, leveraging the power of advanced AI. We believe that AI should amplify creative expression—enabling everyone to create, collaborate, and communicate across media. Our team includes engineers, artists, and product thinkers, all passionate about building tools that unlock new creative possibilities. Pika has raised significant funding and is backed by leading investors, with a collaborative culture based in Palo Alto, CA. We prefer hybrid in-office, sharing ideas and launching products together. About the Role We are seeking a Growth Engineer to accelerate the adoption and expansion of Pika’s creative AI platform. As a Growth Engineer, you will use your technical expertise to identify, build, and optimize features, systems, and experiments that drive user acquisition, activation, engagement, and retention. You’ll collaborate closely with product, design, marketing, and data teams to unlock rapid, measurable growth across the product. You will combine hands-on engineering with a deep analytical mindset, iterating quickly on growth initiatives and leveraging both code and data to uncover opportunities. Your work will directly impact millions of creators and help us shape the future of AI-powered media tools. What You’ll Do Design, develop, and launch growth features and experiments across the Pika platform Implement scalable A/B tests and personalization strategies to optimize user acquisition and retention Analyze data to discover new growth levers and track the effectiveness of growth strategies Work closely with product, marketing, and data teams to prioritize and execute high-impact growth initiatives Rapidly prototype and ship new product surfaces, onboarding flows, and engagement loops Optimize performance, reliability, and user experience for features targeting key growth metrics Contribute to product virality, referral, and sharing capabilities to expand reach Advocate for a data-driven, experimentation-focused engineering culture What We’re Looking For 4+ years of software engineering experience, ideally on product or growth teams Proven record of building and optimizing user-facing features, preferably in consumer or SaaS products Experience with experimentation frameworks, A/B testing, and data analysis Strong problem-solving and analytical skills, with abil...",
+      "raw_description": "Company Overview Deepgram is bringing the world’s most natural interface, voice, to the technology we use every day. Our speech models and real-time infrastructure power AI systems that keep up with the way people actually speak. More than 5,000 organizations run conversational voice AI on Deepgram in production, including Twilio, Cloudflare, Sierra, Decagon, Vapi, Cresta, Granola, and Jack in the Box. The Deepgram Voice Agent Platform brings together speech-to-text, text-to-speech and speech-to-speech, with voice-native foundation models available through cloud APIs or self-hosted and on-premises deployments. Built for accuracy, low latency and cost efficiency, Deepgram makes high-quality voice experiences practical to build and run at scale. More than 650,000 developers have used Deepgram to process more than 200,000 years of audio. Every day, more of the world’s conversations with AI run on our models. Operating Principles Deepgram is a research company that productizes as fast as possible. Four Operating Principles shape how we think, decide, and work together: Compress before you communicate. You think it through first, then lead with the bottom line. Resist entropy. You question what already exists before adding more process or tools. Solve the category. You fix recurring problems at the source, not one case at a time. Work at the frontier. You go after problems no one has solved yet. We look for people who already work this way, and these principles shape how we grow and evaluate our team. AI-First by Default We build AI that millions of people talk to, and we run the company the same way. AI is how we centralize work here, and is core to how we operate. That means more than using the tools. We expect you to: Build, not just use. Design your own workflows and agents, and use AI to remove whole categories of work instead of doing the same work faster. Own the output. AI can speed up the work. It doesn’t make anyone less accountable for it. You understand, verify, and stand behind everything you share, including what an agent produces for you. Spend the time you get back at the frontier. The capacity AI creates goes toward problems no one has solved yet. Keep pace. Models and tools change every month, and so will your work. You adopt what’s new quickly and drop what no longer earns its place. We judge AI by what it helps you deliver and whether you stand behind the result, not by how often you use it. In interviews, expect to walk us through a work...",
+      "required_skills": [
+        "Python",
+        "SQL"
+      ],
+      "matched_skills": [
+        "Python"
+      ],
+      "missing_skills": [
+        "SQL"
+      ],
+      "rule_based_summary": "People AI Operations Specialist at Deepgram, focused on Python, SQL. Location: USA.",
+      "rule_based_application_sentence": "Your People AI Operations Specialist role interests me because it connects directly with my work around Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen SQL.",
+      "score_explanation": [
+        "The role is adjacent to the target profile but not a direct AI Engineer match.",
+        "1 of 2 extracted skills match the profile.",
+        "The location is less aligned with the preferred search area.",
+        "The offer looks more senior than the target profile.",
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
+        "Main missing or weaker skills: SQL."
+      ]
+    },
+    {
+      "id": "jobicy-170303",
+      "title": "Data Engineer",
+      "company": "Solace",
+      "location": "USA",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/170303-data-engineer-9",
+      "published_at": "2026-12-21",
+      "match_score": 42,
+      "priority": "low",
+      "raw_description": "About Solace Healthcare in the U.S. is fundamentally broken. The system is so complex that 88% of U.S. adults do not have the health literacy necessary to navigate it without help. Solace cuts through the red tape of healthcare by pairing patients with expert advocates and giving them the tools to make better decisions—and get better outcomes. We're a Series C startup, founded in 2022 and backed by Inspired Capital, Craft Ventures, Torch Capital, Menlo Ventures, Signalfire, and IVP. Our U.S. based team is lean, mission-driven, and growing quickly. Solace isn't a place to coast. We're here to redefine healthcare—and that demands urgency, precision, and heart. If you're looking to stretch yourself, sharpen your edge, and do the best work of your life alongside a team that cares deeply, you're in the right place. We’re intense, and we like it that way. Read more in our Bloomberg funding announcement here . About the Role At Solace, we are building the data foundation that will power patient outcomes. We are a small but growing team where everyone wears many hats and moves fast. We are looking for a Data Engineer who loves solving hard problems with clean, maintainable code and thrives in this high-growth startup environment. In this role, you will architect the infrastructure that allows us to scale. You will be a core builder of our data platform, establishing the frameworks, standards, and best practices that will define our engineering culture for years to come. From raw data ingestion to complex modeling, your work will ensure that our data is not just available, but trusted, reliable, and ready for action. You'll also help own the FastAPI data API that puts that data to work inside our application, powering data-driven decisions for our users. What You’ll Do Architect Robust Pipelines: Design, build, and optimize scalable data pipelines using Airflow, Python, dbt, and Snowflake. You will replace brittle manual processes with resilient, automated workflows. Build Infrastructure as Code: Manage and evolve our cloud infrastructure (AWS/GCP) using Terraform, ensuring our platform is reproducible, secure, and scalable. Elevate Code Quality: Write clean, production-grade code for complex data processing. You will champion engineering best practices, including code reviews, testing, and CI/CD. Optimize Data Models: Collaborate with analysts to design performant SQL transformations and data models in Snowflake (experience with dbt is a huge plus). Ensure Data...",
       "required_skills": [
         "AWS",
+        "Airflow",
         "Docker",
+        "FastAPI",
+        "GitHub Actions",
         "Kubernetes",
-        "LLM",
+        "MLOps",
         "PostgreSQL",
-        "Python"
+        "Python",
+        "SQL",
+        "Terraform"
       ],
       "matched_skills": [
         "Docker",
-        "LLM",
+        "FastAPI",
+        "GitHub Actions",
         "PostgreSQL",
         "Python"
       ],
       "missing_skills": [
         "AWS",
-        "Kubernetes"
+        "Airflow",
+        "Kubernetes",
+        "MLOps",
+        "SQL",
+        "Terraform"
       ],
-      "rule_based_summary": "Growth Engineer at Pika, focused on AWS, Docker, Kubernetes, LLM. Location: USA.",
-      "rule_based_application_sentence": "Your Growth Engineer role interests me because it connects directly with my work around Docker, LLM, PostgreSQL, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
+      "rule_based_summary": "Data Engineer at Solace, focused on AWS, Airflow, Docker, FastAPI. Location: USA.",
+      "rule_based_application_sentence": "Your Data Engineer role interests me because it connects directly with my work around Docker, FastAPI, GitHub Actions, PostgreSQL, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
       "score_explanation": [
         "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "4 of 6 extracted skills match the profile.",
+        "5 of 11 extracted skills match the profile.",
         "The location is less aligned with the preferred search area.",
         "The offer looks more senior than the target profile.",
         "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
-        "Main missing or weaker skills: AWS, Kubernetes."
+        "Main missing or weaker skills: AWS, Airflow, Kubernetes, MLOps, SQL."
       ]
     },
     {
