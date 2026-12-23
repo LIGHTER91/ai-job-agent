@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:53:20Z",
+  "generated_at": "2026-12-23T13:38:28Z",
   "search_agent": {
     "queries": [
       "AI Engineer",
@@ -14,7 +14,7 @@
     ],
     "source_counts": {
       "Remotive": 3,
-      "Jobicy": 4
+      "Jobicy": 3
     },
     "fallback_used": false,
     "enabled_sources": [
@@ -114,30 +114,98 @@
       ]
     },
     {
-      "id": "jobicy-170403",
-      "title": "Senior AI Engineer - Talent",
-      "company": "TRM Labs",
-      "location": "Brazil,  USA",
+      "id": "jobicy-170812",
+      "title": "Process Automation Specialist",
+      "company": "Nebius",
+      "location": "Europe",
       "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/170403-senior-ai-engineer-talent",
-      "published_at": "2026-12-22",
-      "match_score": 82,
-      "priority": "high",
-      "raw_description": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. The Opportunity What if AI agents could run the entire operational engine behind recruiting, giving humans more time to do what they do best: build relationships, exercise judgment, and inspire exceptional people to join them? At TRM Labs, we're building toward that future. You'll architect an ecosystem of autonomous, interconnected AI agents that own recruiting operations end to end, from launching a search and building qualified talent pipelines to orchestrating interviews and delivering an exceptional candidate experience. You'll tackle complex engineering challenges spanning multi-agent orchestration, persistent memory, autonomous planning, continuous learning, and human oversight. With direct access to the people operating your systems, you'll see your work translate into measurable business outcomes. This is an opportunity to pioneer a new model for how humans and AI work together, while accelerating TRM's ability to build the teams advancing our mission to build a safer financial system. The impact you will have: Architect and build autonomous, goal-oriented Job Agents that develop search strategies, orchestrate specialized agents, monitor performance, diagnose bottlenecks, and adapt their execution to achieve hiring outcomes. Develop specialized agents that own complex recruiting workflows across talent research, sourcing, personalized candidate engagement, interview coordination, search intelligence, and candidate support. Build the foundational infrastructure for a multi-agent ecosystem, including persistent memory, shared intelligence, context management, tool integrations, event-driven orchestration, and reusable agent capabilities. Define how we evaluate and progressively scale agent autonomy, building the observability, experimentation frameworks, security controls, and human oversight mechanisms necessary to deploy trustworthy AI systems in production. Own the engineering lifecycle from architecture and rapid prototyping through production deployment and continuous optimization, measuring your impact through hiring velocity, recruiting effectiveness, system reliability, a...",
+      "url": "https://jobicy.com/jobs/170812-process-automation-specialist",
+      "published_at": "2026-12-23",
+      "match_score": 68,
+      "priority": "medium",
+      "raw_description": "About Nebius : Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI. Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&D. The role The Process Automation Specialist builds small, fast automations — scripts, RPA bots, spreadsheet tools, workflow and AI-assisted helpers — that remove manual work from transport and warehouse logistics. The role takes requests from the teams, delivers working tools in days or weeks rather than months, and keeps them running. The specialist complements large system projects (ERP, WMS/TMS, planning tool): it covers the gaps between systems and the routine tasks that do not justify a full IT project. You’re welcome to work from our Amsterdam office or remotely from Europe . Example automations Area Example Transportation Pull shipment milestones from forwarder portals / Project44 into the tracking sheet and Jira Transportation Generate commercial invoices and packing lists from PO and serial data Customs Check HS codes, ECCN and values across shipping documents before submission Warehouse Auto-create ERP/WMS receipts from ASNs and 3PL stock reports Warehouse Daily reconciliation of 3PL stock vs. NetSuite with exception list to Back Office Back Office Match forwarder and 3PL invoices to rate cards and shipments; flag mismatches Planning Weekly delivery forecast built automatically from tracking and vendor confirmations Security Send pre-arrival information (vehicle, driver, ETA) to site security from booking data Your responsibilities will include: Intake & Prioritisation Collect automation requests from Transportation, Warehouse, 3PL, Planning and Back Office teams. Assess each request: manual hours saved, error reduction, frequency, complexity, risk. Maintain the automation backlog and agree priorities with the Head of Project Office and team leads. Build Automations Map the current process with the users,...",
       "required_skills": [
-        "LLM",
         "Python"
       ],
       "matched_skills": [
-        "LLM",
         "Python"
       ],
       "missing_skills": [],
-      "rule_based_summary": "Senior AI Engineer - Talent at TRM Labs, focused on LLM, Python. Location: Brazil,  USA.",
-      "rule_based_application_sentence": "Your Senior AI Engineer - Talent role interests me because it connects directly with my work around LLM, Python, especially applied AI systems that move from prototype to usable product.",
+      "rule_based_summary": "Process Automation Specialist at Nebius, focused on Python. Location: Europe.",
+      "rule_based_application_sentence": "Your Process Automation Specialist role interests me because it connects directly with my work around Python, especially applied AI systems that move from prototype to usable product.",
+      "score_explanation": [
+        "The role is adjacent to the target profile but not a direct AI Engineer match.",
+        "1 of 1 extracted skills match the profile.",
+        "The location matches Bordeaux/Paris/France/Europe/remote preferences.",
+        "The offer looks more senior than the target profile.",
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
+      ]
+    },
+    {
+      "id": "jobicy-170790",
+      "title": "Senior Data Platform Engineer",
+      "company": "Later",
+      "location": "Canada,  USA",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/170790-senior-data-platform-engineer-3",
+      "published_at": "2026-12-23",
+      "match_score": 65,
+      "priority": "medium",
+      "raw_description": "Later is the world’s most intelligent influencer marketing company , built to give brands the confidence to create unforgettable campaigns . By combining real creator relationships, trusted intelligence, and expert guidance, Later removes fear and guesswork from one of marketing’s most visible investments. Built on a native, AI-powered platform and more than a decade of proprietary data—including billions of social interactions, impressions, and $3.8B+ in verified influencer-driven purchases — Later helps teams understand what will work before they launch. By combining trusted insight with expert guidance, Later removes guesswork from influencer marketing, enabling brands to choose the right creators, execute fully managed campaigns, and drive meaningful growth across awareness, engagement, and revenue. Trusted by leading enterprise brands including Nike, Wayfair, Unilever, and Southwest Airlines , Later bridges creativity and performance so campaigns don’t just look good—they deliver results . Learn more at later.com . About this position As a Senior Data Platform Engineer at Later, you'll own the foundation our data ecosystem runs on. You'll design, build, and evolve the infrastructure, backend services, and platform capabilities that move data from source to decision, and that help engineers, analysts, and data scientists do their best work. This is a data engineering role with a platform mindset. Our analytics platform runs on GCP and BigQuery, and our operational databases live in AWS. You'll shape how data moves between them, modernize what we have, and get our data ready for the AI-powered products we're building. You'll treat the platform as a product and the teams who depend on it as your customers. This role is for someone who likes building the system more than the individual report or model. It isn't a traditional ETL/ELT role focused on SQL, dashboards, and pipeline maintenance, and it isn't an ML engineering or data science role. You'll build the data foundation that makes AI work, and other teams will build on top of it. What you'll be doing Build, own, and evolve the data platform Design and own scalable infrastructure across ingestion, orchestration, storage, transformation, and consumption, including our BigQuery warehouse and lakehouse. Make architectural decisions, explain the tradeoffs, and modernize the parts that have outgrown their original design. Build reliable batch and real-time pipelines and dbt transformation layers. Evolve...",
+      "required_skills": [
+        "AWS",
+        "GitHub Actions",
+        "Kubernetes",
+        "LLM",
+        "Python",
+        "SQL",
+        "Terraform"
+      ],
+      "matched_skills": [
+        "GitHub Actions",
+        "LLM",
+        "Python"
+      ],
+      "missing_skills": [
+        "AWS",
+        "Kubernetes",
+        "SQL",
+        "Terraform"
+      ],
+      "rule_based_summary": "Senior Data Platform Engineer at Later, focused on AWS, GitHub Actions, Kubernetes, LLM. Location: Canada,  USA.",
+      "rule_based_application_sentence": "Your Senior Data Platform Engineer role interests me because it connects directly with my work around GitHub Actions, LLM, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
       "score_explanation": [
         "The role title or description is directly aligned with AI/LLM/Data target roles.",
-        "2 of 2 extracted skills match the profile.",
+        "3 of 7 extracted skills match the profile.",
+        "The location is less aligned with the preferred search area.",
+        "The offer looks more senior than the target profile.",
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
+        "Main missing or weaker skills: AWS, Kubernetes, SQL, Terraform."
+      ]
+    },
+    {
+      "id": "jobicy-170788",
+      "title": "Integrations Developer",
+      "company": "StackAdapt",
+      "location": "Canada,  USA",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/170788-integrations-developer",
+      "published_at": "2026-12-23",
+      "match_score": 58,
+      "priority": "medium",
+      "raw_description": "StackAdapt is the leading technology company that empowers marketers to reach, engage, and convert audiences with precision. With 465 billion automated optimizations per second, the AI-powered StackAdapt Marketing Platform seamlessly connects brand and performance marketing to drive measurable results across the entire customer journey. The most forward-thinking marketers choose StackAdapt to orchestrate high-impact campaigns across programmatic advertising and marketing channels. What You'll Be Doing: Design, develop, and maintain high-quality, modular integrations and automation solutions between internal systems and third-party platforms, including ERP and finance systems Partner with stakeholders across IT, Finance, HR, and Operations to gather requirements, assess risks, and set delivery milestones Build and manage integrations using iPaaS platforms such as Workato, Boomi, MuleSoft, or Make, applying REST, SOAP, and related API standards Perform thorough code reviews, providing constructive feedback to peers on correctness, readability, and maintainability Participate in on-call rotation to monitor system health, improve logging and error-handling, and resolve root causes of production issue Months 1-2: Ramp up on the team's existing integration ecosystem, internal tooling, coding standards, and 3P systems in use. Months 3-4: Take ownership of at least one active integration project; begin participating in on-call rotation. Months 5-6: Deliver a complete integration or automation enhancement independently; contribute to code reviews and team documentation improvements. Integration solutions are delivered on time, well-tested, and require minimal rework post-launch On-call contributions reduce mean time to resolution (MTTR) on integration-related incidents Code review feedback is actionable, constructive, and consistently appliedDocumentation quality improves for at least one owned system or automation workflow within the first 6 months What You'll Bring to the Table Proficiency in at least one software language (e.g., Python, Java, Go, Node.js) with experience building automation and integration solutions Hands-on experience with iPaaS platforms such as Workato, Boomi, MuleSoft, or Make; solid understanding of integration practices including REST, SOAP, and related API technologies Experience with ERP integrations or finance systems (e.g., NetSuite, SAP, Workday, or similar), with the ability to bridge gaps between vendor platforms and internal bus...",
+      "required_skills": [
+        "Python"
+      ],
+      "matched_skills": [
+        "Python"
+      ],
+      "missing_skills": [],
+      "rule_based_summary": "Integrations Developer at StackAdapt, focused on Python. Location: Canada,  USA.",
+      "rule_based_application_sentence": "Your Integrations Developer role interests me because it connects directly with my work around Python, especially applied AI systems that move from prototype to usable product.",
+      "score_explanation": [
+        "The role is adjacent to the target profile but not a direct AI Engineer match.",
+        "1 of 1 extracted skills match the profile.",
         "The location is less aligned with the preferred search area.",
         "The offer looks more senior than the target profile.",
         "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
@@ -183,104 +251,6 @@
         "The offer looks more senior than the target profile.",
         "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
         "Main missing or weaker skills: Kubernetes."
-      ]
-    },
-    {
-      "id": "jobicy-169460",
-      "title": "Business Development Lead - Media Buyers (m/f/d)",
-      "company": "Kayzen",
-      "location": "LATAM,  Europe,  USA",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/169460-business-development-lead-media-buyers-m-f-d-2",
-      "published_at": "2026-12-16",
-      "match_score": 50,
-      "priority": "medium",
-      "raw_description": "Remote · US preferred. Candidates based in LATAM or the EU with working hours aligned with the US market are also welcome. ________________________ Hello👋I am Joaquin - Revenue & Growth Lead at Kayzen , and I am now looking for a Business Development Lead - Media Buyers to join our team 🙌 You will take the lead in shaping and executing our go-to-market strategy for Performance Media Buyers, with a primary focus on the US market. You will proactively identify, engage and win new customers, leveraging your industry expertise, existing network and ability to build new relationships from the ground up. But wait, you have not heard of Kayzen before? 😃 Kayzen is the Apps DSP: an AI-native platform built on its own bidding engine, for buying app inventory across mobile and connected TV screens. App developers, agencies, media buyers and ad platforms use Kayzen to drive full-funnel outcomes across both screens, from awareness and consideration to installs, purchases and calls. Available through self-serve and managed services, Kayzen combines machine-learning optimisation with bid- and impression-level transparency, granular control over buying decisions, and AI capabilities that connect campaign data to the AI assistants teams already use. Kayzen’s vision is to democratise programmatic marketing by making it accessible to every team. Headquartered in Berlin, Kayzen operates globally. The Team You will be part of a global, fully remote team responsible for the commercial growth and end-to-end delivery of Kayzen's offering to Performance Media Buyers. We see significant inbound interest in this customer segment and are now looking to accelerate growth through a more proactive and targeted business development approach. As the first dedicated Business Development hire in the Media Buyers team, you will work closely with our Customer Success, Marketing and Product teams to establish and scale our new business acquisition efforts. The Role Your role requires a deep understanding of the performance advertising market and the various business models within it, including pay-per-call, lead generation, affiliate marketing, direct-to-consumer (D2C) and eCommerce. Your primary focus will be identifying and acquiring high-potential advertisers and performance media buying businesses with proven offers, established acquisition budgets and the ability to scale across Connected TV (CTV) and mobile app inventory. Building on our existing success in pay-per-call and performanc...",
-      "required_skills": [],
-      "matched_skills": [],
-      "missing_skills": [],
-      "rule_based_summary": "Business Development Lead - Media Buyers (m/f/d) at Kayzen, focused on AI/data skills. Location: LATAM,  Europe,  USA.",
-      "rule_based_application_sentence": "Your Business Development Lead - Media Buyers (m/f/d) role interests me because it connects directly with my work around AI engineering, especially applied AI systems that move from prototype to usable product.",
-      "score_explanation": [
-        "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "0 of 0 extracted skills match the profile.",
-        "The location matches Bordeaux/Paris/France/Europe/remote preferences.",
-        "The offer looks more senior than the target profile.",
-        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
-      ]
-    },
-    {
-      "id": "jobicy-170404",
-      "title": "Senior Site Reliability Engineer",
-      "company": "Monks",
-      "location": "Costa Rica",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/170404-senior-site-reliability-engineer-12",
-      "published_at": "2026-12-22",
-      "match_score": 43,
-      "priority": "low",
-      "raw_description": "Please note that we will never request payment or bank account information at any stage of the recruitment process. As we continue to grow our teams, we urge you to be cautious of fraudulent job postings or recruitment activities that misuse our company name and information. Please protect your personal information during any recruitment process. While Monks may contact potential candidates via LinkedIn, all applications must be submitted through our official website ( monks.com/careers ). Senior Site Reliability Engineer About the Role As a Senior Site Reliability Engineer, you'll join a dedicated, 100% remote team working closely with a major global client in the healthcare and life sciences industry. You will play a pivotal role in ensuring the reliability, scalability, and security of public-facing services by implementing SLOs, automating toil, and managing robust observability platforms. We are looking for someone who is highly communicative, proactive, and thrives in an open, tech-centric culture. You must be comfortable taking the initiative, mentoring fellow engineers, and confidently communicating technical solutions in fluent English to both technical peers and client stakeholders. Responsibilities: Implement and maintain SLOs, SLIs, and error budgets for owned services to balance reliability with feature development. Build and maintain observability across services using metrics, logs, traces, and alerting to ensure actionable signals tied to user impact. Lead capacity planning, load testing, and resilience testing for critical, public-facing services. Automate manual processes and toil to improve operational efficiency, minimize human error, and streamline CI/CD pipelines. Contribute to the platform's reliability through Terraform and Kubernetes configuration on AWS, strictly adhering to Cloud Platform standards. Participate in on-call rotations and incident management, responding with urgency, troubleshooting complex issues, and driving blameless postmortems. Mentor and guide other engineers, fostering a culture of operational excellence, knowledge sharing, and continuous learning within the team. About You The essentials: Strict geographical requirement: You must be currently residing in Costa Rica (role is 100% remote within the country). Extensive hands-on experience as a Site Reliability Engineer managing production systems, including implementing SLOs, error budgets, and incident response. Working proficiency managing infrastructure w...",
-      "required_skills": [
-        "AWS",
-        "GitHub Actions",
-        "Kubernetes",
-        "LLM",
-        "Python",
-        "Terraform"
-      ],
-      "matched_skills": [
-        "GitHub Actions",
-        "LLM",
-        "Python"
-      ],
-      "missing_skills": [
-        "AWS",
-        "Kubernetes",
-        "Terraform"
-      ],
-      "rule_based_summary": "Senior Site Reliability Engineer at Monks, focused on AWS, GitHub Actions, Kubernetes, LLM. Location: Costa Rica.",
-      "rule_based_application_sentence": "Your Senior Site Reliability Engineer role interests me because it connects directly with my work around GitHub Actions, LLM, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
-      "score_explanation": [
-        "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "3 of 6 extracted skills match the profile.",
-        "The location is less aligned with the preferred search area.",
-        "The offer looks more senior than the target profile.",
-        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
-        "Main missing or weaker skills: AWS, Kubernetes, Terraform."
-      ]
-    },
-    {
-      "id": "jobicy-170426",
-      "title": "Senior Forward-Deployed Engineer, Digital & AI Sovereignty",
-      "company": "Tailscale",
-      "location": "Canada,  UK,  USA",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/170426-senior-forward-deployed-engineer-digital-ai-sovereignty",
-      "published_at": "2026-12-22",
-      "match_score": 38,
-      "priority": "low",
-      "raw_description": "Thank you for considering Tailscale . If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break that statistic! About Tailscale Tailscale is making safe connection effortless by delivering software that makes it easy to securely interconnect people and their devices, no matter where they are. From hobbyists to multinational corporations, teams of every size use Tailscale each day to protect their networks, share access to internal tools, and more. We're building a future for the Internet that's easy, sensible, and safe, like it used to be. Founded in 2019 and fully distributed, we're backed by Accel, CRV, Insight, Heavybit, and Uncork Capital. About the Role Governments, national telecoms, sovereign cloud providers, and regulated enterprises around the world are standing up sovereign digital and AI infrastructure: systems deployed under national or organizational control, with strict requirements around data residency, access governance, legal jurisdiction, and operational independence. Tailscale is making a long-term investment in Digital & AI Sovereignty (DAIS), bringing our peer-to-peer, end-to-end encrypted networking and access control to in-region, self-hosted, and customer-operated environments. We are hiring founding-wave Senior Forward-Deployed Engineers across Canada, the United States, the United Kingdom, and the European Union to anchor our zero-to-one customer deployments. As a Senior FDE, you will embed directly with customer engineering and infrastructure teams to architect, deploy, integrate, and harden customer-operated Tailscale environments — and systematically turn what you learn in the field into repeatable tooling, runbooks, and productized improvements alongside our core Engineering and Product teams. This is a high-autonomy, senior individual contributor role built for engineers who thrive in ambiguity and want to build a product line from the ground up (not continued bespoke consulting engagements). Whether your deepest spike is systems software engineering (tracing control-plane behavior and landing targeted code improvements) or production infrastructure and networking (Linux, Kubernetes, automation, and constrained on-premises operations), your north star is the same: make every deployment cleaner, safer, and easier to repeat...",
-      "required_skills": [
-        "Kubernetes",
-        "Python",
-        "Terraform"
-      ],
-      "matched_skills": [
-        "Python"
-      ],
-      "missing_skills": [
-        "Kubernetes",
-        "Terraform"
-      ],
-      "rule_based_summary": "Senior Forward-Deployed Engineer, Digital & AI Sovereignty at Tailscale, focused on Kubernetes, Python, Terraform. Location: Canada,  UK,  USA.",
-      "rule_based_application_sentence": "Your Senior Forward-Deployed Engineer, Digital & AI Sovereignty role interests me because it connects directly with my work around Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen Kubernetes.",
-      "score_explanation": [
-        "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "1 of 3 extracted skills match the profile.",
-        "The location is less aligned with the preferred search area.",
-        "The offer looks more senior than the target profile.",
-        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
-        "Main missing or weaker skills: Kubernetes, Terraform."
       ]
     },
     {
