@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:54:01Z",
+  "generated_at": "2026-12-27T13:04:16Z",
   "search_agent": {
     "queries": [
       "AI Engineer",
@@ -114,98 +114,41 @@
       ]
     },
     {
-      "id": "jobicy-171791",
-      "title": "Forward Deployed Engineer - Curveglass",
-      "company": "AE Studio",
-      "location": "UAE",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/171791-forward-deployed-engineer-curveglass",
-      "published_at": "2026-12-26",
-      "match_score": 62,
-      "priority": "medium",
-      "raw_description": "Curveglass is hiring an engineer to be embedded with a major airline in the UAE. You will be the airline team's main contact for Curveglass, and you will build and run our product there. The role is full-time and on site with the client. About Curveglass Curveglass is a startup backed by AE Studio . We provide a flight-level correction layer for airline revenue management. It uses data science and modeling to help airlines make better decisions. Curveglass runs inside each airline's own cloud. Part of the product is shared across all our clients and is owned by our core team. The rest is built for each airline, so it fits their data, systems and business rules. AE Studio is an applied AI studio of about 150 people, founded in 2016 and bootstrapped. Curveglass is a small team that can draw on AE's engineers and data scientists. The role You represent Curveglass at the client. The airline's revenue management and IT teams work with you day to day. You spend time with them, learn how they work and make sure they can trust what the product tells them. You are also the engineer behind their deployment. You own the code base built for this airline, run Curveglass in their cloud and write code most weeks. This is long-term work with one client. Our engineering lead and team back you up on technical questions. They are not dedicated to this client full-time as you are, so day to day the deployment is yours. A revenue management veteran with 20 years in airlines is your partner on the business side and handles the executive relationship. They will not be in every meeting, so you will often lead client meetings on your own. What you'll do With the client Be the day-to-day contact for the airline's revenue management and IT teams. Spend time with the analysts and learn how they make pricing decisions. Run the regular meetings with the client, including reviews of recommendation results. Explain what the system recommends and why, in terms that matter to the client. Set expectations on scope and timing. Turn what the client asks for into clear requirements. Bring what you learn back to the core team as roadmap input and change requests. In the product Build and maintain the part of Curveglass built for this airline. Deploy and run Curveglass in the airline's environment. Handle first-line support. Work with the airline's IT and security teams to get changes reviewed and approved. Agree with the core team what gets built for this airline and what belongs in the shar...",
-      "required_skills": [
-        "Azure",
-        "Docker",
-        "Python",
-        "React",
-        "SQL",
-        "Terraform"
-      ],
-      "matched_skills": [
-        "Docker",
-        "Python",
-        "React"
-      ],
-      "missing_skills": [
-        "Azure",
-        "SQL",
-        "Terraform"
-      ],
-      "rule_based_summary": "Forward Deployed Engineer - Curveglass at AE Studio, focused on Azure, Docker, Python, React. Location: UAE.",
-      "rule_based_application_sentence": "Your Forward Deployed Engineer - Curveglass role interests me because it connects directly with my work around Docker, Python, React, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen Azure.",
-      "score_explanation": [
-        "The role title or description is directly aligned with AI/LLM/Data target roles.",
-        "3 of 6 extracted skills match the profile.",
-        "The location is less aligned with the preferred search area.",
-        "The offer looks more senior than the target profile.",
-        "Main missing or weaker skills: Azure, SQL, Terraform."
-      ]
-    },
-    {
-      "id": "jobicy-171787",
-      "title": "Curriculum Developer",
-      "company": "Tailscale",
+      "id": "jobicy-172133",
+      "title": "Solutions Engineer",
+      "company": "Neo4j",
       "location": "USA",
       "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/171787-curriculum-developer",
-      "published_at": "2026-12-26",
-      "match_score": 62,
+      "url": "https://jobicy.com/jobs/172133-solutions-engineer-10",
+      "published_at": "2026-12-27",
+      "match_score": 64,
       "priority": "medium",
-      "raw_description": "Thank you for considering Tailscale . If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break that statistic! About Tailscale Tailscale is making safe connection effortless by delivering software that makes it easy to securely interconnect people and their devices, no matter where they are. From hobbyists to multinational corporations, teams of every size use Tailscale each day to protect their networks, share access to internal tools, and more. We're building a future for the Internet that's easy, sensible, and safe, like it used to be. Founded in 2019 and fully distributed, we're backed by Accel, CRV, Insight, Heavybit, and Uncork Capital. About the Role We're looking for an experienced curriculum developer and instructor to build Tailscale's technical curriculum program. As the first curriculum developer on the team, you'll design and deliver courses, workshops, labs, and certifications that help homelabbers, developers, and enterprises get the most out of Tailscale's products and features. You'll be accountable for the direction and health of the curriculum program: what to teach, how to teach it, and how to measure whether it works. This includes courses on networking and security, courses on building applications with Tailscale's SDKs, and the tooling and processes that keep curriculum accurate as the product evolves. You'll teach online and in person, and you'll influence how customers and prospective customers learn Tailscale. Key Responsibilities Design and create hands-on courses, tutorials, workshops, labs, certifications, and example applications in multiple formats (written, video, animation, audio, and code repositories) that meet the needs of a diverse learner community and help current and prospective customers succeed with Tailscale, using performance-based learning and Backwards Design. Deliver complex courses online and in person, balancing lecture and activities so learners stay engaged, and answering technical questions as they come up. Apply networking and security knowledge to drive the creation of new learning pathways. Identify and drive changes to the overall curriculum program, and design reusable patterns that make future curriculum faster to build and easier to maintain. Measure curriculum goals, analyze the strategic valu...",
+      "raw_description": "About Neo4j : Neo4j is the graph intelligence platform that transforms data into knowledge to power the next generation of intelligent applications and AI systems. It includes enterprise-ready knowledge graphs for accurate, explainable, and governed AI; the most comprehensive, trusted, and easy-to-deploy graph capabilities across any environment and data source; and an unmatched ecosystem trusted by 84 of the Fortune 100 and supported by the world’s largest graph community. Intelligence that works. Results that matter. Built to work everywhere and integrate with everything across every cloud for dynamic, personalized, and autonomous AI systems. We deliver quicker results, contextual knowledge, and solutions that impact customers and employees across the business. Our Vision: At Neo4j, we have always strived to help the world make sense of data. As business, society and knowledge become increasingly connected, our technology promotes innovation by helping organizations to find and understand data relationships. We created, drive and lead the graph database category, and we’re disrupting how organizations leverage their data to innovate and stay competitive. At Neo4j, our Solution Engineers are pivotal to our company’s success. As a member of our regional go-to-market team, you will partner with our sales executives, working closely with clients to showcase how the Neo4j Graph Intelligence Platform addresses their critical business needs. Neo4j Solution Engineers play a central, hands-on role as clients consider and evaluate Neo4j technology, and support customers in an advisory capacity throughout their journey to value realization. SE’s work with organizations across industries such as Financial Services, Telecommunications, Technology and Life Sciences understand the business and technical value of representing data using Neo4j graph database and analytics technology. You will grow as a thought leader in graphs and solve our customers’ high-value problems beyond traditional data solutions. What Success Looks Like: Developing and honing subject matter expertise to effectively discern and understand the true needs of our customers, present technology solutions that target those needs, and all in all, demonstrate thought leadership and the value of Neo4j through platform and use case demonstrations, solution architecting, workshops, and conferences. Meeting and exceeding regional revenue goals, as a result of helping Sales to qualify and validate opportun...",
       "required_skills": [
-        "Python"
+        "AWS",
+        "Azure",
+        "Knowledge graphs",
+        "Python",
+        "SQL"
       ],
       "matched_skills": [
+        "Knowledge graphs",
         "Python"
       ],
-      "missing_skills": [],
-      "rule_based_summary": "Curriculum Developer at Tailscale, focused on Python. Location: USA.",
-      "rule_based_application_sentence": "Your Curriculum Developer role interests me because it connects directly with my work around Python, especially applied AI systems that move from prototype to usable product.",
+      "missing_skills": [
+        "AWS",
+        "Azure",
+        "SQL"
+      ],
+      "rule_based_summary": "Solutions Engineer at Neo4j, focused on AWS, Azure, Knowledge graphs, Python. Location: USA.",
+      "rule_based_application_sentence": "Your Solutions Engineer role interests me because it connects directly with my work around Knowledge graphs, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
       "score_explanation": [
-        "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "1 of 1 extracted skills match the profile.",
-        "The location is less aligned with the preferred search area.",
-        "The seniority is not explicit, so the project treats it as moderately compatible.",
-        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
-      ]
-    },
-    {
-      "id": "jobicy-171798",
-      "title": "Technical Account Manager (Mexico)",
-      "company": "Samsara",
-      "location": "Mexico",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/171798-technical-account-manager-mexico-2",
-      "published_at": "2026-12-26",
-      "match_score": 58,
-      "priority": "medium",
-      "raw_description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping improve the safety, efficiency and sustainability of the physical operations that power our global economy. Representing more than 40% of global GDP, these industries are the infrastructure of our planet, including agriculture, construction, field services, transportation, and manufacturing — and we are excited to help digitally transform their operations at scale. Working at Samsara means you’ll help define the future of physical operations and be on a team that’s shaping an exciting array of product solutions, including Video-Based Safety, Vehicle Telematics, Apps and Driver Workflows, and Equipment Monitoring. As part of a recently public company, you’ll have the autonomy and support to make an impact as we build for the long term. About the role: As a Samsara Technical Account Manager (TAM), you are the cornerstone of technical customer success. In this role, you will act as a trusted technical advisor, moving beyond traditional support to deliver measurable business value and drive the long-term adoption of the Samsara platform. Your mission is to proactively optimize your customers' technical health and mitigate risk, ensuring they achieve their desired outcomes. This requires a unique blend of deep technical acumen, consultative problem-solving, and the ability to communicate with influence across both technical and executive stakeholders. You will build enduring customer relationships by translating their operational goals into powerful technical solutions. As the primary technical interface for your accounts, you will foster cross-functional collaboration with our Sales, Support, and Product teams to champion your customers' needs. During critical incidents, you will demonstrate ownership by managing customer communications and expectations through to a successful resolution. This is a remote position open to candidates based in Mexico. You should apply if: You want to impact the industries that run our world: Your efforts will result in real-world impact—helping to keep the lights on, get food into grocery stores, reduce emissions, and most importantly, ensure workers return home safely. You are the architect of your own career: If you put in the work, thi...",
-      "required_skills": [
-        "Python"
-      ],
-      "matched_skills": [
-        "Python"
-      ],
-      "missing_skills": [],
-      "rule_based_summary": "Technical Account Manager (Mexico) at Samsara, focused on Python. Location: Mexico.",
-      "rule_based_application_sentence": "Your Technical Account Manager (Mexico) role interests me because it connects directly with my work around Python, especially applied AI systems that move from prototype to usable product.",
-      "score_explanation": [
-        "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "1 of 1 extracted skills match the profile.",
+        "The role title or description is directly aligned with AI/LLM/Data target roles.",
+        "2 of 5 extracted skills match the profile.",
         "The location is less aligned with the preferred search area.",
         "The offer looks more senior than the target profile.",
-        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
+        "Main missing or weaker skills: AWS, Azure, SQL."
       ]
     },
     {
@@ -248,6 +191,77 @@
         "The offer looks more senior than the target profile.",
         "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
         "Main missing or weaker skills: Kubernetes."
+      ]
+    },
+    {
+      "id": "jobicy-172101",
+      "title": "Database Developer",
+      "company": "Oddball",
+      "location": "USA",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/172101-database-developer",
+      "published_at": "2026-12-27",
+      "match_score": 47,
+      "priority": "low",
+      "raw_description": "Oddball believes that the best products are built when companies understand and value the things they are working on. We value learning and growth and the ability to make a big impact at a small company. We believe that we can make big changes happen and improve the daily lives of millions of people by bringing quality software to the federal space. We're looking for a Database Developer to build and optimize the data solutions behind enterprise intelligence for DHA. You'll work with engineers, analysts, and platform teams to deliver trusted healthcare data across a complex federal ecosystem. What You’ll Be Doing Designs, builds, and maintains data warehouse and operational data store structures Develops ETL workflows to ingest and transform data across modern and legacy systems Tunes database performance through indexing , query optimization, and monitoring Validates schemas and supports integration across disparate systems, formats, and cloud platforms Works with analysts, product owners, and stakeholders to refine requirements, then builds the data solution to meet them Documents data models, pipelines, and integrations so other teams can use and maintain them What you’ll bring: Experience building databases, data warehouses, or ETL pipelines in enterprise environments Strong SQL skills, including complex query writing and performance tuning Experience with data modeling and schema design Hands-on experience with platforms like SQL Server , Oracle , PostgreSQL , Iceberg , or Trino Python for data processing and automation Experience integrating data across disparate systems and formats Exposure to healthcare data standards like OMOP , HL7 , or FHIR is a plus Experience supporting DHA or other federal health programs is preferred Familiarity with AI-assisted development tools ( Claude Code , Cursor , Copilot ) is a plus Thrives in a remote, collaborative Agile environment and genuinely enjoys working closely with a cross-functional team Communicates clearly and openly, whether it's explaining requirements to stakeholders or writing technical documentation Performs other related duties as assigned. Requirements: Applicants must be authorized to work in the United States. In alignment with federal contract requirements, certain roles may also require U.S. citizenship and the ability to obtain and maintain a federal background investigation and/or a security clearance. Education: Bachelor’s Degree Benefits: Fully remote Tech & Education Stipend Comprehen...",
+      "required_skills": [
+        "PostgreSQL",
+        "Python",
+        "SQL"
+      ],
+      "matched_skills": [
+        "PostgreSQL",
+        "Python"
+      ],
+      "missing_skills": [
+        "SQL"
+      ],
+      "rule_based_summary": "Database Developer at Oddball, focused on PostgreSQL, Python, SQL. Location: USA.",
+      "rule_based_application_sentence": "Your Database Developer role interests me because it connects directly with my work around PostgreSQL, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen SQL.",
+      "score_explanation": [
+        "The role is adjacent to the target profile but not a direct AI Engineer match.",
+        "2 of 3 extracted skills match the profile.",
+        "The location is less aligned with the preferred search area.",
+        "The seniority is not explicit, so the project treats it as moderately compatible.",
+        "Main missing or weaker skills: SQL."
+      ]
+    },
+    {
+      "id": "jobicy-172131",
+      "title": "Sr. Site Reliability Engineer",
+      "company": "Serve Robotics",
+      "location": "Canada,  USA",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/172131-sr-site-reliability-engineer-2",
+      "published_at": "2026-12-27",
+      "match_score": 40,
+      "priority": "low",
+      "raw_description": "At Serve Robotics , we’re reimagining how things move in cities. Our personable sidewalk robot is our vision for the future. It’s designed to take deliveries away from congested streets, make deliveries available to more people, and benefit local businesses. The Serve fleet has been delighting merchants, customers, and pedestrians along the way in Los Angeles, Miami, Dallas, Atlanta and Chicago while doing commercial deliveries. We’re looking for talented individuals who will grow robotic deliveries from surprising novelty to efficient ubiquity. Who We Are We are tech industry veterans in software, hardware, and design who are pooling our skills to build the future we want to live in. We are solving real-world problems leveraging robotics, machine learning and computer vision, among other disciplines, with a mindful eye towards the end-to-end user experience. Our team is agile, diverse, and driven. We believe that the best way to solve complicated dynamic problems is collaboratively and respectfully. As a Senior Site Reliability Engineer, you will contribute to the reliability of the robots, services, infrastructure, and fleet-support systems the SRE team supports. Working within shared team priorities, you will own defined projects and operational responsibilities from planning through delivery, and collaborate with software, robotics, infrastructure, and operations partners to improve system health and recovery. You will also work with our Reliability Operations (RelOps) team on practical handoffs and operational feedback. Responsibilities Identify recurring failure patterns and operational risks. Independently investigate reliability issues and deliver scoped improvements aligned with shared SRE priorities. Own defined projects from technical design and documentation through implementation, deployment, and ongoing operational support. Contribute to fleet reliability triage and post-incident reviews by documenting findings, prioritizing recurring issues, completing assigned corrective actions, and using available data to assess improvement within your area. Maintain and improve supported cloud and platform systems using GCP, Kubernetes, Infrastructure as Code (IaC), and deployment tooling. Improve production readiness through safer deployments, recovery planning, capacity management, and infrastructure standardization; support disaster recovery, security, and compliance work with partner teams. Implement and improve service-health indicators, dashboar...",
+      "required_skills": [
+        "Computer vision",
+        "Kubernetes",
+        "Python",
+        "SQL",
+        "Terraform"
+      ],
+      "matched_skills": [
+        "Computer vision",
+        "Python"
+      ],
+      "missing_skills": [
+        "Kubernetes",
+        "SQL",
+        "Terraform"
+      ],
+      "rule_based_summary": "Sr. Site Reliability Engineer at Serve Robotics, focused on Computer vision, Kubernetes, Python, SQL. Location: Canada,  USA.",
+      "rule_based_application_sentence": "Your Sr. Site Reliability Engineer role interests me because it connects directly with my work around Computer vision, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen Kubernetes.",
+      "score_explanation": [
+        "The role is adjacent to the target profile but not a direct AI Engineer match.",
+        "2 of 5 extracted skills match the profile.",
+        "The location is less aligned with the preferred search area.",
+        "The offer looks more senior than the target profile.",
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
+        "Main missing or weaker skills: Kubernetes, SQL, Terraform."
       ]
     },
     {
