@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:04:16Z",
+  "generated_at": "2026-12-28T16:27:08Z",
   "search_agent": {
     "queries": [
       "AI Engineer",
@@ -14,7 +14,7 @@
     ],
     "source_counts": {
       "Remotive": 3,
-      "Jobicy": 3
+      "Jobicy": 4
     },
     "fallback_used": false,
     "enabled_sources": [
@@ -74,81 +74,117 @@
   },
   "jobs": [
     {
-      "id": "remotive-2091138",
-      "title": "Senior React Full-stack Developer",
-      "company": "Lemon.io",
-      "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
-      "source": "Remotive",
-      "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
-      "published_at": "2026-12-18",
-      "match_score": 82,
-      "priority": "high",
-      "raw_description": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. What you get Competitive rate, based on your seniority and skills We find the projects. No client hunting or rate negotiations. We match you manually based on your skills and preferences. Flexible schedule. Work async or with a small overlap with the team’s hours. No micromanagement, no screen trackers Direct work with clients, most of them with technical backgrounds Ongoing support from your application through every project, plus a community of engineers from 75+ countries Who we’re looking for Senior Node & React Developers with: 5+ years of software development experience Relevant commercial experience, meeting one of these combinations: React.js: 3+ years, Node.js: 5+ years React.js: 5+ years, Node.js: 3+ years 2+ years of commercial experience with Next.js Expertise in TypeScript, AWS and AI-assisted coding is a must. Other requirements: You own problems end-to-end: you identify the issue, design and build the solution, and ship it to production. You can demonstrate business impact with concrete results (e.g., faster processing, lower costs, more users, fewer incidents). You have advanced English: you discuss business topics, explain your decisions, raise issues early, and present yourself and your results confidently on client calls. You work remotely on a full-time basis and deliver independently, without close supervision. You ramp up quickly and start shipping within your first few weeks. NOT YOUR TECH STACK? We’re placing senior tech professionals with 4+ years of commercial experience in the following roles: AI Automation Architect, AI Engineer, Animator, Architect (Golang), Architect (Python), BAS Integration Engineer, Back-end: Golang Developer, Back-end: Magento 2 / Adobe Commerce Developer, Back-end: Node & TypeScript Developer, Back-end: Python & LLM Developer, Back-end: Python & Node Developer, Back-end: Rust Developer, Back-end: TypeScript Developer, Blockchain: Solana Developer, Blockchain: Solidity Developer, C++ Developer, Data Annotator, Data Architect, Data Engineer, DevOps, Electron Developer, Embedded Software Engineer, Front-end: Vue & Nuxt Developer, Full-Stack: Angular & .NET Developer, Full-Stack: Angular & Node Developer, Full-Stack: Java & React Developer, Full-Stack: PHP & Angular Develop...",
-      "required_skills": [
-        "AWS",
-        "LLM",
-        "MLOps",
-        "Next.js",
-        "Python",
-        "React"
-      ],
-      "matched_skills": [
-        "LLM",
-        "Next.js",
-        "Python",
-        "React"
-      ],
-      "missing_skills": [
-        "AWS",
-        "MLOps"
-      ],
-      "rule_based_summary": "Senior React Full-stack Developer at Lemon.io, focused on AWS, LLM, MLOps, Next.js. Location: USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East).",
-      "rule_based_application_sentence": "Your Senior React Full-stack Developer role interests me because it connects directly with my work around LLM, Next.js, Python, React, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
-      "score_explanation": [
-        "The role title or description is directly aligned with AI/LLM/Data target roles.",
-        "4 of 6 extracted skills match the profile.",
-        "The location matches Bordeaux/Paris/France/Europe/remote preferences.",
-        "The offer looks more senior than the target profile.",
-        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
-        "Main missing or weaker skills: AWS, MLOps."
-      ]
-    },
-    {
-      "id": "jobicy-172133",
-      "title": "Solutions Engineer",
-      "company": "Neo4j",
+      "id": "jobicy-172492",
+      "title": "Machine Learning Engineer L3",
+      "company": "Twilio",
       "location": "USA",
       "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/172133-solutions-engineer-10",
-      "published_at": "2026-12-27",
-      "match_score": 64,
+      "url": "https://jobicy.com/jobs/172492-machine-learning-engineer-l3",
+      "published_at": "2026-12-28",
+      "match_score": 68,
       "priority": "medium",
-      "raw_description": "About Neo4j : Neo4j is the graph intelligence platform that transforms data into knowledge to power the next generation of intelligent applications and AI systems. It includes enterprise-ready knowledge graphs for accurate, explainable, and governed AI; the most comprehensive, trusted, and easy-to-deploy graph capabilities across any environment and data source; and an unmatched ecosystem trusted by 84 of the Fortune 100 and supported by the world’s largest graph community. Intelligence that works. Results that matter. Built to work everywhere and integrate with everything across every cloud for dynamic, personalized, and autonomous AI systems. We deliver quicker results, contextual knowledge, and solutions that impact customers and employees across the business. Our Vision: At Neo4j, we have always strived to help the world make sense of data. As business, society and knowledge become increasingly connected, our technology promotes innovation by helping organizations to find and understand data relationships. We created, drive and lead the graph database category, and we’re disrupting how organizations leverage their data to innovate and stay competitive. At Neo4j, our Solution Engineers are pivotal to our company’s success. As a member of our regional go-to-market team, you will partner with our sales executives, working closely with clients to showcase how the Neo4j Graph Intelligence Platform addresses their critical business needs. Neo4j Solution Engineers play a central, hands-on role as clients consider and evaluate Neo4j technology, and support customers in an advisory capacity throughout their journey to value realization. SE’s work with organizations across industries such as Financial Services, Telecommunications, Technology and Life Sciences understand the business and technical value of representing data using Neo4j graph database and analytics technology. You will grow as a thought leader in graphs and solve our customers’ high-value problems beyond traditional data solutions. What Success Looks Like: Developing and honing subject matter expertise to effectively discern and understand the true needs of our customers, present technology solutions that target those needs, and all in all, demonstrate thought leadership and the value of Neo4j through platform and use case demonstrations, solution architecting, workshops, and conferences. Meeting and exceeding regional revenue goals, as a result of helping Sales to qualify and validate opportun...",
+      "raw_description": "Who we are At Twilio , we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands. . Hiring and how we work We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions! Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings. . See yourself at Twilio Join the team as Twilio’s next Machine Learning Engineer About the job This position is needed to build foundational AI/ML capabilities and common platform tooling that power intelligent engagement experiences across Twilio. You will influence the design and evolution of our company-wide ML/AI Ops foundation, ensuring every AI capability incorporates rigorous offline and online evals to maintain exceptionally high quality. You will drive improvements to managing LLM workloads across the company, while ensuring easy and compliant access to data for AI/ML exploration and product development. This role requires a builder mindset to bridge theoretical research, production-grade experimentation, and scalable, enterprise-quality software. Responsibilities In this role, you’ll: Partner with product, UX, and technical stakeholders to analyze business problems, clarify requirements, define scope, and translate them into measurable ML problem statements. Design, implement, and maintain scalable, enterprise-grade ML solutions in production. Build reproducible ML workflows for data preparation, training, evaluation, and inference using modern orchestration and MLOps tooling. Implement monitoring and evaluation frameworks to continuously improve data quality, model performance, latency, and cost through feedback loops. Partner cross-functionally with Product, Data Science/ML, Engineering, and Security to deliver resilient, scalable, and compliant ML-powered services. Demonstrate...",
       "required_skills": [
         "AWS",
+        "Airflow",
         "Azure",
-        "Knowledge graphs",
+        "Docker",
+        "GitHub Actions",
+        "Kubernetes",
+        "LLM",
+        "LangChain",
+        "LangGraph",
+        "MLOps",
+        "PostgreSQL",
         "Python",
-        "SQL"
+        "RAG",
+        "SQL",
+        "Spark"
       ],
       "matched_skills": [
-        "Knowledge graphs",
-        "Python"
+        "Docker",
+        "GitHub Actions",
+        "LLM",
+        "LangChain",
+        "LangGraph",
+        "PostgreSQL",
+        "Python",
+        "RAG"
       ],
       "missing_skills": [
         "AWS",
+        "Airflow",
         "Azure",
-        "SQL"
+        "Kubernetes",
+        "MLOps",
+        "SQL",
+        "Spark"
       ],
-      "rule_based_summary": "Solutions Engineer at Neo4j, focused on AWS, Azure, Knowledge graphs, Python. Location: USA.",
-      "rule_based_application_sentence": "Your Solutions Engineer role interests me because it connects directly with my work around Knowledge graphs, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
+      "rule_based_summary": "Machine Learning Engineer L3 at Twilio, focused on AWS, Airflow, Azure, Docker. Location: USA.",
+      "rule_based_application_sentence": "Your Machine Learning Engineer L3 role interests me because it connects directly with my work around Docker, GitHub Actions, LLM, LangChain, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
       "score_explanation": [
         "The role title or description is directly aligned with AI/LLM/Data target roles.",
-        "2 of 5 extracted skills match the profile.",
+        "8 of 15 extracted skills match the profile.",
         "The location is less aligned with the preferred search area.",
         "The offer looks more senior than the target profile.",
         "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
-        "Main missing or weaker skills: AWS, Azure, SQL."
+        "Main missing or weaker skills: AWS, Airflow, Azure, Kubernetes, MLOps."
+      ]
+    },
+    {
+      "id": "jobicy-172490",
+      "title": "Machine Learning Engineer L2",
+      "company": "Twilio",
+      "location": "USA",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/172490-machine-learning-engineer-l2",
+      "published_at": "2026-12-28",
+      "match_score": 67,
+      "priority": "medium",
+      "raw_description": "Who we are At Twilio , we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands. . Hiring and how we work We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions! Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings. . See yourself at Twilio Join the team as Twilio’s next Machine Learning Engineer. About the job This position is needed to build foundational AI/ML capabilities and common platform tooling that power intelligent engagement experiences across Twilio. You will influence the design and evolution of our company-wide ML/AI Ops foundation, ensuring every AI capability incorporates rigorous offline and online evals to maintain exceptionally high quality. You will drive improvements to managing LLM workloads across the company, while ensuring easy and compliant access to data for AI/ML exploration and product development. This role requires a builder mindset to bridge theoretical research, production-grade experimentation, and scalable, enterprise-quality software. Responsibilities In this role, you’ll: Partner with product, UX, and technical stakeholders to analyze business problems, clarify requirements, define scope, and translate them into measurable ML problem statements. Design, implement, and maintain scalable, enterprise-grade ML solutions in production. Build reproducible ML workflows for data preparation, training, evaluation, and inference using modern orchestration and MLOps tooling. Implement monitoring and evaluation frameworks to continuously improve data quality, model performance, latency, and cost through feedback loops. Partner cross-functionally with Product, Data Science/ML, Engineering, and Security to deliver resilient, scalable, and compliant ML-powered services. Demonstrate...",
+      "required_skills": [
+        "AWS",
+        "Airflow",
+        "Azure",
+        "Docker",
+        "GitHub Actions",
+        "Kubernetes",
+        "LLM",
+        "LangChain",
+        "LangGraph",
+        "MLOps",
+        "Python",
+        "RAG",
+        "SQL",
+        "Spark"
+      ],
+      "matched_skills": [
+        "Docker",
+        "GitHub Actions",
+        "LLM",
+        "LangChain",
+        "LangGraph",
+        "Python",
+        "RAG"
+      ],
+      "missing_skills": [
+        "AWS",
+        "Airflow",
+        "Azure",
+        "Kubernetes",
+        "MLOps",
+        "SQL",
+        "Spark"
+      ],
+      "rule_based_summary": "Machine Learning Engineer L2 at Twilio, focused on AWS, Airflow, Azure, Docker. Location: USA.",
+      "rule_based_application_sentence": "Your Machine Learning Engineer L2 role interests me because it connects directly with my work around Docker, GitHub Actions, LLM, LangChain, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
+      "score_explanation": [
+        "The role title or description is directly aligned with AI/LLM/Data target roles.",
+        "7 of 14 extracted skills match the profile.",
+        "The location is less aligned with the preferred search area.",
+        "The offer looks more senior than the target profile.",
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
+        "Main missing or weaker skills: AWS, Airflow, Azure, Kubernetes, MLOps."
       ]
     },
     {
@@ -194,74 +230,105 @@
       ]
     },
     {
-      "id": "jobicy-172101",
-      "title": "Database Developer",
-      "company": "Oddball",
-      "location": "USA",
+      "id": "jobicy-172163",
+      "title": "Staff Software Engineer - Revenue Intelligence",
+      "company": "Cloudbeds",
+      "location": "Europe",
       "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/172101-database-developer",
+      "url": "https://jobicy.com/jobs/172163-staff-software-engineer-revenue-intelligence-2",
       "published_at": "2026-12-27",
-      "match_score": 47,
-      "priority": "low",
-      "raw_description": "Oddball believes that the best products are built when companies understand and value the things they are working on. We value learning and growth and the ability to make a big impact at a small company. We believe that we can make big changes happen and improve the daily lives of millions of people by bringing quality software to the federal space. We're looking for a Database Developer to build and optimize the data solutions behind enterprise intelligence for DHA. You'll work with engineers, analysts, and platform teams to deliver trusted healthcare data across a complex federal ecosystem. What You’ll Be Doing Designs, builds, and maintains data warehouse and operational data store structures Develops ETL workflows to ingest and transform data across modern and legacy systems Tunes database performance through indexing , query optimization, and monitoring Validates schemas and supports integration across disparate systems, formats, and cloud platforms Works with analysts, product owners, and stakeholders to refine requirements, then builds the data solution to meet them Documents data models, pipelines, and integrations so other teams can use and maintain them What you’ll bring: Experience building databases, data warehouses, or ETL pipelines in enterprise environments Strong SQL skills, including complex query writing and performance tuning Experience with data modeling and schema design Hands-on experience with platforms like SQL Server , Oracle , PostgreSQL , Iceberg , or Trino Python for data processing and automation Experience integrating data across disparate systems and formats Exposure to healthcare data standards like OMOP , HL7 , or FHIR is a plus Experience supporting DHA or other federal health programs is preferred Familiarity with AI-assisted development tools ( Claude Code , Cursor , Copilot ) is a plus Thrives in a remote, collaborative Agile environment and genuinely enjoys working closely with a cross-functional team Communicates clearly and openly, whether it's explaining requirements to stakeholders or writing technical documentation Performs other related duties as assigned. Requirements: Applicants must be authorized to work in the United States. In alignment with federal contract requirements, certain roles may also require U.S. citizenship and the ability to obtain and maintain a federal background investigation and/or a security clearance. Education: Bachelor’s Degree Benefits: Fully remote Tech & Education Stipend Comprehen...",
+      "match_score": 51,
+      "priority": "medium",
+      "raw_description": "What Makes Cloudbeds Unique At Cloudbeds , we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform operations and uplevel their commercial strategy through a unified platform that integrates with hundreds of partners. And we do it with a completely remote team. Imagine working alongside global innovators to build AI-powered solutions that solve hoteliers' biggest challenges. Since our founding in 2012, we've continually been recognized for excellence, most recently earning top honors at the 2026 HotelTechAwards for Best Hotel Management Software and landing on Deloitte's Technology Fast 500 again, but we're just getting started. Location: Remote (Europe) What Makes Us Unique: At Cloudbeds, we're not just building software, we’re transforming hospitality. Our intelligently designed platform powers properties across 150 countries, processing billions in bookings annually. From independent properties to hotel groups, we help hoteliers transform operations and uplevel their commercial strategy through a unified platform that integrates with hundreds of partners. And we do it with a completely remote team. Imagine working alongside global innovators to build AI-powered solutions that solve hoteliers' biggest challenges. Since our founding in 2012, we've become the World's Best Hotel PMS Solutions Provider and landed on Deloitte's Technology Fast 500 again in 2024 – but we're just getting started. How You'll Make an Impact: As a Staff Software Engineer in Revenue Intelligence, you will shape the technical direction of systems that help hospitality businesses understand demand, identify revenue opportunities, and make better pricing and commercial decisions. You will work across customer-facing applications, backend services, data pipelines, analytical stores, recommendation workflows, and cloud infrastructure. This is a hands-on leadership role: you will solve complex engineering problems directly while establishing architecture, improving reliability and security, reducing systemic technical debt, and aligning multiple teams around durable technical decisions. Your impact will extend beyond individual features to the quality, scalability, operability, and long-term evolution of the Revenue Intelligence platform. Our Revenue Intelligence Team: The Revenue Intelligence team builds produ...",
       "required_skills": [
+        "AWS",
+        "Airflow",
+        "GitHub Actions",
+        "Kubernetes",
         "PostgreSQL",
         "Python",
-        "SQL"
+        "Terraform"
       ],
       "matched_skills": [
+        "GitHub Actions",
         "PostgreSQL",
         "Python"
       ],
       "missing_skills": [
-        "SQL"
+        "AWS",
+        "Airflow",
+        "Kubernetes",
+        "Terraform"
       ],
-      "rule_based_summary": "Database Developer at Oddball, focused on PostgreSQL, Python, SQL. Location: USA.",
-      "rule_based_application_sentence": "Your Database Developer role interests me because it connects directly with my work around PostgreSQL, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen SQL.",
+      "rule_based_summary": "Staff Software Engineer - Revenue Intelligence at Cloudbeds, focused on AWS, Airflow, GitHub Actions, Kubernetes. Location: Europe.",
+      "rule_based_application_sentence": "Your Staff Software Engineer - Revenue Intelligence role interests me because it connects directly with my work around GitHub Actions, PostgreSQL, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
       "score_explanation": [
         "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "2 of 3 extracted skills match the profile.",
-        "The location is less aligned with the preferred search area.",
-        "The seniority is not explicit, so the project treats it as moderately compatible.",
-        "Main missing or weaker skills: SQL."
+        "3 of 7 extracted skills match the profile.",
+        "The location matches Bordeaux/Paris/France/Europe/remote preferences.",
+        "The offer looks more senior than the target profile.",
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
+        "Main missing or weaker skills: AWS, Airflow, Kubernetes, Terraform."
       ]
     },
     {
-      "id": "jobicy-172131",
-      "title": "Sr. Site Reliability Engineer",
-      "company": "Serve Robotics",
-      "location": "Canada,  USA",
+      "id": "jobicy-172493",
+      "title": "Manager, Software Engineering",
+      "company": "Twilio",
+      "location": "USA",
       "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/172131-sr-site-reliability-engineer-2",
-      "published_at": "2026-12-27",
-      "match_score": 40,
+      "url": "https://jobicy.com/jobs/172493-manager-software-engineering-3",
+      "published_at": "2026-12-28",
+      "match_score": 43,
       "priority": "low",
-      "raw_description": "At Serve Robotics , we’re reimagining how things move in cities. Our personable sidewalk robot is our vision for the future. It’s designed to take deliveries away from congested streets, make deliveries available to more people, and benefit local businesses. The Serve fleet has been delighting merchants, customers, and pedestrians along the way in Los Angeles, Miami, Dallas, Atlanta and Chicago while doing commercial deliveries. We’re looking for talented individuals who will grow robotic deliveries from surprising novelty to efficient ubiquity. Who We Are We are tech industry veterans in software, hardware, and design who are pooling our skills to build the future we want to live in. We are solving real-world problems leveraging robotics, machine learning and computer vision, among other disciplines, with a mindful eye towards the end-to-end user experience. Our team is agile, diverse, and driven. We believe that the best way to solve complicated dynamic problems is collaboratively and respectfully. As a Senior Site Reliability Engineer, you will contribute to the reliability of the robots, services, infrastructure, and fleet-support systems the SRE team supports. Working within shared team priorities, you will own defined projects and operational responsibilities from planning through delivery, and collaborate with software, robotics, infrastructure, and operations partners to improve system health and recovery. You will also work with our Reliability Operations (RelOps) team on practical handoffs and operational feedback. Responsibilities Identify recurring failure patterns and operational risks. Independently investigate reliability issues and deliver scoped improvements aligned with shared SRE priorities. Own defined projects from technical design and documentation through implementation, deployment, and ongoing operational support. Contribute to fleet reliability triage and post-incident reviews by documenting findings, prioritizing recurring issues, completing assigned corrective actions, and using available data to assess improvement within your area. Maintain and improve supported cloud and platform systems using GCP, Kubernetes, Infrastructure as Code (IaC), and deployment tooling. Improve production readiness through safer deployments, recovery planning, capacity management, and infrastructure standardization; support disaster recovery, security, and compliance work with partner teams. Implement and improve service-health indicators, dashboar...",
+      "raw_description": "Who we are At Twilio , we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands. . Hiring and how we work We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions! Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings. . See yourself at Twilio Join the team as Twilio’s next Engineering Manager on our Data Platform team About the job We are looking for a talented and experienced Engineering Manager to join our Data Platform team. In this role, you will play a crucial part in designing, building, and optimizing our platform to support a wide range of data-driven initiatives to power Twilio data lakes. You will work closely with cross-functional teams to understand business requirements, lead the development and delivery of data solutions and infrastructure for our Data Platform. You will guide the team in designing, operating and maintaining complex distributed systems, ensuring reliability and performance. The ideal candidate will have deep expertise in data systems, strong technical and leadership skills, and a proven track record of delivering complex data projects at scale. Responsibilities In this role, you’ll: Own and deliver robust infrastructure and scalable frameworks to support data ingestion, processing, and analysis. Ensure data quality, integrity, and security throughout the data lifecycle, adhering to industry best practices and compliance standards. Collaborate closely with cross-functional teams to understand business requirements and translate them into scalable and efficient technical solutions. Champion team growth and success, prioritizing mentorship and individual development. Guide technical decisions, articulating trade-offs between cost, performance, and reliability. Advocate for agil...",
       "required_skills": [
-        "Computer vision",
-        "Kubernetes",
+        "AWS",
+        "LLM",
         "Python",
-        "SQL",
-        "Terraform"
+        "Spark"
       ],
       "matched_skills": [
-        "Computer vision",
+        "LLM",
         "Python"
       ],
       "missing_skills": [
-        "Kubernetes",
-        "SQL",
-        "Terraform"
+        "AWS",
+        "Spark"
       ],
-      "rule_based_summary": "Sr. Site Reliability Engineer at Serve Robotics, focused on Computer vision, Kubernetes, Python, SQL. Location: Canada,  USA.",
-      "rule_based_application_sentence": "Your Sr. Site Reliability Engineer role interests me because it connects directly with my work around Computer vision, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen Kubernetes.",
+      "rule_based_summary": "Manager, Software Engineering at Twilio, focused on AWS, LLM, Python, Spark. Location: USA.",
+      "rule_based_application_sentence": "Your Manager, Software Engineering role interests me because it connects directly with my work around LLM, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
       "score_explanation": [
         "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "2 of 5 extracted skills match the profile.",
+        "2 of 4 extracted skills match the profile.",
         "The location is less aligned with the preferred search area.",
         "The offer looks more senior than the target profile.",
         "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
-        "Main missing or weaker skills: Kubernetes, SQL, Terraform."
+        "Main missing or weaker skills: AWS, Spark."
+      ]
+    },
+    {
+      "id": "remotive-1680495",
+      "title": "Remote Office Assistant",
+      "company": "Coalition Technologies ",
+      "location": "Worldwide",
+      "source": "Remotive",
+      "url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
+      "published_at": "2026-12-11",
+      "match_score": 40,
+      "priority": "low",
+      "raw_description": "Coalition Technologies is seeking a reliable, detail-oriented, and highly organized Remote Office Assistant to support administrative, bookkeeping, billing, reporting, data entry, and internal operations tasks. This role is ideal for someone with strong communication skills, discretion, attention to detail, and a willingness to learn and grow within a fast-paced remote work environment. As an Office Assistant, you will help support daily administrative operations, assist with entry-level bookkeeping, organize client documents, support internal reporting, and help maintain accurate company records. This position offers strong growth potential for the right candidate, including opportunities for advancement within the Accounting team or other departments. We are looking for talented and diligent candidates who perform well on our skills assessments. Strong skills test performance may be considered even if a candidate does not meet every preferred experience or educational background requirement. Why Join Coalition Technologies? Coalition Technologies is committed to delivering high-quality work for our clients while providing our team with a fun, thriving, innovative, and growth-focused work environment. We offer: 100% remote work with a company that has supported remote team members for more than a decade Competitive profit-sharing bonus plan, with up to 50% of company profits paid to full-time employees each month Competitive Paid Time Off plan that supports work-life balance Subsidized gym memberships Medical, dental, vision, and life insurance packages for eligible US-based team members International Health Insurance Reimbursement Program for eligible international team members Device upgrade and learning reimbursement programs Career development plans with clearly defined goals and rewards Additional job-specific incentives and bonuses Office Assistant Responsibilities As an Office Assistant, your duties will include: Answering phones and emails Completing entry-level bookkeeping tasks, including recording expenses, organizing receipts, and maintaining transaction records Resolving billing issues with clients and internal team members Providing account access, usage reports, data analysis, and other ad hoc support for team members Supporting quality assurance checks for internal and client-facing reports Organizing new client contracts, creating invoices, and processing client payments Contributing to internal database maintenance, upkeep, and data e...",
+      "required_skills": [],
+      "matched_skills": [],
+      "missing_skills": [],
+      "rule_based_summary": "Remote Office Assistant at Coalition Technologies , focused on AI/data skills. Location: Worldwide.",
+      "rule_based_application_sentence": "Your Remote Office Assistant role interests me because it connects directly with my work around AI engineering, especially applied AI systems that move from prototype to usable product.",
+      "score_explanation": [
+        "The role is adjacent to the target profile but not a direct AI Engineer match.",
+        "0 of 0 extracted skills match the profile.",
+        "The location is less aligned with the preferred search area.",
+        "The offer looks more senior than the target profile.",
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
       ]
     },
     {
