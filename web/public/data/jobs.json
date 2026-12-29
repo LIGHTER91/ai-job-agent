@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T16:27:08Z",
+  "generated_at": "2026-12-29T14:55:32Z",
   "search_agent": {
     "queries": [
       "AI Engineer",
@@ -74,117 +74,33 @@
   },
   "jobs": [
     {
-      "id": "jobicy-172492",
-      "title": "Machine Learning Engineer L3",
-      "company": "Twilio",
-      "location": "USA",
+      "id": "jobicy-173103",
+      "title": "Senior Application Security Engineer",
+      "company": "RevenueCat",
+      "location": "EMEA,  LATAM,  Canada,  USA",
       "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/172492-machine-learning-engineer-l3",
-      "published_at": "2026-12-28",
-      "match_score": 68,
+      "url": "https://jobicy.com/jobs/173103-senior-application-security-engineer",
+      "published_at": "2026-12-29",
+      "match_score": 58,
       "priority": "medium",
-      "raw_description": "Who we are At Twilio , we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands. . Hiring and how we work We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions! Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings. . See yourself at Twilio Join the team as Twilio’s next Machine Learning Engineer About the job This position is needed to build foundational AI/ML capabilities and common platform tooling that power intelligent engagement experiences across Twilio. You will influence the design and evolution of our company-wide ML/AI Ops foundation, ensuring every AI capability incorporates rigorous offline and online evals to maintain exceptionally high quality. You will drive improvements to managing LLM workloads across the company, while ensuring easy and compliant access to data for AI/ML exploration and product development. This role requires a builder mindset to bridge theoretical research, production-grade experimentation, and scalable, enterprise-quality software. Responsibilities In this role, you’ll: Partner with product, UX, and technical stakeholders to analyze business problems, clarify requirements, define scope, and translate them into measurable ML problem statements. Design, implement, and maintain scalable, enterprise-grade ML solutions in production. Build reproducible ML workflows for data preparation, training, evaluation, and inference using modern orchestration and MLOps tooling. Implement monitoring and evaluation frameworks to continuously improve data quality, model performance, latency, and cost through feedback loops. Partner cross-functionally with Product, Data Science/ML, Engineering, and Security to deliver resilient, scalable, and compliant ML-powered services. Demonstrate...",
+      "raw_description": "RevenueCat gives app businesses the infrastructure and tools to build, run, and improve their monetization. Since graduating from YC's S18 batch, we've grown into the default monetization platform for mobile. We're in 50%+ of newly shipped subscription apps, we process $18B+ in annual purchase volume, and we help everyone from a solo developer to the OpenAI mobile team understand and grow their revenue. We're a remote-first team of 180+ people across 30+ countries, guided by values we actually practice: Customer Obsession, Always Be Shipping, Own It, and Balance. This isn't the right fit for everyone. The systems you’ll build here manage billions of dollars and touch hundreds of millions of end users, and we don’t take that lightly. You'll be expected to work hard and hold a high bar for what you ship, alongside some of the sharpest, most driven people you've worked with. If that sounds energizing rather than exhausting, keep reading. The role: We are looking for a Senior, proactive Application Security Engineer to work closely with engineering teams, PMs and external parties to ensure that RevenueCat's products are secure. RevenueCat has a fast-shipping culture. Your mission is to help to keep security at that speed, invest in automatic tooling to prevent certain kinds of security issues, identify common patterns and create frameworks that make building secure applications the default, so frictionless that adoption is natural and enthusiastic. Our product is used extensively in top-tier apps, and is used to gate access to paid features. As such it needs to implement novel methods to prevent tampering and keep security high. Other responsibilities will be: Participate in security code and system reviews, threat modeling and risk assessments. Support the Bug Bounty program, helping teams on triaging, prioritizing and fixing issues, learning the common issues and using that information to improve the foundations. Collaborate closely with infra security to level up our security posture. About you: You have 5+ years in Application Security, including: deep understanding of common security flaws and ways to address them, both in web and mobile app environments. experience with common security tools and services, like SAST tools, proxies, etc. experience identifying security issues through code review. You love building frameworks and automation: You see that the best way to ensure that security and best practices are followed is to make something so easy and...",
       "required_skills": [
-        "AWS",
-        "Airflow",
-        "Azure",
-        "Docker",
-        "GitHub Actions",
-        "Kubernetes",
-        "LLM",
-        "LangChain",
-        "LangGraph",
-        "MLOps",
-        "PostgreSQL",
-        "Python",
-        "RAG",
-        "SQL",
-        "Spark"
+        "OpenAI",
+        "Python"
       ],
       "matched_skills": [
-        "Docker",
-        "GitHub Actions",
-        "LLM",
-        "LangChain",
-        "LangGraph",
-        "PostgreSQL",
-        "Python",
-        "RAG"
+        "OpenAI",
+        "Python"
       ],
-      "missing_skills": [
-        "AWS",
-        "Airflow",
-        "Azure",
-        "Kubernetes",
-        "MLOps",
-        "SQL",
-        "Spark"
-      ],
-      "rule_based_summary": "Machine Learning Engineer L3 at Twilio, focused on AWS, Airflow, Azure, Docker. Location: USA.",
-      "rule_based_application_sentence": "Your Machine Learning Engineer L3 role interests me because it connects directly with my work around Docker, GitHub Actions, LLM, LangChain, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
+      "missing_skills": [],
+      "rule_based_summary": "Senior Application Security Engineer at RevenueCat, focused on OpenAI, Python. Location: EMEA,  LATAM,  Canada,  USA.",
+      "rule_based_application_sentence": "Your Senior Application Security Engineer role interests me because it connects directly with my work around OpenAI, Python, especially applied AI systems that move from prototype to usable product.",
       "score_explanation": [
-        "The role title or description is directly aligned with AI/LLM/Data target roles.",
-        "8 of 15 extracted skills match the profile.",
+        "The role is adjacent to the target profile but not a direct AI Engineer match.",
+        "2 of 2 extracted skills match the profile.",
         "The location is less aligned with the preferred search area.",
         "The offer looks more senior than the target profile.",
-        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
-        "Main missing or weaker skills: AWS, Airflow, Azure, Kubernetes, MLOps."
-      ]
-    },
-    {
-      "id": "jobicy-172490",
-      "title": "Machine Learning Engineer L2",
-      "company": "Twilio",
-      "location": "USA",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/172490-machine-learning-engineer-l2",
-      "published_at": "2026-12-28",
-      "match_score": 67,
-      "priority": "medium",
-      "raw_description": "Who we are At Twilio , we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands. . Hiring and how we work We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions! Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings. . See yourself at Twilio Join the team as Twilio’s next Machine Learning Engineer. About the job This position is needed to build foundational AI/ML capabilities and common platform tooling that power intelligent engagement experiences across Twilio. You will influence the design and evolution of our company-wide ML/AI Ops foundation, ensuring every AI capability incorporates rigorous offline and online evals to maintain exceptionally high quality. You will drive improvements to managing LLM workloads across the company, while ensuring easy and compliant access to data for AI/ML exploration and product development. This role requires a builder mindset to bridge theoretical research, production-grade experimentation, and scalable, enterprise-quality software. Responsibilities In this role, you’ll: Partner with product, UX, and technical stakeholders to analyze business problems, clarify requirements, define scope, and translate them into measurable ML problem statements. Design, implement, and maintain scalable, enterprise-grade ML solutions in production. Build reproducible ML workflows for data preparation, training, evaluation, and inference using modern orchestration and MLOps tooling. Implement monitoring and evaluation frameworks to continuously improve data quality, model performance, latency, and cost through feedback loops. Partner cross-functionally with Product, Data Science/ML, Engineering, and Security to deliver resilient, scalable, and compliant ML-powered services. Demonstrate...",
-      "required_skills": [
-        "AWS",
-        "Airflow",
-        "Azure",
-        "Docker",
-        "GitHub Actions",
-        "Kubernetes",
-        "LLM",
-        "LangChain",
-        "LangGraph",
-        "MLOps",
-        "Python",
-        "RAG",
-        "SQL",
-        "Spark"
-      ],
-      "matched_skills": [
-        "Docker",
-        "GitHub Actions",
-        "LLM",
-        "LangChain",
-        "LangGraph",
-        "Python",
-        "RAG"
-      ],
-      "missing_skills": [
-        "AWS",
-        "Airflow",
-        "Azure",
-        "Kubernetes",
-        "MLOps",
-        "SQL",
-        "Spark"
-      ],
-      "rule_based_summary": "Machine Learning Engineer L2 at Twilio, focused on AWS, Airflow, Azure, Docker. Location: USA.",
-      "rule_based_application_sentence": "Your Machine Learning Engineer L2 role interests me because it connects directly with my work around Docker, GitHub Actions, LLM, LangChain, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
-      "score_explanation": [
-        "The role title or description is directly aligned with AI/LLM/Data target roles.",
-        "7 of 14 extracted skills match the profile.",
-        "The location is less aligned with the preferred search area.",
-        "The offer looks more senior than the target profile.",
-        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
-        "Main missing or weaker skills: AWS, Airflow, Azure, Kubernetes, MLOps."
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
       ]
     },
     {
@@ -272,39 +188,75 @@
       ]
     },
     {
-      "id": "jobicy-172493",
-      "title": "Manager, Software Engineering",
-      "company": "Twilio",
-      "location": "USA",
+      "id": "jobicy-173095",
+      "title": "Senior AI Infrastructure Systems Engineer (R&D / GPU / AI)",
+      "company": "Nebius",
+      "location": "Europe",
       "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/172493-manager-software-engineering-3",
-      "published_at": "2026-12-28",
-      "match_score": 43,
+      "url": "https://jobicy.com/jobs/173095-senior-ai-infrastructure-systems-engineer-r-d-gpu-ai-2",
+      "published_at": "2026-12-29",
+      "match_score": 50,
+      "priority": "medium",
+      "raw_description": "About Nebius : Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI. Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&D. The role: The role involves forming technical hypotheses, designing targeted tests, analyzing system logs and low-level hardware data, and distinguishing between GPU, host, firmware, interconnect, thermal, and physical hardware failures. It requires strong ownership, curiosity, and the ability to turn ambiguous problems into evidence-based conclusions and repeatable troubleshooting procedures. This is a senior systems engineering role focused on diagnosing and resolving complex hardware and platform failures in high-performance AI infrastructure. This engineer will work across Linux, GPU servers, PCIe, firmware, power, and cooling to determine the true root cause of issues that may not have an existing troubleshooting procedure. What skills we expect you to have: Minimum 5 years of hands-on systems engineering experience across Linux, server hardware, firmware, PCIe, and GPU or high-performance computing platforms. Extensive Linux experience, particularly using Linux as an environment for hardware debugging, system-level troubleshooting, and platform investigation. Knowledge of the Linux kernel and experience with kernel-level debugging or troubleshooting. Strong knowledge of modern server architecture, particularly in high-performance, GPU-based environments. Strong knowledge of NVIDIA GPU platforms and diagnostic tooling, including nvidia-smi, XID and SXID analysis, GSP and driver behaviour, NVLink, NVSwitch, Fabric Manager, DCGM diagnostics, and NCCL testing Deep knowledge of PCIe, including topology, enumeration, root complexes, endpoints, switches, bridges, retimers, link speed and width, AER and DPC errors, completion timeouts, and link failures. Candidates should understand how protocol-level errors can rel...",
+      "required_skills": [],
+      "matched_skills": [],
+      "missing_skills": [],
+      "rule_based_summary": "Senior AI Infrastructure Systems Engineer (R&D / GPU / AI) at Nebius, focused on AI/data skills. Location: Europe.",
+      "rule_based_application_sentence": "Your Senior AI Infrastructure Systems Engineer (R&D / GPU / AI) role interests me because it connects directly with my work around AI engineering, especially applied AI systems that move from prototype to usable product.",
+      "score_explanation": [
+        "The role is adjacent to the target profile but not a direct AI Engineer match.",
+        "0 of 0 extracted skills match the profile.",
+        "The location matches Bordeaux/Paris/France/Europe/remote preferences.",
+        "The offer looks more senior than the target profile.",
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal."
+      ]
+    },
+    {
+      "id": "jobicy-173099",
+      "title": "Staff Data Engineer",
+      "company": "Twilio",
+      "location": "Ireland",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/173099-staff-data-engineer",
+      "published_at": "2026-12-29",
+      "match_score": 46,
       "priority": "low",
-      "raw_description": "Who we are At Twilio , we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands. . Hiring and how we work We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions! Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings. . See yourself at Twilio Join the team as Twilio’s next Engineering Manager on our Data Platform team About the job We are looking for a talented and experienced Engineering Manager to join our Data Platform team. In this role, you will play a crucial part in designing, building, and optimizing our platform to support a wide range of data-driven initiatives to power Twilio data lakes. You will work closely with cross-functional teams to understand business requirements, lead the development and delivery of data solutions and infrastructure for our Data Platform. You will guide the team in designing, operating and maintaining complex distributed systems, ensuring reliability and performance. The ideal candidate will have deep expertise in data systems, strong technical and leadership skills, and a proven track record of delivering complex data projects at scale. Responsibilities In this role, you’ll: Own and deliver robust infrastructure and scalable frameworks to support data ingestion, processing, and analysis. Ensure data quality, integrity, and security throughout the data lifecycle, adhering to industry best practices and compliance standards. Collaborate closely with cross-functional teams to understand business requirements and translate them into scalable and efficient technical solutions. Champion team growth and success, prioritizing mentorship and individual development. Guide technical decisions, articulating trade-offs between cost, performance, and reliability. Advocate for agil...",
+      "raw_description": "Who we are At Twilio , we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands. . Hiring and how we work We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions! Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings. . See yourself at Twilio Join the team as Twilio’s next Staff Data Engineer. About the job This position is needed to design, build, and optimize Twilio's next-generation unified data platforms and services to power strategic, data-driven business decisions. As a senior technical leader on our Enterprise Data Engineering team, you will drive a massive, highly visible transformation to unify disparate data lakes into a single, high-performance platform. By combining classic dimensional modeling with cutting-edge AI, you will accelerate data delivery at an immense scale. This is your chance to solve complex architectural challenges, mentor rising talent, and directly influence Twilio’s strategic direction. Responsibilities In this role, you’ll: Architect and scale high-performance data platforms to unify acquired data lakes, improving delivery speed by leveraging AI-driven workflows. Design robust ETL pipelines and data integration frameworks using Spark, dbt, and AWS to support rapidly growing enterprise data needs. Establish rigorous data modeling standards (Dimensional, Medallion) and implement full-stack observability to ensure data trust. Mentor peer engineers, promoting technical excellence and living our We > Me value through active collaboration with architects and product teams. Qualifications Twilio values diverse experiences from all kinds of industries, and we encourage everyone who meets the required qualifications to apply. If your career is just starting or hasn't followed a tra...",
       "required_skills": [
         "AWS",
+        "Docker",
+        "GitHub Actions",
+        "Kubernetes",
         "LLM",
+        "LangChain",
+        "PostgreSQL",
         "Python",
+        "SQL",
         "Spark"
       ],
       "matched_skills": [
+        "Docker",
+        "GitHub Actions",
         "LLM",
+        "LangChain",
+        "PostgreSQL",
         "Python"
       ],
       "missing_skills": [
         "AWS",
+        "Kubernetes",
+        "SQL",
         "Spark"
       ],
-      "rule_based_summary": "Manager, Software Engineering at Twilio, focused on AWS, LLM, Python, Spark. Location: USA.",
-      "rule_based_application_sentence": "Your Manager, Software Engineering role interests me because it connects directly with my work around LLM, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
+      "rule_based_summary": "Staff Data Engineer at Twilio, focused on AWS, Docker, GitHub Actions, Kubernetes. Location: Ireland.",
+      "rule_based_application_sentence": "Your Staff Data Engineer role interests me because it connects directly with my work around Docker, GitHub Actions, LLM, LangChain, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
       "score_explanation": [
         "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "2 of 4 extracted skills match the profile.",
+        "6 of 10 extracted skills match the profile.",
         "The location is less aligned with the preferred search area.",
         "The offer looks more senior than the target profile.",
         "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
-        "Main missing or weaker skills: AWS, Spark."
+        "Main missing or weaker skills: AWS, Kubernetes, SQL, Spark."
       ]
     },
     {
