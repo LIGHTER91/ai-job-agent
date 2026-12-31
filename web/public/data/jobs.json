@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T14:10:47Z",
+  "generated_at": "2026-12-31T14:23:40Z",
   "search_agent": {
     "queries": [
       "AI Engineer",
@@ -14,7 +14,7 @@
     ],
     "source_counts": {
       "Remotive": 3,
-      "Jobicy": 4
+      "Jobicy": 6
     },
     "fallback_used": false,
     "enabled_sources": [
@@ -73,6 +73,98 @@
     ]
   },
   "jobs": [
+    {
+      "id": "jobicy-173605",
+      "title": "Lead Data Scientist",
+      "company": "ParetoHealth",
+      "location": "USA",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/173605-lead-data-scientist",
+      "published_at": "2026-12-30",
+      "match_score": 70,
+      "priority": "medium",
+      "raw_description": "About ParetoHealth ParetoHealth is redefining the way employers fund healthcare. As the largest and fastest-growing benefits captive in the United States, we help thousands of small and midsize employers take control of healthcare costs through a smarter, more sustainable model. Our mission is simple: give small and midsize employers the scale and protection they need to eliminate volatility and lower healthcare costs. By combining data-driven insights, innovative risk management, and the collective purchasing power of our community, we enable employers to reduce volatility, improve long-term outcomes, and reinvest savings into their businesses and their people. Headquartered in Philadelphia, ParetoHealth is growing rapidly and transforming one of the country's largest industries. Our success is fueled by talented people who are united by our four core values: Fire in the Belly, For the Greater Good, See the Field, and Get It Done Right. These values shape how we innovate, collaborate, make decisions, and deliver exceptional results for our clients and one another. If you're energized by solving complex challenges, thrive in a high-growth environment, and want to help reshape the future of healthcare, we'd love to meet you. Please note that ParetoHealth does not provide employment visa sponsorship for this position. Candidates must be authorized to work in the United States without sponsorship both now or in the future. Position Summary: The Lead Data Scientist will independently lead applied AI and data science workstreams, spanning predictive models, large language models (LLMs) and AI agents, that turn complex healthcare and underwriting data into measurable improvements in risk selection, pricing accuracy, operational efficiency and the underwriting experience. The role will personally lead work from problem framing, target definition, feature engineering, and model development through rigorous validation, production deployment, monitoring, and business-impact measurement. Reporting to the VP of Data and Science, the Lead Data Scientist will operate with broad autonomy, manage workstream plans and risks, and bring major methodological, governance, or cross-platform decisions to leadership when a decision has broader business impact. In addition to delivering models, the Lead Data Scientist will help build internal AI products and contribute improvements to shared practices for temporal validation, explainability, responsible AI and data use, model g...",
+      "required_skills": [
+        "AWS",
+        "GitHub Actions",
+        "LLM",
+        "MLOps",
+        "Prompt engineering",
+        "Python",
+        "RAG",
+        "SQL",
+        "Spark",
+        "Vector search"
+      ],
+      "matched_skills": [
+        "GitHub Actions",
+        "LLM",
+        "Prompt engineering",
+        "Python",
+        "RAG",
+        "Vector search"
+      ],
+      "missing_skills": [
+        "AWS",
+        "MLOps",
+        "SQL",
+        "Spark"
+      ],
+      "rule_based_summary": "Lead Data Scientist at ParetoHealth, focused on AWS, GitHub Actions, LLM, MLOps. Location: USA.",
+      "rule_based_application_sentence": "Your Lead Data Scientist role interests me because it connects directly with my work around GitHub Actions, LLM, Prompt engineering, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
+      "score_explanation": [
+        "The role title or description is directly aligned with AI/LLM/Data target roles.",
+        "6 of 10 extracted skills match the profile.",
+        "The location is less aligned with the preferred search area.",
+        "The offer looks more senior than the target profile.",
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
+        "Main missing or weaker skills: AWS, MLOps, SQL, Spark."
+      ]
+    },
+    {
+      "id": "jobicy-173807",
+      "title": "Staff Software Engineer, AI – Post-Training, Inference & Full-Stack (Model Efficiency, XTM One)",
+      "company": "Filigran",
+      "location": "France",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/173807-staff-software-engineer-ai-post-training-inference-full-stack-model-efficiency-xtm-one",
+      "published_at": "2026-12-31",
+      "match_score": 60,
+      "priority": "medium",
+      "raw_description": "🌀 The Company Founded in 2022, Filigran is a global cybersecurity company on a mission to empower defense teams to be proactive through open-source solutions that uncover threats and drive action. Filigran stands out in the cybersecurity ecosystem through its open-source, AI-powered and threat-informed approach to Continuous Threat Exposure Management (CTEM). Our eXtended Threat Management (XTM) platform brings together threat intelligence, exposure validation and cyber risk reduction, enabling organizations to better understand their threat landscape and take action. At the heart of Filigran is our open-source approach. Our vision is to unite defenders into a global community to make security more open, resilient and collaborative. As Filigran continues to scale globally, we are building the organization, infrastructure and capabilities needed for our next stage of growth. How we scale matters just as much as how fast we scale: our CORE values: Cohesion, Openness, Responsibility and Equity shape how we work together, make decisions and build for the future. 🎯 The Role We’re looking for a Staff Software Engineer to join the Models Efficiency vertical of XTM One and help us build fast, cost-efficient, specialized models that turn unstructured threat data into structured intelligence for Continuous Threat Exposure Management (CTEM). You’ll work alongside the engineering and product teams on post-training models (transformers and other architectures) for STIX 2.1 extraction, serving them efficiently, and bringing them to life in XTM One through full-stack features. As a Staff Engineer, you’ll be a technical reference for the team, helping guide design choices and raising the bar so we ship high-quality work, together, faster. 💼 Your Responsibilities Contribute to post-training models across architectures (transformers, state-space/hybrid, MoE, encoder models…) using SFT, LoRA/QLoRA, DPO, and distillation, with a focus on extracting STIX 2.1 objects and relationships from unstructured reports Help design and optimize, with the team, the inference stack (vLLM, TGI, TensorRT-LLM, llama.cpp/ONNX) to improve latency, throughput, and cost through quantization, batching, speculative decoding, and caching Help build evaluation frameworks for extraction quality (per-object precision/recall, schema validity, hallucination rate) and integrate them into the team’s CI/CD Partner with threat intel experts on data pipelines: CTI dataset curation, synthetic data generatio...",
+      "required_skills": [
+        "Docker",
+        "Entity extraction",
+        "GitHub Actions",
+        "Kubernetes",
+        "LLM",
+        "MLOps",
+        "Python",
+        "React"
+      ],
+      "matched_skills": [
+        "Docker",
+        "Entity extraction",
+        "GitHub Actions",
+        "LLM",
+        "Python",
+        "React"
+      ],
+      "missing_skills": [
+        "Kubernetes",
+        "MLOps"
+      ],
+      "rule_based_summary": "Staff Software Engineer, AI – Post-Training, Inference & Full-Stack (Model Efficiency, XTM One) at Filigran, focused on Docker, Entity extraction, GitHub Actions, Kubernetes. Location: France.",
+      "rule_based_application_sentence": "Your Staff Software Engineer, AI – Post-Training, Inference & Full-Stack (Model Efficiency, XTM One) role interests me because it connects directly with my work around Docker, Entity extraction, GitHub Actions, LLM, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen Kubernetes.",
+      "score_explanation": [
+        "The role is adjacent to the target profile but not a direct AI Engineer match.",
+        "6 of 8 extracted skills match the profile.",
+        "The location matches Bordeaux/Paris/France/Europe/remote preferences.",
+        "The offer looks more senior than the target profile.",
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
+        "Main missing or weaker skills: Kubernetes, MLOps."
+      ]
+    },
     {
       "id": "remotive-2069746",
       "title": "Tech Lead Full-Stack Rails Engineer",
@@ -158,35 +250,43 @@
       ]
     },
     {
-      "id": "jobicy-173425",
-      "title": "Senior GTM Engineer",
-      "company": "Salesloft",
+      "id": "jobicy-173795",
+      "title": "Staff Software Engineer, Tech Lead - NetBox Core",
+      "company": "NetBox Labs",
       "location": "USA",
       "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/173425-senior-gtm-engineer-2",
-      "published_at": "2026-12-30",
+      "url": "https://jobicy.com/jobs/173795-staff-software-engineer-tech-lead-netbox-core-2",
+      "published_at": "2026-12-31",
       "match_score": 43,
       "priority": "low",
-      "raw_description": "Job Title: Senior GTM Engineer Location: United States, Remote This is a fully remote opportunity and can be worked from any location in the United States. ABOUT THE COMPANY: Revenue is complex, and clarity is rare. Our mission at Salesloft is to transform revenue complexity into clear, decisive action for every team driving growth. We’re building the industry’s first Predictive Revenue System, where humans and AI work together to make confident decisions based on real signals. Thousands of customers run on our platforms every day, which gives us Revenue Context: a view into what happens in a deal, when, and with what outcome. Our vision is a future where revenue growth is predictable and the teams driving it are unstoppable. If you want to help build it, alongside people who Move as One and let Evidence over Ego guide the work, we’d love to meet you. THE OPPORTUNITY At Salesloft, our Senior GTM Engineer is pivotal to turning signals into pipelines. You will be the first dedicated GTM Engineer on the Marketing Operations & GTM Engineering team, reporting to the Director, Marketing Operations & GTM Engineering, with real ownership and a direct line to the people running the pipeline. We just brought two companies together and rebuilt our CRM and marketing stack, and now we need someone who builds. You will own the systems that connect our data (Salesforce, Snowflake, Databricks) to action (Salesloft Rhythm, Marketo, LeanData), turn buying signals into plays reps actually run, and put AI agents to work on the busywork that slows marketing, sales, and CS down. On a day-to-day basis, you will be responsible for building and running the GTM systems that drive the pipeline. Specifically, you will: Build and maintain integrations and workflows across Salesforce, Salesloft, Clari, Marketo, LeanData, ZoomInfo, 6sense, 1mind, and Tines. Write SQL and Python against Snowflake and Databricks to build signal logic, scoring, and data products. Turn usage, intent, job change, pipeline-trigger, and deal-health signals into Rhythm plays, and measure what they produce. Build and run AI agents and automations with logging, guardrails, and a named owner for each one. Keep data clean through deduplication, enrichment waterfalls, field governance, and routing hygiene. Partner with Business Systems, Data & Analytics, and RevOps so what you build fits the platform instead of working around it. Document everything, so that if you’re out for two weeks, the system keeps running....",
+      "raw_description": "NetBox Labs is seeking a Staff Software Engineer and Tech Lead for NetBox Core, a team in our Applications group. NetBox is a product that reaches people in a few ways: our open source community runs NetBox OSS; commercial customers use NetBox Cloud (SaaS) or NetBox Enterprise (self-managed). NetBox Core builds NetBox and its core plugins, the code that runs everywhere NetBox runs. We work closely with NetBox Delivery, the team that ships NetBox and runs it on Cloud and Enterprise. As Tech Lead, you set the technical direction for NetBox Core and stay hands-on in the code. You bring deep Django and Python skills, experience running Django in production SaaS at scale, and a good understanding of Kubernetes and SRE practices. In this role you will: Design and build NetBox and its core plugins, across the data model, business logic, APIs, and integrations Own the technical direction and architecture of NetBox and its core plugins, as the team's primary technical decision maker Keep NetBox fast and reliable as data and usage grow, from query performance to background jobs Drive NetBox releases, including versioning, release notes, and the release cadence Lead and mentor the team's engineers through design and code review, and set the team's standards for testing and documentation Take part in community contributions and public design discussions on GitHub Work with NetBox Delivery and the Cloud, Enterprise, and Foundations teams to build observability into NetBox, define release contracts, and drive cross-team changes through RFCs Act as a technical escalation point during incidents and make sure postmortem actions get done Requirements: 7+ years of software development experience, including technical ownership of a production system or platform area Deep Python and Django expertise, including running a Django SaaS application in production at scale A track record of finding and fixing Django performance problems, including ORM query optimization, Postgres indexing and query plans, schema design, and migration risk on large tables Production experience with background job queues such as RQ or Celery, and message brokers such as Redis or RabbitMQ Experience building observability into applications, including error reporting, distributed tracing, metrics, and structured logging, with tools such as OpenTelemetry and Sentry A working understanding of how Python applications run on Kubernetes, and of SRE practices such as SLOs, incident response, and postmortems...",
       "required_skills": [
+        "AWS",
+        "GitHub Actions",
+        "Kubernetes",
+        "PostgreSQL",
         "Python",
-        "SQL"
+        "Terraform"
       ],
       "matched_skills": [
+        "GitHub Actions",
+        "PostgreSQL",
         "Python"
       ],
       "missing_skills": [
-        "SQL"
+        "AWS",
+        "Kubernetes",
+        "Terraform"
       ],
-      "rule_based_summary": "Senior GTM Engineer at Salesloft, focused on Python, SQL. Location: USA.",
-      "rule_based_application_sentence": "Your Senior GTM Engineer role interests me because it connects directly with my work around Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen SQL.",
+      "rule_based_summary": "Staff Software Engineer, Tech Lead - NetBox Core at NetBox Labs, focused on AWS, GitHub Actions, Kubernetes, PostgreSQL. Location: USA.",
+      "rule_based_application_sentence": "Your Staff Software Engineer, Tech Lead - NetBox Core role interests me because it connects directly with my work around GitHub Actions, PostgreSQL, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
       "score_explanation": [
         "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "1 of 2 extracted skills match the profile.",
+        "3 of 6 extracted skills match the profile.",
         "The location is less aligned with the preferred search area.",
         "The offer looks more senior than the target profile.",
         "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
-        "Main missing or weaker skills: SQL."
+        "Main missing or weaker skills: AWS, Kubernetes, Terraform."
       ]
     },
     {
@@ -214,91 +314,66 @@
       ]
     },
     {
-      "id": "jobicy-173406",
-      "title": "Staff DevOps Engineer",
-      "company": "Bloomreach",
-      "location": "Czechia",
+      "id": "jobicy-173794",
+      "title": "Security Engineer (Pre-Sales) DFW Area",
+      "company": "Tenable",
+      "location": "USA",
       "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/173406-staff-devops-engineer",
-      "published_at": "2026-12-30",
-      "match_score": 39,
+      "url": "https://jobicy.com/jobs/173794-security-engineer-pre-sales-dfw-area-2",
+      "published_at": "2026-12-31",
+      "match_score": 38,
       "priority": "low",
-      "raw_description": "Bloomreach is building the world’s premier agentic platform for personalization .We’re revolutionizing how businesses connect with their customers, building and deploying AI agents to personalize the entire customer journey. We're taking autonomous search mainstream, making product discovery more intuitive and conversational for customers, and more profitable for businesses. We’re making conversational shopping a reality, connecting every shopper with tailored guidance and product expertise — available on demand, at every touchpoint in their journey. We're designing the future of autonomous marketing , taking the work out of workflows, and reclaiming the creative, strategic, and customer-first work marketers were always meant to do. And we're building all of that on the intelligence of a single AI engine — Loomi — so that personalization isn't only autonomous…it's also consistent.From retail to financial services, hospitality to gaming, businesses use Bloomreach to drive higher growth and lasting loyalty. We power personalization for more than 1,400 global brands, including American Eagle, Sonepar, and Pandora. Are you looking for a cutting-edge tech stack to work with daily? We are currently expanding our Infrastructure team and are looking for a new colleague to join as a Staff DevOps / Infrastructure Engineer . You can work from home or one of our Central Europe offices (Bratislava, Brno, Prague) on a full-time basis. The base salary range for this position is 1 520 000 - 1 900 000 CZK. The pay range actually offered will take into account a variety of potential factors considered in compensation, including but not limited to skills, qualifications, geographic location, accomplishments, experience, credentials, internal equity and business needs, and may vary from the range listed above. Are you ready to grow with us? What tech stack do we have for you? Kubernetes (GKE), Terraform, GitLab Google Cloud, including a wide range of managed products such as Cloud SQL, BigQuery, Bigtable, Dataflow, and Pub/Sub Self-hosted stack: MongoDB, Kafka, Elasticsearch, Etcd, Victoria Metrics, InfluxDB, Sentry Python, Golang Minimum requirements: At least 5 years of production experience with: Kubernetes - we are looking for an engineer who not only deploys applications to a cluster, but also understands what is happening behind the scenes and can operate 24x7 production GCP (preferred)/AWS/Azure - our solution is built on top of the GCP platform. Candidate should be...",
+      "raw_description": "Who is Tenable ? Tenable® is the exposure management company, helping organizations understand and reduce cyber risk across an increasingly complex, AI-driven attack surface. The Tenable One platform combines exposure intelligence with agentic AI designed to uncover what matters, prioritize real risk and close critical exposures at machine speed. Learn more at tenable.com . What makes Tenable such a great place to work? Ask a member of our team and they’ll answer, “Our people!” We work together to build and innovate best-in-class cybersecurity solutions for our customers; all while creating a culture of belonging, respect, and excellence where we can be our best selves. When you’re part of our #OneTenable team, you can expect to partner with some of the most talented and passionate people in the industry, and have the support and resources you need to do work that truly matters. We deliver results that exceed expectations and we win together! Applicants must be authorized to work for any employer in the U.S. without sponsorship. We are unable to provide sponsorship for work visas of any kind at the time of hire, or at any point during employment. This includes, but is not limited to: F1-OPT, F1-CPT, H-1B, TN, J-1, etc Your Role: Tenable is seeking an experienced Pre-Sales Engineer to own and drive the business and technical aspects of strategic Enterprise selling in your assigned region. Partnering with Enterprise Territory Managers and a strong team of peers, you will differentiate Tenable solutions from competitors, create lasting customers by positioning unique business value, and most importantly, build raving fans of Tenable throughout your area of influence. Your Opportunity: Lead Technical Discovery & Demos: Meet with prospective clients to uncover their biggest security challenges and highest-priority business drivers, delivering compelling presentations and live demonstrations that prove the real-world impact of Tenable’s solutions. Drive Evaluations & Forecasting: Manage enterprise software trials and Proofs of Value (PoVs), mapping unique business value to customer objectives while delivering clear, mission-critical status reports to guide territory forecasting and growth goals. Provide Consultative Guidance: Answer technical questions and advise on security best practices, compliance frameworks, and risk management. Expand Strategic Relationships: Strengthen relationships with existing customers while identifying and cultivating new strategi...",
       "required_skills": [
         "AWS",
         "Azure",
         "Docker",
-        "GitHub Actions",
         "Kubernetes",
         "Python",
-        "SQL",
         "Terraform"
       ],
       "matched_skills": [
         "Docker",
-        "GitHub Actions",
         "Python"
       ],
       "missing_skills": [
         "AWS",
         "Azure",
         "Kubernetes",
-        "SQL",
         "Terraform"
       ],
-      "rule_based_summary": "Staff DevOps Engineer at Bloomreach, focused on AWS, Azure, Docker, GitHub Actions. Location: Czechia.",
-      "rule_based_application_sentence": "Your Staff DevOps Engineer role interests me because it connects directly with my work around Docker, GitHub Actions, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
+      "rule_based_summary": "Security Engineer (Pre-Sales) DFW Area at Tenable, focused on AWS, Azure, Docker, Kubernetes. Location: USA.",
+      "rule_based_application_sentence": "Your Security Engineer (Pre-Sales) DFW Area role interests me because it connects directly with my work around Docker, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
       "score_explanation": [
         "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "3 of 8 extracted skills match the profile.",
+        "2 of 6 extracted skills match the profile.",
         "The location is less aligned with the preferred search area.",
         "The offer looks more senior than the target profile.",
         "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
-        "Main missing or weaker skills: AWS, Azure, Kubernetes, SQL, Terraform."
+        "Main missing or weaker skills: AWS, Azure, Kubernetes, Terraform."
       ]
     },
     {
-      "id": "jobicy-173405",
-      "title": "Senior DevOps Engineer",
-      "company": "Bloomreach",
-      "location": "Slovakia",
+      "id": "jobicy-173718",
+      "title": "Customer Success Manager- Apps (m/f/d)",
+      "company": "Kayzen",
+      "location": "EMEA",
       "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/173405-senior-devops-engineer",
-      "published_at": "2026-12-30",
-      "match_score": 39,
+      "url": "https://jobicy.com/jobs/173718-customer-success-manager-apps-m-f-d-2",
+      "published_at": "2026-12-31",
+      "match_score": 35,
       "priority": "low",
-      "raw_description": "Bloomreach is building the world’s premier agentic platform for personalization .We’re revolutionizing how businesses connect with their customers, building and deploying AI agents to personalize the entire customer journey. We're taking autonomous search mainstream, making product discovery more intuitive and conversational for customers, and more profitable for businesses. We’re making conversational shopping a reality, connecting every shopper with tailored guidance and product expertise — available on demand, at every touchpoint in their journey. We're designing the future of autonomous marketing , taking the work out of workflows, and reclaiming the creative, strategic, and customer-first work marketers were always meant to do. And we're building all of that on the intelligence of a single AI engine — Loomi — so that personalization isn't only autonomous…it's also consistent.From retail to financial services, hospitality to gaming, businesses use Bloomreach to drive higher growth and lasting loyalty. We power personalization for more than 1,400 global brands, including American Eagle, Sonepar, and Pandora. Are you looking for a cutting-edge tech stack to work with on a daily basis? We are currently expanding our Infrastructure team and are looking for a new colleague to join as a DevOps / Infrastructure Engineer . You can work from home or one of our Central Europe offices (Bratislava, Brno or Prague) on a full-time basis. The base salary range for this position is 41 600 - 52 000 EUR. The pay range actually offered will take into account a variety of potential factors considered in compensation, including but not limited to skills, qualifications, geographic location, accomplishments, experience, credentials, internal equity and business needs, and may vary from the range listed above. Are you ready to grow with us? What tech stack do we have for you? Kubernetes (GKE) Google Cloud, including a wide range of managed products such as Cloud SQL, BigQuery, Bigtable, Dataflow and Pub/Sub Self-hosted stack: MongoDB, Kafka, Elasticsearch, Etcd, Victoria Metrics, InfluxDB, Sentry Terraform, Python, Golang Minimum requirements: At least 3 years of production experience with: Kubernetes - we are looking for an engineer who not only deploys applications to a cluster, but also understands what is happening behind the scenes and can operate 24x7 production GCP (preferred)/AWS/Azure - our solution is built on top of the GCP platform. Candidate should be comfort...",
-      "required_skills": [
-        "AWS",
-        "Azure",
-        "Docker",
-        "GitHub Actions",
-        "Kubernetes",
-        "Python",
-        "SQL",
-        "Terraform"
-      ],
-      "matched_skills": [
-        "Docker",
-        "GitHub Actions",
-        "Python"
-      ],
-      "missing_skills": [
-        "AWS",
-        "Azure",
-        "Kubernetes",
-        "SQL",
-        "Terraform"
-      ],
-      "rule_based_summary": "Senior DevOps Engineer at Bloomreach, focused on AWS, Azure, Docker, GitHub Actions. Location: Slovakia.",
-      "rule_based_application_sentence": "Your Senior DevOps Engineer role interests me because it connects directly with my work around Docker, GitHub Actions, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
+      "raw_description": "EMEA, Remote ________________________ 👋 Hello! I am Jigar , Global Lead, Customer Success at Kayzen , and I am looking for a Customer Success Manager to join our team. But wait, you have not heard of Kayzen before? Kayzen is the Apps DSP: an AI-native platform built on its own bidding engine, for buying app inventory across mobile and connected TV screens. App developers, agencies, media buyers and ad platforms use Kayzen to drive full-funnel outcomes across both screens, from awareness and consideration to installs, purchases and calls. Available through self-serve and managed services, Kayzen combines machine-learning optimisation with bid- and impression-level transparency, granular control over buying decisions, and AI capabilities that connect campaign data to the AI assistants teams already use. Kayzen’s vision is to democratise programmatic marketing by making it accessible to every team. Headquartered in Berlin, Kayzen operates globally. The Team The CSM team serves a dual-purpose role within the organization, acting as a crucial link between our customers and our product & service offerings. This position is instrumental in understanding and addressing customer needs, ensuring that our solutions are aligned with their goals and challenges. Above all, the CSM is a commercial owner: you will manage a book of business worth [$X] in annual spend and be measured on growing it, through net revenue retention, spend and gross profit growth, and expansion into new apps, geos and channels. You own the account strategy and its execution, working with the Trading Team, Sales and other internal stakeholders. To succeed in this role you need: Commercial Ownership and Account Growth In-Depth Mastery of Kayzen DSP for Client Success Strategic Client Management and Campaign Excellence Leading in Industry Knowledge and Trends Client Advocacy and Relationship Building Sounds interesting. Isn't it? Responsibilities We are seeking a highly proactive Customer Success Manager who will take full ownership of customer relationships and the revenue that comes with them. The ideal candidate will have a solutions-oriented mindset and provide clients with proactive consultations and data-driven campaign optimization recommendations on a regular basis. 1. Customer Success Management: Form a deep understanding of the client’s business & goals Provide DSP advisory and strategic consultation from the onboarding phase Maintain detailed internal documentation of client informati...",
+      "required_skills": [],
+      "matched_skills": [],
+      "missing_skills": [],
+      "rule_based_summary": "Customer Success Manager- Apps (m/f/d) at Kayzen, focused on AI/data skills. Location: EMEA.",
+      "rule_based_application_sentence": "Your Customer Success Manager- Apps (m/f/d) role interests me because it connects directly with my work around AI engineering, especially applied AI systems that move from prototype to usable product.",
       "score_explanation": [
         "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "3 of 8 extracted skills match the profile.",
+        "0 of 0 extracted skills match the profile.",
         "The location is less aligned with the preferred search area.",
-        "The offer looks more senior than the target profile.",
-        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
-        "Main missing or weaker skills: AWS, Azure, Kubernetes, SQL, Terraform."
+        "The offer looks more senior than the target profile."
       ]
     },
     {
