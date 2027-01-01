@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T14:23:40Z",
+  "generated_at": "2027-01-01T14:52:26Z",
   "search_agent": {
     "queries": [
       "AI Engineer",
@@ -122,47 +122,51 @@
       ]
     },
     {
-      "id": "jobicy-173807",
-      "title": "Staff Software Engineer, AI – Post-Training, Inference & Full-Stack (Model Efficiency, XTM One)",
-      "company": "Filigran",
-      "location": "France",
+      "id": "jobicy-174189",
+      "title": "Senior Software Engineer, Internally Deployed Products",
+      "company": "ClickUp",
+      "location": "USA",
       "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/173807-staff-software-engineer-ai-post-training-inference-full-stack-model-efficiency-xtm-one",
-      "published_at": "2026-12-31",
+      "url": "https://jobicy.com/jobs/174189-senior-software-engineer-internally-deployed-products-2",
+      "published_at": "2027-01-01",
       "match_score": 60,
       "priority": "medium",
-      "raw_description": "🌀 The Company Founded in 2022, Filigran is a global cybersecurity company on a mission to empower defense teams to be proactive through open-source solutions that uncover threats and drive action. Filigran stands out in the cybersecurity ecosystem through its open-source, AI-powered and threat-informed approach to Continuous Threat Exposure Management (CTEM). Our eXtended Threat Management (XTM) platform brings together threat intelligence, exposure validation and cyber risk reduction, enabling organizations to better understand their threat landscape and take action. At the heart of Filigran is our open-source approach. Our vision is to unite defenders into a global community to make security more open, resilient and collaborative. As Filigran continues to scale globally, we are building the organization, infrastructure and capabilities needed for our next stage of growth. How we scale matters just as much as how fast we scale: our CORE values: Cohesion, Openness, Responsibility and Equity shape how we work together, make decisions and build for the future. 🎯 The Role We’re looking for a Staff Software Engineer to join the Models Efficiency vertical of XTM One and help us build fast, cost-efficient, specialized models that turn unstructured threat data into structured intelligence for Continuous Threat Exposure Management (CTEM). You’ll work alongside the engineering and product teams on post-training models (transformers and other architectures) for STIX 2.1 extraction, serving them efficiently, and bringing them to life in XTM One through full-stack features. As a Staff Engineer, you’ll be a technical reference for the team, helping guide design choices and raising the bar so we ship high-quality work, together, faster. 💼 Your Responsibilities Contribute to post-training models across architectures (transformers, state-space/hybrid, MoE, encoder models…) using SFT, LoRA/QLoRA, DPO, and distillation, with a focus on extracting STIX 2.1 objects and relationships from unstructured reports Help design and optimize, with the team, the inference stack (vLLM, TGI, TensorRT-LLM, llama.cpp/ONNX) to improve latency, throughput, and cost through quantization, batching, speculative decoding, and caching Help build evaluation frameworks for extraction quality (per-object precision/recall, schema validity, hallucination rate) and integrate them into the team’s CI/CD Partner with threat intel experts on data pipelines: CTI dataset curation, synthetic data generatio...",
+      "raw_description": "At ClickUp , we're building the future of work: the first truly converged AI workspace unifying tasks, docs, chat, calendar, and enterprise search, all supercharged by context-driven AI. We are an AI-native company. Every team member is expected to leverage AI daily, and we evaluate AI fluency as part of our hiring process. Join us and help redefine what's possible. 🚀 The Mission The Foundry is ClickUp's internal AI innovation lab — embedded inside GTM Systems and accountable for turning AI capabilities into production-grade, internally deployed products that make every GTM function faster and smarter. We build the infrastructure that powers AI-first work across Sales, Marketing, Post-Sales, and Revenue Operations. As the Senior Software Engineer on this team you will own the technical delivery of our MCP server platform, agent orchestration layer, and internal tooling — shipping production systems used daily by hundreds of ClickUp employees, and scaling your own throughput by treating AI tools as first-class engineering collaborators. What You'll Own MCP Server Platform Design, build, and operate Model Context Protocol servers that expose CRM, ticketing, analytics, and communication data to AI agents across the GTM stack Implement Okta PKCE authentication flows and RBAC policy enforcement so agents access only the data they're authorized to touch Maintain deployment infrastructure on AWS (Bedrock, Lambda, ECS, API Gateway) and contribute to GCP workloads where applicable Own observability: structured logging, distributed tracing, latency SLOs, and on-call runbooks for every production server Agent Orchestration & AI-Native Products Build and maintain multi-step autonomous agents that execute end-to-end GTM workflows — lead qualification, deal room assembly, onboarding automation, support triage, and more Architect prompt engineering frameworks, tool-call schemas, and agent evaluation harnesses that make AI behavior predictable and auditable Integrate with LLM providers (Anthropic, OpenAI, AWS Bedrock AgentCore) and maintain version-pinned, cost-tracked model configurations Deliver AI-powered internal applications (web apps, CLI tools, Slack integrations) that non-technical GTM stakeholders use without friction GTM Platform Engineering Own full-stack feature delivery across TypeScript/Node.js backends and React/TypeScript frontends for internal tooling Write Python automation scripts, ETL pipelines, and data transformation layers that feed GTM analytics...",
       "required_skills": [
-        "Docker",
-        "Entity extraction",
+        "AWS",
         "GitHub Actions",
-        "Kubernetes",
         "LLM",
-        "MLOps",
+        "LangGraph",
+        "Next.js",
+        "OpenAI",
+        "Prompt engineering",
         "Python",
-        "React"
+        "React",
+        "Terraform"
       ],
       "matched_skills": [
-        "Docker",
-        "Entity extraction",
         "GitHub Actions",
         "LLM",
+        "LangGraph",
+        "Next.js",
+        "OpenAI",
+        "Prompt engineering",
         "Python",
         "React"
       ],
       "missing_skills": [
-        "Kubernetes",
-        "MLOps"
+        "AWS",
+        "Terraform"
       ],
-      "rule_based_summary": "Staff Software Engineer, AI – Post-Training, Inference & Full-Stack (Model Efficiency, XTM One) at Filigran, focused on Docker, Entity extraction, GitHub Actions, Kubernetes. Location: France.",
-      "rule_based_application_sentence": "Your Staff Software Engineer, AI – Post-Training, Inference & Full-Stack (Model Efficiency, XTM One) role interests me because it connects directly with my work around Docker, Entity extraction, GitHub Actions, LLM, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen Kubernetes.",
+      "rule_based_summary": "Senior Software Engineer, Internally Deployed Products at ClickUp, focused on AWS, GitHub Actions, LLM, LangGraph. Location: USA.",
+      "rule_based_application_sentence": "Your Senior Software Engineer, Internally Deployed Products role interests me because it connects directly with my work around GitHub Actions, LLM, LangGraph, Next.js, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
       "score_explanation": [
         "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "6 of 8 extracted skills match the profile.",
-        "The location matches Bordeaux/Paris/France/Europe/remote preferences.",
-        "The offer looks more senior than the target profile.",
+        "8 of 10 extracted skills match the profile.",
+        "The location is less aligned with the preferred search area.",
+        "The offer explicitly appears junior or early-career compatible.",
         "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
-        "Main missing or weaker skills: Kubernetes, MLOps."
+        "Main missing or weaker skills: AWS, Terraform."
       ]
     },
     {
@@ -208,85 +212,35 @@
       ]
     },
     {
-      "id": "jobicy-172163",
-      "title": "Staff Software Engineer - Revenue Intelligence",
-      "company": "Cloudbeds",
-      "location": "Europe",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/172163-staff-software-engineer-revenue-intelligence-2",
-      "published_at": "2026-12-27",
-      "match_score": 51,
-      "priority": "medium",
-      "raw_description": "What Makes Cloudbeds Unique At Cloudbeds , we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform operations and uplevel their commercial strategy through a unified platform that integrates with hundreds of partners. And we do it with a completely remote team. Imagine working alongside global innovators to build AI-powered solutions that solve hoteliers' biggest challenges. Since our founding in 2012, we've continually been recognized for excellence, most recently earning top honors at the 2026 HotelTechAwards for Best Hotel Management Software and landing on Deloitte's Technology Fast 500 again, but we're just getting started. Location: Remote (Europe) What Makes Us Unique: At Cloudbeds, we're not just building software, we’re transforming hospitality. Our intelligently designed platform powers properties across 150 countries, processing billions in bookings annually. From independent properties to hotel groups, we help hoteliers transform operations and uplevel their commercial strategy through a unified platform that integrates with hundreds of partners. And we do it with a completely remote team. Imagine working alongside global innovators to build AI-powered solutions that solve hoteliers' biggest challenges. Since our founding in 2012, we've become the World's Best Hotel PMS Solutions Provider and landed on Deloitte's Technology Fast 500 again in 2024 – but we're just getting started. How You'll Make an Impact: As a Staff Software Engineer in Revenue Intelligence, you will shape the technical direction of systems that help hospitality businesses understand demand, identify revenue opportunities, and make better pricing and commercial decisions. You will work across customer-facing applications, backend services, data pipelines, analytical stores, recommendation workflows, and cloud infrastructure. This is a hands-on leadership role: you will solve complex engineering problems directly while establishing architecture, improving reliability and security, reducing systemic technical debt, and aligning multiple teams around durable technical decisions. Your impact will extend beyond individual features to the quality, scalability, operability, and long-term evolution of the Revenue Intelligence platform. Our Revenue Intelligence Team: The Revenue Intelligence team builds produ...",
-      "required_skills": [
-        "AWS",
-        "Airflow",
-        "GitHub Actions",
-        "Kubernetes",
-        "PostgreSQL",
-        "Python",
-        "Terraform"
-      ],
-      "matched_skills": [
-        "GitHub Actions",
-        "PostgreSQL",
-        "Python"
-      ],
-      "missing_skills": [
-        "AWS",
-        "Airflow",
-        "Kubernetes",
-        "Terraform"
-      ],
-      "rule_based_summary": "Staff Software Engineer - Revenue Intelligence at Cloudbeds, focused on AWS, Airflow, GitHub Actions, Kubernetes. Location: Europe.",
-      "rule_based_application_sentence": "Your Staff Software Engineer - Revenue Intelligence role interests me because it connects directly with my work around GitHub Actions, PostgreSQL, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
-      "score_explanation": [
-        "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "3 of 7 extracted skills match the profile.",
-        "The location matches Bordeaux/Paris/France/Europe/remote preferences.",
-        "The offer looks more senior than the target profile.",
-        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
-        "Main missing or weaker skills: AWS, Airflow, Kubernetes, Terraform."
-      ]
-    },
-    {
-      "id": "jobicy-173795",
-      "title": "Staff Software Engineer, Tech Lead - NetBox Core",
-      "company": "NetBox Labs",
+      "id": "jobicy-174193",
+      "title": "Revenue Accounting Manager | United States | Remote",
+      "company": "Grafana Labs",
       "location": "USA",
       "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/173795-staff-software-engineer-tech-lead-netbox-core-2",
-      "published_at": "2026-12-31",
+      "url": "https://jobicy.com/jobs/174193-revenue-accounting-manager-united-states-remote",
+      "published_at": "2027-01-01",
       "match_score": 43,
       "priority": "low",
-      "raw_description": "NetBox Labs is seeking a Staff Software Engineer and Tech Lead for NetBox Core, a team in our Applications group. NetBox is a product that reaches people in a few ways: our open source community runs NetBox OSS; commercial customers use NetBox Cloud (SaaS) or NetBox Enterprise (self-managed). NetBox Core builds NetBox and its core plugins, the code that runs everywhere NetBox runs. We work closely with NetBox Delivery, the team that ships NetBox and runs it on Cloud and Enterprise. As Tech Lead, you set the technical direction for NetBox Core and stay hands-on in the code. You bring deep Django and Python skills, experience running Django in production SaaS at scale, and a good understanding of Kubernetes and SRE practices. In this role you will: Design and build NetBox and its core plugins, across the data model, business logic, APIs, and integrations Own the technical direction and architecture of NetBox and its core plugins, as the team's primary technical decision maker Keep NetBox fast and reliable as data and usage grow, from query performance to background jobs Drive NetBox releases, including versioning, release notes, and the release cadence Lead and mentor the team's engineers through design and code review, and set the team's standards for testing and documentation Take part in community contributions and public design discussions on GitHub Work with NetBox Delivery and the Cloud, Enterprise, and Foundations teams to build observability into NetBox, define release contracts, and drive cross-team changes through RFCs Act as a technical escalation point during incidents and make sure postmortem actions get done Requirements: 7+ years of software development experience, including technical ownership of a production system or platform area Deep Python and Django expertise, including running a Django SaaS application in production at scale A track record of finding and fixing Django performance problems, including ORM query optimization, Postgres indexing and query plans, schema design, and migration risk on large tables Production experience with background job queues such as RQ or Celery, and message brokers such as Redis or RabbitMQ Experience building observability into applications, including error reporting, distributed tracing, metrics, and structured logging, with tools such as OpenTelemetry and Sentry A working understanding of how Python applications run on Kubernetes, and of SRE practices such as SLOs, incident response, and postmortems...",
+      "raw_description": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act on all their disparate data, wherever it lives, and move at the speed of their ambitions. Customers, including Anthropic, Bloomberg, NVIDIA, Microsoft, and Salesforce, rely on Grafana Labs. We are a 100% remote company with team members across 40+ countries, backed by leading investors including Lightspeed Venture Partners, Sequoia Capital, GIC, Coatue, J.P. Morgan, CapitalG, and Lead Edge Capital. Learn more at grafana.com and follow us on LinkedIn and X . We’re scaling fast and staying true to what makes us different: an open-source legacy, a global collaborative culture, and a passion for meaningful work. Our team thrives in an innovation-driven environment where transparency, autonomy, and trust fuel everything we do. You may not meet every requirement, and that’s okay. If this role excites you, we’d love you to raise your hand for what could be a truly career-defining opportunity. The Opportunity: We’re looking for an experienced and detail-oriented Revenue Accounting Manager to join our Finance Team! Reporting to the Director of Accounting (Revenue & Technical Accounting), you will play a key role in ensuring accurate, timely, and compliant revenue recognition for Grafana Labs, drive month-end close excellence, strengthen internal controls , and partner cross-functionally across RevOps, Deal Desk, Billing, Legal, Finance & Strategy, and Audit teams. This is an individual contributor position. Our ideal candidate is a strategic, detail oriented revenue accounting professional with deep ASC 606 expertise and hands on experience with quote-to-cash processes in a SaaS or cloud consumption-based environment. They apply sound technical judgment to complex contracts, partner credibly with Sales, Legal and Deal Desk, and have a track record of building scalable, controlled and automated revenue processes. What You'll Be Doing: Ensure proper application of ASC 606 to customer contracts, including subscription, usage-based and committed-spend arrangements, as well as variable consideration, multi-element...",
       "required_skills": [
-        "AWS",
-        "GitHub Actions",
-        "Kubernetes",
-        "PostgreSQL",
         "Python",
-        "Terraform"
+        "SQL"
       ],
       "matched_skills": [
-        "GitHub Actions",
-        "PostgreSQL",
         "Python"
       ],
       "missing_skills": [
-        "AWS",
-        "Kubernetes",
-        "Terraform"
+        "SQL"
       ],
-      "rule_based_summary": "Staff Software Engineer, Tech Lead - NetBox Core at NetBox Labs, focused on AWS, GitHub Actions, Kubernetes, PostgreSQL. Location: USA.",
-      "rule_based_application_sentence": "Your Staff Software Engineer, Tech Lead - NetBox Core role interests me because it connects directly with my work around GitHub Actions, PostgreSQL, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
+      "rule_based_summary": "Revenue Accounting Manager | United States | Remote at Grafana Labs, focused on Python, SQL. Location: USA.",
+      "rule_based_application_sentence": "Your Revenue Accounting Manager | United States | Remote role interests me because it connects directly with my work around Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen SQL.",
       "score_explanation": [
         "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "3 of 6 extracted skills match the profile.",
+        "1 of 2 extracted skills match the profile.",
         "The location is less aligned with the preferred search area.",
         "The offer looks more senior than the target profile.",
         "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
-        "Main missing or weaker skills: AWS, Kubernetes, Terraform."
+        "Main missing or weaker skills: SQL."
       ]
     },
     {
@@ -314,46 +268,6 @@
       ]
     },
     {
-      "id": "jobicy-173794",
-      "title": "Security Engineer (Pre-Sales) DFW Area",
-      "company": "Tenable",
-      "location": "USA",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/173794-security-engineer-pre-sales-dfw-area-2",
-      "published_at": "2026-12-31",
-      "match_score": 38,
-      "priority": "low",
-      "raw_description": "Who is Tenable ? Tenable® is the exposure management company, helping organizations understand and reduce cyber risk across an increasingly complex, AI-driven attack surface. The Tenable One platform combines exposure intelligence with agentic AI designed to uncover what matters, prioritize real risk and close critical exposures at machine speed. Learn more at tenable.com . What makes Tenable such a great place to work? Ask a member of our team and they’ll answer, “Our people!” We work together to build and innovate best-in-class cybersecurity solutions for our customers; all while creating a culture of belonging, respect, and excellence where we can be our best selves. When you’re part of our #OneTenable team, you can expect to partner with some of the most talented and passionate people in the industry, and have the support and resources you need to do work that truly matters. We deliver results that exceed expectations and we win together! Applicants must be authorized to work for any employer in the U.S. without sponsorship. We are unable to provide sponsorship for work visas of any kind at the time of hire, or at any point during employment. This includes, but is not limited to: F1-OPT, F1-CPT, H-1B, TN, J-1, etc Your Role: Tenable is seeking an experienced Pre-Sales Engineer to own and drive the business and technical aspects of strategic Enterprise selling in your assigned region. Partnering with Enterprise Territory Managers and a strong team of peers, you will differentiate Tenable solutions from competitors, create lasting customers by positioning unique business value, and most importantly, build raving fans of Tenable throughout your area of influence. Your Opportunity: Lead Technical Discovery & Demos: Meet with prospective clients to uncover their biggest security challenges and highest-priority business drivers, delivering compelling presentations and live demonstrations that prove the real-world impact of Tenable’s solutions. Drive Evaluations & Forecasting: Manage enterprise software trials and Proofs of Value (PoVs), mapping unique business value to customer objectives while delivering clear, mission-critical status reports to guide territory forecasting and growth goals. Provide Consultative Guidance: Answer technical questions and advise on security best practices, compliance frameworks, and risk management. Expand Strategic Relationships: Strengthen relationships with existing customers while identifying and cultivating new strategi...",
-      "required_skills": [
-        "AWS",
-        "Azure",
-        "Docker",
-        "Kubernetes",
-        "Python",
-        "Terraform"
-      ],
-      "matched_skills": [
-        "Docker",
-        "Python"
-      ],
-      "missing_skills": [
-        "AWS",
-        "Azure",
-        "Kubernetes",
-        "Terraform"
-      ],
-      "rule_based_summary": "Security Engineer (Pre-Sales) DFW Area at Tenable, focused on AWS, Azure, Docker, Kubernetes. Location: USA.",
-      "rule_based_application_sentence": "Your Security Engineer (Pre-Sales) DFW Area role interests me because it connects directly with my work around Docker, Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
-      "score_explanation": [
-        "The role is adjacent to the target profile but not a direct AI Engineer match.",
-        "2 of 6 extracted skills match the profile.",
-        "The location is less aligned with the preferred search area.",
-        "The offer looks more senior than the target profile.",
-        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
-        "Main missing or weaker skills: AWS, Azure, Kubernetes, Terraform."
-      ]
-    },
-    {
       "id": "jobicy-173718",
       "title": "Customer Success Manager- Apps (m/f/d)",
       "company": "Kayzen",
@@ -374,6 +288,46 @@
         "0 of 0 extracted skills match the profile.",
         "The location is less aligned with the preferred search area.",
         "The offer looks more senior than the target profile."
+      ]
+    },
+    {
+      "id": "jobicy-174182",
+      "title": "Principal Solutions Architect, Japan",
+      "company": "Nebius",
+      "location": "Japan",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/174182-principal-solutions-architect-japan",
+      "published_at": "2027-01-01",
+      "match_score": 33,
+      "priority": "low",
+      "raw_description": "About Nebius : Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI. Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&D. The role We are seeking an experienced, customer-obsessed Solutions Architect to lead technical engagement with Nebius’ most strategic customers across multiple industry segments. This is a senior, high-impact role focused on complex presales, large-scale ML workloads, and end-to-end customer solution ownership — from early discovery through production adoption. As a Principal Solutions Architect, you will act as a trusted technical partner for executive stakeholders, AI/ML leaders, and platform teams. You will shape solution strategy, drive complex PoCs, influence product direction, and ensure successful adoption of Nebius AI cloud for mission-critical ML/AI workloads. As a core member of our founding Japan business team, you will have the opportunity to help shape the foundations of our culture and operations while working remotely and being based in the Greater Tokyo Area. Your responsibilities will include: Own end-to-end technical presales and solution delivery for a diverse portfolio of strategic customers including AI-native and digital-native companies, strategic and large enterprises, and government organizations, from initial discovery through PoC, architecture design, and production readiness. Serve as a trusted technical advisor to senior customer stakeholders (CTO, Head of ML, Platform Engineering, AI Infrastructure teams). Lead complex ML/AI infrastructure and MLOps architectures , including large-scale training and inference workloads on GPU-accelerated cloud platforms. Design, validate, and document reference architectures, Infrastructure-as-Code solutions, and best-practice deployment patterns using Nebius AI. Drive and execute advanced PoCs, workshops, architecture reviews, and executive-level pr...",
+      "required_skills": [
+        "AWS",
+        "Azure",
+        "Kubernetes",
+        "MLOps",
+        "Python",
+        "Terraform"
+      ],
+      "matched_skills": [
+        "Python"
+      ],
+      "missing_skills": [
+        "AWS",
+        "Azure",
+        "Kubernetes",
+        "MLOps",
+        "Terraform"
+      ],
+      "rule_based_summary": "Principal Solutions Architect, Japan at Nebius, focused on AWS, Azure, Kubernetes, MLOps. Location: Japan.",
+      "rule_based_application_sentence": "Your Principal Solutions Architect, Japan role interests me because it connects directly with my work around Python, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen AWS.",
+      "score_explanation": [
+        "The role is adjacent to the target profile but not a direct AI Engineer match.",
+        "1 of 6 extracted skills match the profile.",
+        "The location is less aligned with the preferred search area.",
+        "The offer looks more senior than the target profile.",
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
+        "Main missing or weaker skills: AWS, Azure, Kubernetes, MLOps, Terraform."
       ]
     },
     {
@@ -403,6 +357,37 @@
         "The offer looks more senior than the target profile.",
         "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
         "Main missing or weaker skills: SQL."
+      ]
+    },
+    {
+      "id": "jobicy-174069",
+      "title": "Head of Analytics Engineering",
+      "company": "ClassDojo",
+      "location": "USA",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/174069-head-of-analytics-engineering",
+      "published_at": "2027-01-01",
+      "match_score": 28,
+      "priority": "low",
+      "raw_description": "ClassDojo 's goal is to give every child on Earth an education they love. We started by building a powerful network for communication. ClassDojo’s flagship app is the #1 communication app connecting K-12 teachers, children, and families globally. Teachers use it to share what’s happening throughout the day through photos, videos, and messages that make parents feel like they’re there. It’s actively used in over 95% of US schools, reaching over 45 million children in 180 countries, with a team of just around 200 people [1]. We are now beginning to use this network to give kids the best learning experiences in the world, far beyond those a standard school can provide. We hire for talent density. Our team comprises the most talented, entrepreneurial, and innovative teammates from around the world, with experience in education and large scale consumer internet companies, including Instagram, Netflix, Dropbox, Stripe, Uber, Y Combinator, and more. We’re building a company where the most talented people want to work. We believe you’ll do the best work of your life here—and you’ll pioneer the future of education, too. What you’ll do: We are seeking a Head of Analytics Engineering to lead our analytics engineering team as a hands-on player-manager. You will spend roughly 70–80% of your week building the models and pipelines yourself, and the rest giving a senior team of four direction, context and support. You will run one shared roadmap with our data platform engineers so the two teams plan and ship as one, own how we define our core metrics and how we handle personal data in the warehouse, and make sure the data that people and AI tools rely on can be trusted, so it becomes a lasting advantage for ClassDojo. You will partner closely with product, engineering and executive stakeholders so that data is a core part of how decisions get made across the company. You will be a match if: 10+ years experience with data / analytics engineering, with at least 3 years leading Analytics Engineering teams while still building hands-on. Experience in the following areas: Strategic Influence and Organizational Partnership You lead cross-functional, high-impact initiatives that transform how the organization uses data to drive decision-making and product outcomes. You serve as a thought partner to executives, product leaders, and senior engineering counterparts, shaping long-term strategy and technical direction through deep data acumen and architectural foresight. You proac...",
+      "required_skills": [
+        "Airflow",
+        "SQL"
+      ],
+      "matched_skills": [],
+      "missing_skills": [
+        "Airflow",
+        "SQL"
+      ],
+      "rule_based_summary": "Head of Analytics Engineering at ClassDojo, focused on Airflow, SQL. Location: USA.",
+      "rule_based_application_sentence": "Your Head of Analytics Engineering role interests me because it connects directly with my work around AI engineering, especially applied AI systems that move from prototype to usable product. I would also use this opportunity to strengthen Airflow.",
+      "score_explanation": [
+        "The role is adjacent to the target profile but not a direct AI Engineer match.",
+        "0 of 2 extracted skills match the profile.",
+        "The location is less aligned with the preferred search area.",
+        "The offer looks more senior than the target profile.",
+        "The offer contains a concrete GenAI/RAG/LLM/vector-search signal.",
+        "Main missing or weaker skills: Airflow, SQL."
       ]
     }
   ]
